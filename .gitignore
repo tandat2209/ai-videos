@@ -7,3 +7,4 @@ services/tts/.models/
 .env*
 *.log
 .DS_Store
+.pipeline.lock

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "001-moon-orbit",
+  "topic": "Vì sao Mặt Trăng không rơi xuống Trái Đất?",
+  "language": "vi-VN",
+  "audience": "Học sinh 11–15 tuổi và người yêu khoa học",
+  "domains": [
+    "Physics",
+    "Earth and Space"
+  ],
+  "targetSeconds": 60,
+  "fps": 30,
+  "curriculum": [
+    {
+      "grade": 6,
+      "topic": "Lực; biểu diễn lực; trọng lượng và lực hấp dẫn; Mặt Trăng",
+      "sourceId": "vn-khtn6",
+      "scope": "foundation"
+    },
+    {
+      "grade": 6,
+      "topic": "Quỹ đạo và vận tốc tiếp tuyến: nội dung mở rộng, không phải chuẩn đầu ra lớp 6 được xác nhận",
+      "sourceId": "openstax-orbits",
+      "scope": "extension"
+    }
+  ]
+}

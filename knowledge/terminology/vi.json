@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "terms": [
+    {"term": "lực hấp dẫn", "meaning": "Lực hút giữa các vật có khối lượng", "teachingNote": "Trong mô hình tập 001, lực tác dụng lên Mặt Trăng hướng về tâm Trái Đất."},
+    {"term": "vận tốc", "meaning": "Đại lượng mô tả tốc độ cùng hướng chuyển động", "teachingNote": "Không phải một lực đẩy."},
+    {"term": "tiếp tuyến", "meaning": "Hướng của đường đi ngay tại điểm đang xét", "teachingNote": "Ở quỹ đạo tròn, hướng này vuông góc với bán kính."},
+    {"term": "rơi tự do", "meaning": "Chuyển động chỉ dưới tác dụng của lực hấp dẫn trong mô hình đang xét", "teachingNote": "Không đồng nghĩa với không có trọng lực."},
+    {"term": "quỹ đạo", "meaning": "Đường đi của vật trong không gian", "teachingNote": "Tập 001 dùng mô hình tròn đơn giản; quỹ đạo Mặt Trăng thật phức tạp hơn."}
+  ],
+  "normalizer": "src/lib/normalize.ts implements the supported formula/unit expansions; use explicit narration overrides for ambiguous or unsupported expressions."
+}

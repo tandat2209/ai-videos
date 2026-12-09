@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "note": "Seed ideas, not completed scientific research. Verify each claim and curriculum link before scripting.",
+  "topics": [
+    {"question": "Vì sao Mặt Trăng không rơi xuống Trái Đất?", "domain": "Earth and Space", "visual": "Projectiles, inward gravity and tangent velocity", "sourceLead": "https://spaceplace.nasa.gov/what-is-gravity/en/", "curriculumStatus": "KHTN 6 foundations verified; orbital mechanics is an extension"},
+    {"question": "Vì sao chim đậu trên một dây điện không bị giật?", "domain": "Physics", "visual": "Potential difference and complete circuits", "sourceLead": "https://phet.colorado.edu/", "curriculumStatus": "not-yet-mapped"},
+    {"question": "Vì sao vàng khó bị gỉ như sắt?", "domain": "Chemistry", "visual": "Compare chemical reactivity and oxidation", "sourceLead": "https://openstax.org/", "curriculumStatus": "not-yet-mapped"},
+    {"question": "Cây lấy phần lớn khối lượng khô từ đâu?", "domain": "Biology", "visual": "Carbon dioxide and photosynthesis mass flow", "sourceLead": "https://www.khanacademy.org/science", "curriculumStatus": "not-yet-mapped"},
+    {"question": "Vì sao pin và điện thoại nóng lên khi hoạt động?", "domain": "Energy and Environment", "visual": "Energy transformation and heat", "sourceLead": "https://www.sciencebuddies.org/", "curriculumStatus": "not-yet-mapped"}
+  ]
+}

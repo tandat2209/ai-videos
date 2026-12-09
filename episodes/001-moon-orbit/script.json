@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "001-moon-orbit",
+  "segments": [
+    {
+      "id": "s01",
+      "sceneId": "hook",
+      "displayText": "VẪN RƠI. SAO CHƯA CHẠM ĐẤT?",
+      "narrationText": "Mặt Trăng vẫn rơi. Sao chưa chạm đất?",
+      "subtitleText": "Mặt Trăng vẫn rơi. Sao chưa chạm đất?",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s02",
+      "sceneId": "apple",
+      "displayText": "TÁO RƠI. CÒN TRĂNG?",
+      "narrationText": "Quả táo rơi xuống đất. Nhưng Mặt Trăng thì cứ lơ lửng trên trời.",
+      "subtitleText": "Quả táo rơi xuống đất. Nhưng Mặt Trăng thì cứ lơ lửng trên trời.",
+      "claimIds": [
+        "gravity"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s03",
+      "sceneId": "apple",
+      "displayText": "TRỌNG LỰC BIẾN MẤT?",
+      "narrationText": "Có phải ở ngoài không gian, trọng lực đã biến mất?",
+      "subtitleText": "Có phải ở ngoài không gian, trọng lực đã biến mất?",
+      "claimIds": [
+        "gravity"
+      ],
+      "pauseAfterSeconds": 0.22,
+      "pronunciation": {}
+    },
+    {
+      "id": "s03b",
+      "sceneId": "apple",
+      "displayText": "TRỌNG LỰC VẪN Ở ĐÓ",
+      "narrationText": "Thật ra, lực hút của Trái Đất vẫn vươn tới Mặt Trăng, dù yếu hơn ở gần mặt đất.",
+      "subtitleText": "Thật ra, lực hút của Trái Đất vẫn vươn tới Mặt Trăng, dù yếu hơn ở gần mặt đất.",
+      "claimIds": [
+        "gravity"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s04",
+      "sceneId": "projectile",
+      "displayText": "NÉM NHANH HƠN…",
+      "narrationText": "Thử tưởng tượng: bạn ném một quả bóng theo phương ngang, từ cùng một độ cao.",
+      "subtitleText": "Thử tưởng tượng: bạn ném một quả bóng theo phương ngang, từ cùng một độ cao.",
+      "claimIds": [
+        "projectile"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s05",
+      "sceneId": "projectile",
+      "displayText": "…ĐI XA HƠN",
+      "narrationText": "Ném càng nhanh, bóng càng đi xa trước khi chạm đất.",
+      "subtitleText": "Ném càng nhanh, bóng càng đi xa trước khi chạm đất.",
+      "claimIds": [
+        "projectile"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s05b",
+      "sceneId": "projectile",
+      "displayText": "ĐI NGANG + RƠI XUỐNG",
+      "narrationText": "Trong lúc đi ngang, quả bóng vẫn rơi xuống. Hai chuyển động diễn ra cùng lúc.",
+      "subtitleText": "Trong lúc đi ngang, quả bóng vẫn rơi xuống. Hai chuyển động diễn ra cùng lúc.",
+      "claimIds": [
+        "projectile"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s06",
+      "sceneId": "cannon",
+      "displayText": "NẾU TRÁI ĐẤT CONG?",
+      "narrationText": "Bây giờ, bỏ qua lực cản không khí và hình dung một Trái Đất tròn.",
+      "subtitleText": "Bây giờ, bỏ qua lực cản không khí và hình dung một Trái Đất tròn.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s07",
+      "sceneId": "cannon",
+      "displayText": "RƠI MÀ KHÔNG CHẠM ĐẤT",
+      "narrationText": "Với tốc độ phù hợp, vật cứ rơi, còn mặt đất cứ cong ra xa bên dưới.",
+      "subtitleText": "Với tốc độ phù hợp, vật cứ rơi, còn mặt đất cứ cong ra xa bên dưới.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s08",
+      "sceneId": "cannon",
+      "displayText": "ĐÓ LÀ QUỸ ĐẠO",
+      "narrationText": "Thế là nó rơi vòng quanh Trái Đất, thay vì đâm xuống mặt đất.",
+      "subtitleText": "Thế là nó rơi vòng quanh Trái Đất, thay vì đâm xuống mặt đất.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.22,
+      "pronunciation": {}
+    },
+    {
+      "id": "s09",
+      "sceneId": "vectors",
+      "displayText": "HAI ĐIỀU CÙNG XẢY RA",
+      "narrationText": "Mặt Trăng cũng vậy. Nó đang chuyển động ngang, theo hướng tiếp tuyến với quỹ đạo.",
+      "subtitleText": "Mặt Trăng cũng vậy. Nó đang chuyển động ngang, theo hướng tiếp tuyến với quỹ đạo.",
+      "claimIds": [
+        "vectors"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s10",
+      "sceneId": "vectors",
+      "displayText": "VẬN TỐC →",
+      "narrationText": "Mũi tên xanh cho biết hướng chuyển động ngay lúc này, chứ không phải một lực đẩy.",
+      "subtitleText": "Mũi tên xanh cho biết hướng chuyển động ngay lúc này, chứ không phải một lực đẩy.",
+      "claimIds": [
+        "vectors"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s11",
+      "sceneId": "vectors",
+      "displayText": "LỰC HẤP DẪN ↓",
+      "narrationText": "Còn lực hấp dẫn, mũi tên vàng, luôn kéo nó về phía Trái Đất.",
+      "subtitleText": "Còn lực hấp dẫn, mũi tên vàng, luôn kéo nó về phía Trái Đất.",
+      "claimIds": [
+        "gravity",
+        "vectors"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s12",
+      "sceneId": "vectors",
+      "displayText": "ĐƯỜNG ĐI LIÊN TỤC CONG",
+      "narrationText": "Lực này liên tục làm đổi hướng chuyển động, bẻ cong đường đi của Mặt Trăng.",
+      "subtitleText": "Lực này liên tục làm đổi hướng chuyển động, bẻ cong đường đi của Mặt Trăng.",
+      "claimIds": [
+        "vectors"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s12b",
+      "sceneId": "vectors",
+      "displayText": "KHÔNG CẦN ĐỘNG CƠ",
+      "narrationText": "Nhìn kỹ: hướng đi luôn thay đổi, nhưng không cần động cơ đẩy nó chạy vòng tròn.",
+      "subtitleText": "Nhìn kỹ: hướng đi luôn thay đổi, nhưng không cần động cơ đẩy nó chạy vòng tròn.",
+      "claimIds": [
+        "vectors"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s13",
+      "sceneId": "escape",
+      "displayText": "NẾU KHÔNG CÒN LỰC?",
+      "narrationText": "Giả sử không còn lực nào tác dụng, nó sẽ bay thẳng theo hướng đang chuyển động.",
+      "subtitleText": "Giả sử không còn lực nào tác dụng, nó sẽ bay thẳng theo hướng đang chuyển động.",
+      "claimIds": [
+        "inertia"
+      ],
+      "pauseAfterSeconds": 0.22,
+      "pronunciation": {}
+    },
+    {
+      "id": "s14",
+      "sceneId": "conclusion",
+      "displayText": "TRĂNG KHÔNG ĐỨNG YÊN",
+      "narrationText": "Vậy Mặt Trăng không hề đứng yên, cũng không thoát khỏi trọng lực.",
+      "subtitleText": "Vậy Mặt Trăng không hề đứng yên, cũng không thoát khỏi trọng lực.",
+      "claimIds": [
+        "gravity",
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s15",
+      "sceneId": "conclusion",
+      "displayText": "RƠI TỰ DO QUANH TRÁI ĐẤT",
+      "narrationText": "Nó đang rơi tự do, liên tục vòng quanh Trái Đất.",
+      "subtitleText": "Nó đang rơi tự do, liên tục vòng quanh Trái Đất.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s15b",
+      "sceneId": "conclusion",
+      "displayText": "LIÊN TỤC LỠ MẶT ĐẤT",
+      "narrationText": "Chính chuyển động ngang giúp nó liên tục lỡ mặt đất.",
+      "subtitleText": "Chính chuyển động ngang giúp nó liên tục lỡ mặt đất.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "s16",
+      "sceneId": "conclusion",
+      "displayText": "RƠI MÃI. KHÔNG CHẠM ĐẤT.",
+      "narrationText": "Một cú rơi không ngừng, mà chẳng chạm đất!",
+      "subtitleText": "Một cú rơi không ngừng, mà chẳng chạm đất!",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.5,
+      "pronunciation": {}
+    }
+  ]
+}

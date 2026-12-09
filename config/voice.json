@@ -3,7 +3,8 @@
   "model": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
   "backend": "onnx",
   "precision": "fp32",
-  "voice": "Thiện Minh",
+  "voice": "Trúc Ly",
   "normalizerVersion": 1,
-  "reviewStatus": "not-reviewed"
+  "reviewStatus": "pending-human-review",
+  "readingRate": 1.07
 }

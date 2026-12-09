@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "nasa-gravity",
+      "url": "https://spaceplace.nasa.gov/what-is-gravity/en/",
+      "title": "What Is Gravity?",
+      "organization": "NASA Space Place",
+      "section": "What else does gravity do?; Gravity in our universe",
+      "usage": "Paraphrased facts only; no images copied.",
+      "accessed": "2026-12-09",
+      "status": "read"
+    },
+    {
+      "id": "esa-orbits",
+      "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits",
+      "title": "Types of orbits",
+      "organization": "European Space Agency",
+      "section": "What is an orbit?; Reaching orbit",
+      "usage": "Original diagrams and script; explanatory cross-check.",
+      "accessed": "2026-12-09",
+      "status": "read"
+    },
+    {
+      "id": "openstax-orbits",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy",
+      "title": "University Physics Volume 1, 13.4 Satellite Orbits and Energy",
+      "organization": "OpenStax, Rice University",
+      "section": "Circular Orbits; Figures 13.12–13.13; Equations 13.7–13.8",
+      "usage": "Paraphrased physics; original diagrams, not copied figures.",
+      "accessed": "2026-12-09",
+      "status": "read"
+    },
+    {
+      "id": "openstax-inertia",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law",
+      "title": "University Physics Volume 1, 5.2 Newton’s First Law",
+      "organization": "OpenStax, Rice University",
+      "section": "Newton’s First Law of Motion; Inertial Reference Frames",
+      "usage": "Counterfactual assumes no net force in the teaching frame.",
+      "accessed": "2026-12-09",
+      "status": "read"
+    },
+    {
+      "id": "vn-khtn6",
+      "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-khoa-hoc-tu-nhien.4492013783",
+      "title": "SGK – Khoa học tự nhiên 6, thư viện số NXB Giáo dục Việt Nam",
+      "organization": "Nhà xuất bản Giáo dục Việt Nam / OLM",
+      "section": "Chương VIII: Bài 40, 41, 43; Chương X: Bài 53",
+      "usage": "Curriculum topic mapping only. No textbook artwork or script copied; edition/year not established.",
+      "accessed": "2026-12-09",
+      "status": "read"
+    }
+  ],
+  "claims": [
+    {
+      "id": "gravity",
+      "statement": "Lực hấp dẫn của Trái Đất làm vật rơi và vẫn tác dụng lên Mặt Trăng.",
+      "sourceIds": [
+        "nasa-gravity",
+        "esa-orbits"
+      ],
+      "status": "verified",
+      "note": "Không nói rằng ngoài không gian không có trọng lực."
+    },
+    {
+      "id": "projectile",
+      "statement": "Trong mô hình bỏ qua lực cản, tăng tốc độ ném ngang làm vật đi xa hơn trước khi chạm đất.",
+      "sourceIds": [
+        "esa-orbits",
+        "openstax-orbits"
+      ],
+      "status": "simplified-model",
+      "note": "Bóng ném ở cùng độ cao, cùng điều kiện; mô hình gần mặt đất khác mô hình trường hấp dẫn trung tâm."
+    },
+    {
+      "id": "orbit",
+      "statement": "Quỹ đạo có thể hiểu là rơi tự do liên tục quanh Trái Đất.",
+      "sourceIds": [
+        "esa-orbits",
+        "openstax-orbits"
+      ],
+      "status": "simplified-model",
+      "note": "Minh họa tròn, tâm Trái Đất cố định, không có khí quyển; không tuyên bố mô hình mô tả đầy đủ quỹ đạo Mặt Trăng thật."
+    },
+    {
+      "id": "vectors",
+      "statement": "Trong mô hình quỹ đạo tròn, vận tốc tiếp tuyến và lực hấp dẫn hướng vào tâm.",
+      "sourceIds": [
+        "openstax-orbits"
+      ],
+      "status": "verified",
+      "note": "Vận tốc không phải một lực; không vẽ lực ly tâm cân bằng trong hệ quy chiếu quán tính."
+    },
+    {
+      "id": "inertia",
+      "statement": "Nếu không có hợp lực, vật giữ chuyển động thẳng đều theo hướng vận tốc lúc đó.",
+      "sourceIds": [
+        "openstax-inertia"
+      ],
+      "status": "verified",
+      "note": "Phản thực tế bỏ mọi lực khác, không chỉ lực hút Trái Đất; ghi rõ GIẢ SỬ."
+    }
+  ]
+}

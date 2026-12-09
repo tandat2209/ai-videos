@@ -30,7 +30,7 @@ export const Storyboard = z.object({...version, episodeId: id,
 export const AudioItem = z.object({id, path: text, samples: z.number().int().positive(),
   sampleRate: z.number().int().positive(), durationSeconds: z.number().positive(), sha256: text,
   cacheKey: text, voice: text, cached: z.boolean(), generationSeconds: z.number().min(0)});
-export const VoiceResult = z.object({...version, provider: z.literal('vieneu'), models: z.unknown(), items: z.array(AudioItem)});
+export const VoiceResult = z.object({...version, provider: z.literal('vieneu'), models: z.unknown(), inputHash: text.optional(), items: z.array(AudioItem)});
 export const Caption = z.object({text, startMs: z.number().min(0), endMs: z.number().positive(),
   timestampMs: z.number().nullable(), confidence: z.number().nullable(), segmentId: id});
 export const Timeline = z.object({...version, episodeId: id, fps: z.literal(30),
@@ -45,9 +45,9 @@ export const Assets = z.object({...version, assets: z.array(z.object({id, path: 
   sha256: text, provenance: text, license: text, durationSeconds: z.number().positive().optional()}))});
 export const Metadata = z.object({...version, title: text, titleOptions: z.array(text).min(1),
   description: text, tags: z.array(text), thumbnailBrief: text, sourceUrls: z.array(z.url()),
-  publishing: z.literal('manual-only'), finalApproval: z.enum(['pending', 'approved'])});
+  publishing: z.literal('manual-only'), finalApproval: z.enum(['pending', 'approved', 'changes-requested'])});
 export const Approvals = z.object({...version, records: z.array(z.object({gate: z.enum(['science-script', 'storyboard', 'final-video']),
-  reviewer: text, at: text, artifactHash: text, decision: z.literal('approved'), evidence: text}))});
+  reviewer: text, at: text, artifactHash: text, decision: z.enum(['approved', 'changes-requested']), evidence: text}))});
 
 export type EpisodeTimeline = z.infer<typeof Timeline>;
 export type EpisodeScript = z.infer<typeof Script>;

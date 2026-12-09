@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "gate": "science-script",
+      "reviewer": "User (Codex chat)",
+      "at": "2026-12-09T01:10:39.511Z",
+      "artifactHash": "af5dda3cd95483d4e33c242e8466090a2a4743778bfcbd55d5990eadd6e7aedf",
+      "decision": "approved",
+      "evidence": "Explicit chat reply: Duyệt cả nội dung và storyboard. Approved approval-preview.md, sources, script and storyboard."
+    },
+    {
+      "gate": "storyboard",
+      "reviewer": "User (Codex chat)",
+      "at": "2026-12-09T01:10:39.771Z",
+      "artifactHash": "3bf5608175a6776f0d5c35dceae1583e0d91a087bd08519df91f823023a2519d",
+      "decision": "approved",
+      "evidence": "Explicit chat reply: Duyệt cả nội dung và storyboard."
+    },
+    {
+      "gate": "science-script",
+      "reviewer": "User (Codex chat)",
+      "at": "2026-12-09T01:12:15.950Z",
+      "artifactHash": "5eb6c21c6641df45a788262fc116341b74ce344cd4d547371d7654903f012869",
+      "decision": "approved",
+      "evidence": "Explicit approval: Duyệt cả nội dung và storyboard. Same reviewed content; hash now excludes generated hook audition measurements."
+    },
+    {
+      "gate": "final-video",
+      "reviewer": "User (Codex chat)",
+      "at": "2026-12-09T01:34:32.894Z",
+      "artifactHash": "8a5f6941d4f832a4465e066034149aa5dd4155d6f21bbe2b1c851dd01eeef299",
+      "decision": "changes-requested",
+      "evidence": "User selected: Cần chỉnh giọng đọc, hình ảnh hoặc nhịp kể. Specific revision details requested and pending."
+    },
+    {
+      "gate": "science-script",
+      "reviewer": "User (Codex chat)",
+      "at": "2026-12-09T01:55:00.648Z",
+      "artifactHash": "bae4590e21a98034475f058af453febe87d9b65d771d9af971258aed027af5cf",
+      "decision": "approved",
+      "evidence": "Original scientific script approved; user explicitly selected revised hook Mặt Trăng vẫn rơi. Sao chưa chạm đất? with Trúc Ly. Remaining scientific narration and claims unchanged."
+    },
+    {
+      "gate": "storyboard",
+      "reviewer": "User (Codex chat)",
+      "at": "2026-12-09T01:55:00.922Z",
+      "artifactHash": "fef8ee5f1768a8e00572b79ba4b0b1c8be071ae7b6bc7a0e78f89d236500e284",
+      "decision": "approved",
+      "evidence": "Original storyboard and visual direction approved. User explicitly selected the revised hook; its opening wording is amended within the same scene sequence and scientific direction."
+    },
+    {
+      "gate": "science-script",
+      "reviewer": "User (Codex chat)",
+      "at": "2026-12-09T01:57:21.621Z",
+      "decision": "approved",
+      "artifactHash": "2c2b68e563c8f8dff320b8b7787b52ee23aebac5d8e02494ad9a2ddeb0575a04",
+      "evidence": "Original science/script approval plus explicit revised hook and Trúc Ly selection. Research status wording now points to the approval ledger; scientific claims and remaining narration are unchanged."
+    }
+  ]
+}

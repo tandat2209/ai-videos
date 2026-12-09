@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "provider": "vieneu",
+  "models": {
+    "schemaVersion": 1,
+    "models": [
+      {
+        "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+        "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+        "license": "see downloaded model card"
+      },
+      {
+        "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+        "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+        "license": "see downloaded model card"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "h1",
+      "path": "episodes/001-moon-orbit/audio/b7aabc9707bc9549c407cb28.wav",
+      "samples": 91791,
+      "sampleRate": 48000,
+      "durationSeconds": 1.9123125,
+      "sha256": "acee57cd7400c0775a8f8aa0b142402116b766a9dc3836307c82c4f0a8669a70",
+      "cacheKey": "b7aabc9707bc9549c407cb282281bdb0b928dfc402dbd4638632cdb567fde622",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 2.504
+    },
+    {
+      "id": "h2",
+      "path": "episodes/001-moon-orbit/audio/4c3d93dbc6a07656562a7ca6.wav",
+      "samples": 80640,
+      "sampleRate": 48000,
+      "durationSeconds": 1.68,
+      "sha256": "36f390239eda6e869901c0c499d3795a69477704e5e55dca8b793867c6d7f2e7",
+      "cacheKey": "4c3d93dbc6a07656562a7ca6af90fce8153e28fa321f26f5b867f664b6395572",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.308
+    },
+    {
+      "id": "h3",
+      "path": "episodes/001-moon-orbit/audio/af4b4cbeddc8e3c442659fda.wav",
+      "samples": 56813,
+      "sampleRate": 48000,
+      "durationSeconds": 1.1836041666666666,
+      "sha256": "1a4ef1ad1b31481fd9341d665a2b5d8e9cc890c5d941276a8074208030c8e94b",
+      "cacheKey": "af4b4cbeddc8e3c442659fdac2cf0298b7cfc3bcb16a2aa9f346094143e87def",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.238
+    },
+    {
+      "id": "h4",
+      "path": "episodes/001-moon-orbit/audio/1fa43f1a5864c05e70707000.wav",
+      "samples": 65340,
+      "sampleRate": 48000,
+      "durationSeconds": 1.36125,
+      "sha256": "fa021e21705dc685329ff1d4235c94a1cf2bbe336110f6096a8697d8e389019a",
+      "cacheKey": "1fa43f1a5864c05e70707000ebf7f367fb2bb020acdc60756020d187d0881f12",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.279
+    },
+    {
+      "id": "h5",
+      "path": "episodes/001-moon-orbit/audio/d9435429fd9c76a5187dd861.wav",
+      "samples": 80499,
+      "sampleRate": 48000,
+      "durationSeconds": 1.6770625,
+      "sha256": "b452ca421fe13e74105c41f2e18d490121dfb5790c850990b84562c42d7c5c95",
+      "cacheKey": "d9435429fd9c76a5187dd861a77c2e339727015e043846ad7d668031d5423cee",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.336
+    },
+    {
+      "id": "s01",
+      "path": "episodes/001-moon-orbit/audio/b7aabc9707bc9549c407cb28.wav",
+      "samples": 91791,
+      "sampleRate": 48000,
+      "durationSeconds": 1.9123125,
+      "sha256": "acee57cd7400c0775a8f8aa0b142402116b766a9dc3836307c82c4f0a8669a70",
+      "cacheKey": "b7aabc9707bc9549c407cb282281bdb0b928dfc402dbd4638632cdb567fde622",
+      "voice": "Trúc Ly",
+      "cached": true,
+      "generationSeconds": 0
+    },
+    {
+      "id": "s02",
+      "path": "episodes/001-moon-orbit/audio/818e8439d3472e0c053552bc.wav",
+      "samples": 141546,
+      "sampleRate": 48000,
+      "durationSeconds": 2.948875,
+      "sha256": "a74a9946ed349fd42527726cf4e5aed77a0652a434c8baa4f138d33267c2c4e7",
+      "cacheKey": "818e8439d3472e0c053552bc11af1fb363c440d346067ff62b8f9a0216833545",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.576
+    },
+    {
+      "id": "s03",
+      "path": "episodes/001-moon-orbit/audio/3a8ac8fd02968adea7bd51d6.wav",
+      "samples": 115095,
+      "sampleRate": 48000,
+      "durationSeconds": 2.3978125,
+      "sha256": "df2988c25cf13e99d3f414800cbd6df0323f86af2772261b29e49b4a26f8a721",
+      "cacheKey": "3a8ac8fd02968adea7bd51d609aeecede03469b8836c794e3b3ad8130702bff6",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.462
+    },
+    {
+      "id": "s03b",
+      "path": "episodes/001-moon-orbit/audio/eb12783302a98ca2cfd3cf2b.wav",
+      "samples": 172224,
+      "sampleRate": 48000,
+      "durationSeconds": 3.588,
+      "sha256": "dee915c2d4172b04edd644ceb559538b2561edc9974f9c56614ab6fa2c6f5de2",
+      "cacheKey": "eb12783302a98ca2cfd3cf2b894846d97d793437b863b4a97725aeda7e5fcb20",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.668
+    },
+    {
+      "id": "s04",
+      "path": "episodes/001-moon-orbit/audio/c7f46a443e13578b75ee5879.wav",
+      "samples": 164350,
+      "sampleRate": 48000,
+      "durationSeconds": 3.423958333333333,
+      "sha256": "f539d9b038f1544f4ccef7a139646c094e66b2f4b36119c994fb99490879f2a1",
+      "cacheKey": "c7f46a443e13578b75ee5879b8d3cf14188aa9e4b5f6c498095c1d8caeea1df0",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.62
+    },
+    {
+      "id": "s05",
+      "path": "episodes/001-moon-orbit/audio/7a0d5c860f2ef0b604778fec.wav",
+      "samples": 113615,
+      "sampleRate": 48000,
+      "durationSeconds": 2.366979166666667,
+      "sha256": "0c70ee01a0df4961cb47cf88209bcd7f2001230fd7c73e8943404c149b60e01d",
+      "cacheKey": "7a0d5c860f2ef0b604778fecbb91060c56f3ff2c48aff97e36ae04b2a18d1693",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.442
+    },
+    {
+      "id": "s05b",
+      "path": "episodes/001-moon-orbit/audio/7ba349091ca2515d4a8e4395.wav",
+      "samples": 175171,
+      "sampleRate": 48000,
+      "durationSeconds": 3.649395833333333,
+      "sha256": "1fe3f28db604b1fb087f792260d823e4726b4f6ee4797278f2a2759b89d53ac7",
+      "cacheKey": "7ba349091ca2515d4a8e4395115a0df0614a8ae60f60cd6d248477e457ce9827",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.655
+    },
+    {
+      "id": "s06",
+      "path": "episodes/001-moon-orbit/audio/8510ef4d371de8dbbe92a212.wav",
+      "samples": 140971,
+      "sampleRate": 48000,
+      "durationSeconds": 2.9368958333333333,
+      "sha256": "4d666070d9a14d86345b4100354f98934ea13a0a560a19368c3fa76071e16f07",
+      "cacheKey": "8510ef4d371de8dbbe92a21297daeb2601f3906d4030df11af31ae5601b9f759",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.536
+    },
+    {
+      "id": "s07",
+      "path": "episodes/001-moon-orbit/audio/4a46af4e7d31df4396287771.wav",
+      "samples": 175352,
+      "sampleRate": 48000,
+      "durationSeconds": 3.6531666666666665,
+      "sha256": "b1b80a44b5e99122065f3838cf322d0d2aa427b1ad95877f3df1722f1297de09",
+      "cacheKey": "4a46af4e7d31df4396287771a387193cbc26510e373f3344b7013a6379f1339f",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.656
+    },
+    {
+      "id": "s08",
+      "path": "episodes/001-moon-orbit/audio/c01f98d6c4142a2efa49dcc8.wav",
+      "samples": 141821,
+      "sampleRate": 48000,
+      "durationSeconds": 2.9546041666666665,
+      "sha256": "b1b2a0432e025ee9c575a02c4a7d7afe7980771d96cd25dab338792fc107d375",
+      "cacheKey": "c01f98d6c4142a2efa49dcc80e73c9e1076db245f41d14ad4a64da9a71e6aeac",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.526
+    },
+    {
+      "id": "s09",
+      "path": "episodes/001-moon-orbit/audio/b20a6ede2203e025139f4e74.wav",
+      "samples": 167763,
+      "sampleRate": 48000,
+      "durationSeconds": 3.4950625,
+      "sha256": "90aa19fc7a9623eff8606c3e2eaa3b93f9d62b03f2bff4e314c4305890089c5f",
+      "cacheKey": "b20a6ede2203e025139f4e74036c875aee28110e979912433fec357f9be64fb4",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.654
+    },
+    {
+      "id": "s10",
+      "path": "episodes/001-moon-orbit/audio/e985c642f79774432e54892a.wav",
+      "samples": 164512,
+      "sampleRate": 48000,
+      "durationSeconds": 3.4273333333333333,
+      "sha256": "12ebc16ee5d74a36a57ea43c988627b48161908704a58e0682ba564d10ca81a5",
+      "cacheKey": "e985c642f79774432e54892a9e682933ae930fb95d271bb1074fe10729f8d4c4",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.681
+    },
+    {
+      "id": "s11",
+      "path": "episodes/001-moon-orbit/audio/a6ca06bedd435eae234fb868.wav",
+      "samples": 148978,
+      "sampleRate": 48000,
+      "durationSeconds": 3.1037083333333335,
+      "sha256": "149561f5e39ae07eb6920f73ce64174647e7fb67d5622c829492c3139cf07dfa",
+      "cacheKey": "a6ca06bedd435eae234fb8681e793f1aee343a79f11842230f2ea5dcb1c39093",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.573
+    },
+    {
+      "id": "s12",
+      "path": "episodes/001-moon-orbit/audio/ad764539107b277ac91da6ae.wav",
+      "samples": 166930,
+      "sampleRate": 48000,
+      "durationSeconds": 3.477708333333333,
+      "sha256": "fe989adf33dfbcac0d4968edbd1a618405b9827e3d80b2662697d11084b39aec",
+      "cacheKey": "ad764539107b277ac91da6ae35a72b6b0ff7e08c47c7132ba768077b5d348361",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.624
+    },
+    {
+      "id": "s12b",
+      "path": "episodes/001-moon-orbit/audio/b316a05e01622b61c0670f38.wav",
+      "samples": 173790,
+      "sampleRate": 48000,
+      "durationSeconds": 3.620625,
+      "sha256": "f5d547eab201b1eae7fbfd3ba7cd1b4a1974c7884a153d1a6305c0930419d1be",
+      "cacheKey": "b316a05e01622b61c0670f3830188184876951b5d223b441aacf80ec982e22ae",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.657
+    },
+    {
+      "id": "s13",
+      "path": "episodes/001-moon-orbit/audio/6fbe8a1ea5cd6e3010ca9b57.wav",
+      "samples": 168111,
+      "sampleRate": 48000,
+      "durationSeconds": 3.5023125,
+      "sha256": "844c799b8aeea60aa4a5e3f6c0a7ff7ebeda73e6d84cf76ecd9897df5acd0767",
+      "cacheKey": "6fbe8a1ea5cd6e3010ca9b57710cd1cbb7fb76fe055c2b7d9046c11995f5da2a",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.643
+    },
+    {
+      "id": "s14",
+      "path": "episodes/001-moon-orbit/audio/74aa9e65bb323e855fc3e2c0.wav",
+      "samples": 131125,
+      "sampleRate": 48000,
+      "durationSeconds": 2.7317708333333335,
+      "sha256": "f273b7c5f93750036da795eb7700c0f2fd2b1e551b75d3cc507328661a5ccd52",
+      "cacheKey": "74aa9e65bb323e855fc3e2c088b420a327e2a2886227987c261307bee2170cc4",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.515
+    },
+    {
+      "id": "s15",
+      "path": "episodes/001-moon-orbit/audio/aadbecfb56a133603d8eaf4e.wav",
+      "samples": 118956,
+      "sampleRate": 48000,
+      "durationSeconds": 2.47825,
+      "sha256": "835a86c347ec4ce8134b20ad1fe0ae0cb73a173267488439850d97d18b300523",
+      "cacheKey": "aadbecfb56a133603d8eaf4eac705a438a14e4bc27b06c39bed9daf97ad1656d",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.447
+    },
+    {
+      "id": "s15b",
+      "path": "episodes/001-moon-orbit/audio/711f8382130bb01df68fed1a.wav",
+      "samples": 106096,
+      "sampleRate": 48000,
+      "durationSeconds": 2.2103333333333333,
+      "sha256": "087e728f82578d5c7761b8dbde06879864b1f2c82d2af1d2672a90a66a254569",
+      "cacheKey": "711f8382130bb01df68fed1ac566651bf76b04e03d0d1901aad2a816faae4221",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.41
+    },
+    {
+      "id": "s16",
+      "path": "episodes/001-moon-orbit/audio/81ea97744a47d970300da5ad.wav",
+      "samples": 92824,
+      "sampleRate": 48000,
+      "durationSeconds": 1.9338333333333333,
+      "sha256": "13322377377de11a86346eb18c0d898dfcbd17d68026d554f422e710a830155d",
+      "cacheKey": "81ea97744a47d970300da5ad74452ad9c29a5e08fd9523f437e82337210d9786",
+      "voice": "Trúc Ly",
+      "cached": false,
+      "generationSeconds": 0.35
+    }
+  ],
+  "inputHash": "5cc47c87974786b53c7324b47e6569082b753bfba60b2b4a48de2de62cb0c064"
+}

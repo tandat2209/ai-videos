@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "selectedId": "h1",
+  "rationale": "Selected h1: names the Moon, creates an honest contradiction, and measures 1.912 s. Scores are editorial, not automated truth checks.",
+  "candidates": [
+    {
+      "id": "h1",
+      "text": "Mặt Trăng vẫn rơi. Sao chưa chạm đất?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 5,
+        "clarity": 5,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 5,
+        "naturalDelivery": 5
+      },
+      "note": "Hai nhịp: sự thật bất ngờ rồi câu hỏi; bỏ đuôi câu gượng à.",
+      "measuredSeconds": 1.9123125,
+      "audioPath": "episodes/001-moon-orbit/audio/b7aabc9707bc9549c407cb28.wav"
+    },
+    {
+      "id": "h2",
+      "text": "Trăng vẫn rơi. Nhưng rơi trượt!",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 5,
+        "clarity": 4,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 4,
+        "naturalDelivery": 5
+      },
+      "note": "Cách nói ngắn, đời thường; cần giải thích rơi vòng quanh để không hiểu rơi trượt theo nghĩa va chạm.",
+      "measuredSeconds": 1.68,
+      "audioPath": "episodes/001-moon-orbit/audio/4c3d93dbc6a07656562a7ca6.wav"
+    },
+    {
+      "id": "h3",
+      "text": "Sao Mặt Trăng chưa chạm đất?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 4,
+        "clarity": 5,
+        "engagement": 4,
+        "visualPotential": 5,
+        "accuracy": 5,
+        "naturalDelivery": 5
+      },
+      "note": "Tự nhiên và rõ; ít bất ngờ hơn lựa chọn đầu.",
+      "measuredSeconds": 1.1836041666666666,
+      "audioPath": "episodes/001-moon-orbit/audio/af4b4cbeddc8e3c442659fda.wav"
+    },
+    {
+      "id": "h4",
+      "text": "Trọng lực kéo Mặt Trăng đi đâu?",
+      "scores": {
+        "curiosity": 4,
+        "surprise": 4,
+        "clarity": 4,
+        "engagement": 4,
+        "visualPotential": 4,
+        "accuracy": 5,
+        "naturalDelivery": 5
+      },
+      "note": "Dễ nói nhưng chưa nêu rõ mâu thuẫn.",
+      "measuredSeconds": 1.36125,
+      "audioPath": "episodes/001-moon-orbit/audio/1fa43f1a5864c05e70707000.wav"
+    },
+    {
+      "id": "h5",
+      "text": "Rơi không ngừng, mà không chạm đất?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 5,
+        "clarity": 4,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 5,
+        "naturalDelivery": 5
+      },
+      "note": "Hấp dẫn, nhưng cần hình Mặt Trăng để có ngữ cảnh ngay.",
+      "measuredSeconds": 1.6770625,
+      "audioPath": "episodes/001-moon-orbit/audio/d9435429fd9c76a5187dd861.wav"
+    }
+  ]
+}

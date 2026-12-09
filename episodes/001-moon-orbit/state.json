@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "stages": {
+    "voice": {
+      "status": "completed",
+      "completedAt": "2026-12-09T01:42:49.575Z",
+      "inputHash": "5cc47c87974786b53c7324b47e6569082b753bfba60b2b4a48de2de62cb0c064",
+      "outputs": {
+        "/Users/datnguyen/Projects/ai-videos/episodes/001-moon-orbit/voice.json": "1bb0d6fe1e6f9c40073e2eb0fe5b54dcb15d239fe4dc0800f7ab7099935f61db"
+      }
+    },
+    "timeline": {
+      "status": "completed",
+      "completedAt": "2026-12-09T01:43:27.097Z",
+      "inputHash": "b264c1f434d1dc9fd9f6bd7a57641d1da80a890251c238782386fbb28942de00",
+      "outputs": {
+        "/Users/datnguyen/Projects/ai-videos/episodes/001-moon-orbit/timeline.json": "b1d037216aa30ec15f22e600b06393979436a7108cdd02ebf2344c8cc7bd45f9",
+        "/Users/datnguyen/Projects/ai-videos/public/episodes/001-moon-orbit/narration.wav": "dc52c35f59ac3a2b2f84870163568db83cba4c70af5160e4fdfcbf2377bf26c7",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/subtitles.srt": "5fcc79688a5a3619b8d057664837370059e7a223d75bb8285a9b2177ad0723bc"
+      }
+    },
+    "preview": {
+      "status": "completed",
+      "completedAt": "2026-12-09T01:59:32.213Z",
+      "inputHash": "224211113903fdd4022f4bf33a1afc5eb0b016900963fa8ec4934d0745d5edeb",
+      "outputs": {
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/preview.json": "53ad8dab9342b6e19f98b75a4136868804c5de3dda0c6b50bc0e2a975b4f0811",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00000.png": "a0075dc0328d5c55b730a211deee3a047b666bce0e33a312eb3c0a2c84238fca",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00010.png": "cadacf304a5bc4ba328f8d0deb8553b7ecf536684dc168393895fe698d397ada",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00020.png": "fb5962f84bdf8d93e82dd70a850c9dc29587ddc58dc830b158b4f71aed4d21d5",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00026.png": "f7772a53987a13ed4d40fb19bbe8d6613c225eb08f85409f83cfd98dc486de5c",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00028.png": "e1423463f299daaa178f08a7837d142e6a97f6d9c647620b319643b6801f950c",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00045.png": "fa7a9d4265ada8d84631ec9f4c7d2fdd91dfafcaa6b3bf5da0612e1ef3412755",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00056.png": "dd4dd7fedfcd0a77955f4eac62fd26bfbe439f5384bf7b5e8af280f3a8968b2c",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00057.png": "59e4187618f626cd66d233a3f16fd9a9d45ed65cbb0ba0621d240d4031441fb6",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00067.png": "a35e4adbebefe384bfc0f91926185f1a0d2ca87c1f9da63406b7333b407d2189",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00098.png": "6f578843e0ef4a534565108096d1eb7bb28120daeeb7a6101139b7b9c449f712",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00177.png": "37b8efc92d9f50168f7ea9b52f7c1a0bc564d667a75e4323058bc9cd1fc3aae1",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00189.png": "cfb71d762cf87774c57008a53fbc00710453fc29226bfe3faab551131baab1a2",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00268.png": "974a2e0d20c9b591b2179e36fa3df47abc16e8c96c49d538f2460c376c7fd526",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00321.png": "9bec89c50707b189c2a74d6a857b73966c37f5a5b206903cb66a4a784db071ca",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00322.png": "6677f48d4332704658e669c3f883bfcac8402bf8e2a1e0364f9012ff34f20b83",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00332.png": "72cf55cdcf344e86dad8d6a602847605f3f14b050d7813e7d2cbe3125fb8ce73",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00370.png": "7d5ee0c6bdae1aecc4eb3777ae13f3badf1f221fd145c90ce7f746cad7771669",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00454.png": "2d91e801869f5fbc8b07180f9b3cd1f741259516d8bc2dc3bb4e126131ae38e2",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00460.png": "ae1bb670304892eaa1ffb44e7e620d909c727aa4eb2c419c6a85f4cfadbb77e9",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00543.png": "f907e94c0c7df2cfcf069f18efb734307124990cd96250072fc9fc0e401da253",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00597.png": "38ba18e1743798fc037124eb9b457bb652c5f55db1c29a7d3f68bffd7bda5e73",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00598.png": "deab36f77a401788f78d3f09bfcdc85f6da2d24e2c03933dd697dd1b5cc258ad",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00608.png": "fe7981cce727520bb27cc7117330dc9518f77954184f0f420c49def55d4078dc",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00638.png": "b9152b9f3d4d37433d6d18a70b2730a326f14331e1cda0c9f4786790a0cfa372",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00734.png": "5671575a2e94eaa306cb4db64267f95d31a9b30b8950445babf40d9d7ed980eb",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00738.png": "541079cf3f930d4f8c73a17624ae5bc98749b7a013bbecfd57eb0cd3d15b4f08",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00830.png": "58ea642dd4ce04e17b2277d0f75797a672971ca9c5dd1406091052aa0abe94b4",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00878.png": "d0230fdacbd6f0fee32397ad4876a5a7c75f38f52f80744aa10c6c4e4bd155e6",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00879.png": "c591229ca8bf0c3cb44a91e4e39712e020997a7da5454d49a971794db12fe733",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00889.png": "949383620dcba541b8cbbdd305484592ce9080d4cfd22af67cdd8e18c6afc2eb",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-00927.png": "cf3b5dd361ac86ae272f0dd818091ed9ed334208bae275370c1312ed364b722c",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01028.png": "32613a599d11315140dcb1fd2c239e09bc34a434eb884b866f151faebfb043b8",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01123.png": "17d2a38d64c35ad5ec625a7944fedbfb75fbc591581c5b1cf61442ed475af5a3",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01128.png": "f25833c0d1ca073fe5ea9e0145fba900454f682a11fb0859cffaf74137290262",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01219.png": "5c37fdd17d2a922e563421d33a093043b081a6303c2117e997701d40072434b1",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01322.png": "9c7a0828645896e077c358c7ad06b469527948ce8d4a52ab2ec1602da77de0f7",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01376.png": "0a9dee4f2d0134ab362300cb06d3c6ba4ddd09f0265814e9e414681fba936f5f",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01377.png": "44957367428db853a0c5c30f4214d52254f18af099cd2154a54443f87cfbe8f7",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01387.png": "fdbcdd023602f3ad0542c1b7344053541d76de0162ea0df78c513accb258b31b",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01426.png": "032f4af776b23891a2f285de6dc7dc9324f1edcf183171164738f91ee7c05c87",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01429.png": "270644dbe7136737219046e535f44b7e0138a7afbb5b832337d2ba10ff6549b3",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01481.png": "b257c2b21a215b9c739affc20e7792ff763fbe853abd03adf4c14338d8a8d514",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01482.png": "4e84782cd45a223df85c282442a04a31c00f313d48baebde3fb56597b7871ed4",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01492.png": "be358fab5b87bca7ebed7617a34023c378ab5c9f0e00da1b098ccedfbf796436",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01520.png": "1c3b920e496d206ce4b551e84b9bbb9924dec93651f85b0cfa07523cf97a1308",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01597.png": "e02556be3659aa4d9ee6114aaf5962b9f093787f5b7f30459819bab955dc9628",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01626.png": "f957a591076a3c6ad56a837aa5526d636592b0842329fbb2d977a5ac59a5815f",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01666.png": "8c69b55adffbcbed6df6f1e1632cdff9bb7b86cca3de33f19a9a31c2cba9a29c",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01728.png": "3ecbcb27f1382bc3b608d8962d89e3cf3aa0acdc806a669519d25420283fe45f",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/preview-horizontal/frame-01770.png": "90dce13e70fecd5a13987b10722fd0aec0798756f9231eb41a2e83abb981874f"
+      }
+    },
+    "render": {
+      "status": "completed",
+      "completedAt": "2026-12-09T01:55:55.967Z",
+      "inputHash": "224211113903fdd4022f4bf33a1afc5eb0b016900963fa8ec4934d0745d5edeb",
+      "outputs": {
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/pilot-vertical.mp4": "12f5d727bd2b2ff8fdcb010a8153b667a86b20fe9a589dfe5c112369c4f5d08b",
+        "/Users/datnguyen/Projects/ai-videos/episodes/001-moon-orbit/render.json": "3195471a80d62fba8370dcf1a49f15aeb20e91b5f8ceeddd6243fd17212de9ff",
+        "/Users/datnguyen/Projects/ai-videos/out/001-moon-orbit/thumbnail.png": "c71c83193d29f629ea305240cc08deadae6e4bdc42101142f61c40b98d97da6e"
+      }
+    }
+  }
+}

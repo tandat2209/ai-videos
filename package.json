@@ -20,7 +20,8 @@
     "episode:preview": "node --import tsx scripts/cli.ts preview",
     "episode:review": "node --import tsx scripts/cli.ts review",
     "episode:render": "node --import tsx scripts/cli.ts render",
-    "episode:approve": "node --import tsx scripts/cli.ts approve"
+    "episode:approve": "node --import tsx scripts/cli.ts approve",
+    "episode:request-changes": "node --import tsx scripts/cli.ts changes"
   },
   "engines": {
     "node": ">=22.13"

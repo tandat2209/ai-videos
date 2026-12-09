@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "title": "Mặt Trăng vẫn rơi. Sao chưa chạm đất?",
+  "titleOptions": [
+    "Mặt Trăng vẫn rơi. Sao chưa chạm đất?",
+    "Vì sao Mặt Trăng không rơi xuống Trái Đất?",
+    "Rơi mà không chạm đất: bí mật quỹ đạo Mặt Trăng"
+  ],
+  "description": "Mặt Trăng vẫn chịu lực hấp dẫn. Cùng nhìn chuyển động ngang và cú rơi liên tục để hiểu quỹ đạo.\n\nGiải mã quanh ta · Tập 01\nMô hình minh họa được đơn giản hóa, không theo tỉ lệ. Quỹ đạo tròn là mô hình dạy học; không phải mô phỏng đầy đủ hệ Trái Đất–Mặt Trăng.\nGiọng đọc AI cục bộ: VieNeu-TTS v3 Turbo.\n\nNguồn tham khảo:\nhttps://spaceplace.nasa.gov/what-is-gravity/en/\nhttps://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits\nhttps://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy\nhttps://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law\nhttps://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-khoa-hoc-tu-nhien.4492013783",
+  "tags": [
+    "khoa học",
+    "Mặt Trăng",
+    "lực hấp dẫn",
+    "quỹ đạo",
+    "Giải mã quanh ta",
+    "Khoa học tự nhiên 6"
+  ],
+  "thumbnailBrief": "Hai nhịp chữ VẪN RƠI / SAO CHƯA CHẠM ĐẤT?; mô hình chuyển động thật, không dùng đuôi câu à.",
+  "sourceUrls": [
+    "https://spaceplace.nasa.gov/what-is-gravity/en/",
+    "https://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits",
+    "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy",
+    "https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law",
+    "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-khoa-hoc-tu-nhien.4492013783"
+  ],
+  "publishing": "manual-only",
+  "finalApproval": "pending"
+}

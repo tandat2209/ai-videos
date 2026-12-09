@@ -3,7 +3,7 @@
 **Series:** Giải mã quanh ta  
 **Audience:** Vietnamese students aged 11–15 and curious general audiences  
 **Prepared:** 9 December 2026, Asia/Ho_Chi_Minh  
-**Status:** Phase 1 complete; implementation awaits the user's approval.
+**Status:** Remaining phases authorized on 9 December 2026. Foundation, local TTS, CLI, skills and the first pilot are implemented. Revision 2 is rendered at 59.051 seconds with the user-selected hook and Trúc Ly narrator; final approval is pending.
 
 ## 1. Recommendation and scope
 
@@ -11,7 +11,7 @@ Build a small, local, file-based production system in this directory. TypeScript
 
 Start with one complete Moon-orbit pilot. Extract components as the pilot needs them. Agents assist research and author structured artifacts through documented skills; no autonomous agent scheduler, database, application backend, cloud renderer, or paid generation API is required.
 
-**Only `PLAN.md` is delivered in this phase.** No project scaffold, Git repository, dependencies, downloaded models, agent skills, episode artifacts, narration, or renders have been created. Commands below are future instructions, not reports of execution. The user explicitly requested approval before implementation; that is the reason work stops here.
+**Phase 1 snapshot:** Only `PLAN.md` was delivered before implementation approval. The environment and repository research below describe that initial inspection. The user subsequently authorized the remaining phases; see the execution record at the end for current progress.
 
 ## 2. Local environment check
 
@@ -448,4 +448,12 @@ The first Phase 2 skills may be concise, evolving instructions; finish and valid
 | Upstream license obligations grow through copied frameworks | Use Remotion/VieNeu packages deliberately; do not import OpenMontage/Zulgo source or install Manim in the pilot. |
 | Scope expands into a general media platform | Complete the Moon episode first. Keep a single CLI project, local artifacts, three human gates, and manual publishing. |
 
-The proposed architecture, phase boundaries, and dependency choices are ready for review. **Next action requires the user's approval to begin Phase 2.**
+The user approved proceeding through the remaining phases on 9 December 2026. The initial implementation follows this architecture; production review decisions are recorded separately from implementation authorization.
+
+## 14. Execution record
+
+- Phase 2: Remotion 4.0.549, React 19, TypeScript, Zod, Three.js/Fiber and matching Remotion packages installed. Git, repository instructions, local fonts, configuration and artifact validation created.
+- Phase 3: Local VieNeu 3.8.7 ONNX/CPU synthesis works with pinned v3 Turbo/codec revisions. WAV caching, measured phrase timing, assembly, loudness processing and SRT generation are implemented. A cache-only rerun reused all 25 hook/narration jobs.
+- Phase 4: The user approved the initial science/script and storyboard. A 1080×1920, 30 FPS H.264/AAC pilot was rendered at 68.139 seconds. The full file decoded successfully; true peak measured −1.4 dBFS. The user requested a more natural hook and a less sleepy narrator, so that version remains unapproved.
+- Phase 5: The pilot's SVG/3D components, provider boundary, stage hashes, CLI handoffs and twelve validated custom skills were extracted. This proves the first episode workflow, not a finished library for every science subject or a second fully produced episode.
+- Revision 2 completed: user selected “Mặt Trăng vẫn rơi. Sao chưa chạm đất?” and Trúc Ly. The final encoded video is 59.051 s at 1080×1920/30 FPS; true peak −1.5 dBFS, with all technical checks passing. Revised source/encoded frames and the thumbnail were inspected. Version 1 is archived by checksum. Final human review and manual publishing remain separate.

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "001-moon-orbit",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "segmentIds": [
+        "s01"
+      ],
+      "title": "VẪN RƠI.\nSAO CHƯA CHẠM ĐẤT?",
+      "learningPurpose": "Tạo tò mò bằng một câu hỏi ngắn.",
+      "visual": "Hai nhịp chữ lớn: VẪN RƠI rồi SAO CHƯA CHẠM ĐẤT?; Trăng di chuyển trên cung tròn quanh Trái Đất; mũi tên vàng hướng vào tâm. Điểm đổi nhịp được tinh chỉnh theo clip hook đo thật.",
+      "modelNote": "Minh họa đơn giản — không theo tỉ lệ.",
+      "provisionalStartSeconds": 0,
+      "provisionalEndSeconds": 3
+    },
+    {
+      "id": "apple",
+      "kind": "apple",
+      "segmentIds": [
+        "s02",
+        "s03",
+        "s03b"
+      ],
+      "title": "TÁO RƠI.\nCÒN TRĂNG?",
+      "learningPurpose": "Đặt mâu thuẫn quen thuộc, không xác nhận hiểu lầm.",
+      "visual": "Táo rơi một lần; camera chuyển sang mô hình Trái Đất–Mặt Trăng.",
+      "modelNote": "Minh họa đơn giản — không theo tỉ lệ.",
+      "provisionalStartSeconds": 3,
+      "provisionalEndSeconds": 11
+    },
+    {
+      "id": "projectile",
+      "kind": "projectile",
+      "segmentIds": [
+        "s04",
+        "s05",
+        "s05b"
+      ],
+      "title": "NÉM NHANH HƠN.\nĐI XA HƠN.",
+      "learningPurpose": "Tách chuyển động ngang và rơi xuống.",
+      "visual": "Ba quả bóng xuất phát cùng độ cao; tốc độ ngang khác nhau, cùng gia tốc rơi.",
+      "modelNote": "Mô hình gần mặt đất — bỏ qua lực cản.",
+      "provisionalStartSeconds": 11,
+      "provisionalEndSeconds": 22
+    },
+    {
+      "id": "cannon",
+      "kind": "cannon",
+      "segmentIds": [
+        "s06",
+        "s07",
+        "s08"
+      ],
+      "title": "RƠI…\nVÒNG QUANH.",
+      "learningPurpose": "Mặt đất cong và quỹ đạo khép kín.",
+      "visual": "Trái Đất tròn; ba đường phóng chậm, nhanh, tốc độ quỹ đạo từ cùng điểm.",
+      "modelNote": "Mô hình đơn giản — không theo tỉ lệ. Bỏ qua khí quyển và các thiên thể khác.",
+      "provisionalStartSeconds": 22,
+      "provisionalEndSeconds": 35
+    },
+    {
+      "id": "vectors",
+      "kind": "vectors",
+      "segmentIds": [
+        "s09",
+        "s10",
+        "s11",
+        "s12",
+        "s12b"
+      ],
+      "title": "ĐI NGANG.\nKÉO VÀO.",
+      "learningPurpose": "Phân biệt vận tốc và lực, giải thích đổi hướng.",
+      "visual": "Quỹ đạo tròn chuyển động, mũi tên xanh tiếp tuyến và vàng hướng tâm; lần lượt xuất hiện theo lời.",
+      "modelNote": "Mô hình đơn giản — không theo tỉ lệ. Bỏ qua khí quyển và các thiên thể khác.",
+      "provisionalStartSeconds": 35,
+      "provisionalEndSeconds": 49
+    },
+    {
+      "id": "escape",
+      "kind": "escape",
+      "segmentIds": [
+        "s13"
+      ],
+      "title": "KHÔNG CÒN LỰC?\nBAY THẲNG.",
+      "learningPurpose": "Kiểm tra bằng phản thực tế có gắn nhãn.",
+      "visual": "GIẢ SỬ KHÔNG CÓ HỢP LỰC; Trăng rời quỹ đạo theo tiếp tuyến, vệt thẳng.",
+      "modelNote": "Mô hình đơn giản — không theo tỉ lệ. Bỏ qua khí quyển và các thiên thể khác.",
+      "provisionalStartSeconds": 49,
+      "provisionalEndSeconds": 55
+    },
+    {
+      "id": "conclusion",
+      "kind": "conclusion",
+      "segmentIds": [
+        "s14",
+        "s15",
+        "s15b",
+        "s16"
+      ],
+      "title": "RƠI TỰ DO.\nQUANH TRÁI ĐẤT.",
+      "learningPurpose": "Trả lời trọn vẹn câu hỏi.",
+      "visual": "Mô hình 3D Trái Đất và Mặt Trăng trên quỹ đạo; kết bằng câu trả lời, tên series nhỏ.",
+      "modelNote": "Mô hình đơn giản — không theo tỉ lệ. Bỏ qua khí quyển và các thiên thể khác.",
+      "provisionalStartSeconds": 55,
+      "provisionalEndSeconds": 62
+    }
+  ]
+}
