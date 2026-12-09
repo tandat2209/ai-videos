@@ -1,0 +1,8 @@
+{
+  "name": "Giải mã quanh ta",
+  "language": "vi-VN",
+  "audience": "Học sinh 11–15 tuổi và người yêu khoa học",
+  "fps": 30,
+  "formats": {"vertical": [1080, 1920], "horizontal": [1920, 1080]},
+  "publishing": "manual-only"
+}

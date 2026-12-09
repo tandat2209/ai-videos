@@ -1,0 +1,10 @@
+{
+  "navy": "#071426",
+  "cyan": "#38D9ED",
+  "yellow": "#FFD166",
+  "white": "#F3F7FC",
+  "muted": "#A5B6C9",
+  "fontFamily": "Be Vietnam Pro",
+  "verticalSafeArea": {"top": 180, "right": 110, "bottom": 360, "left": 86},
+  "safeAreaNote": "Project defaults; inspect against the publishing app UI."
+}

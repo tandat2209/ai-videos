@@ -1,0 +1,54 @@
+{
+  "name": "giai-ma-quanh-ta",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Vietnamese science video factory with Remotion and VieNeu-TTS",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src scripts tests",
+    "check": "node --import tsx tests/check.ts",
+    "topic:discover": "node --import tsx scripts/cli.ts topic",
+    "episode:create": "node --import tsx scripts/cli.ts create",
+    "episode:research": "node --import tsx scripts/cli.ts research",
+    "episode:script": "node --import tsx scripts/cli.ts script",
+    "episode:validate": "node --import tsx scripts/cli.ts validate",
+    "episode:status": "node --import tsx scripts/cli.ts status",
+    "episode:voice": "node --import tsx scripts/cli.ts voice",
+    "episode:timeline": "node --import tsx scripts/cli.ts timeline",
+    "episode:preview": "node --import tsx scripts/cli.ts preview",
+    "episode:review": "node --import tsx scripts/cli.ts review",
+    "episode:render": "node --import tsx scripts/cli.ts render",
+    "episode:approve": "node --import tsx scripts/cli.ts approve"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/captions": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "three": "0.187.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "eslint": "10.16.0",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0"
+  }
+}

@@ -1,0 +1,14 @@
+# Giải mã quanh ta — repository instructions
+
+Build original Vietnamese science stories for ages 11–15. The user has approved implementation of all phases. They explicitly requested **no TDD workflow**; use focused checks and real media smoke tests instead.
+
+- Use TypeScript, React, Remotion, SVG and frame-driven Three.js. Prefer local VieNeu-TTS; never silently substitute a paid API.
+- Read `PLAN.md`, the episode research, and the applicable `.agents/skills/*/SKILL.md` before changing a production stage.
+- Every central scientific claim needs a real, read source. Mark approximations and diagrams not to scale. Never invent curriculum pages, references, human approval, or visual inspection.
+- Keep display, narration, and subtitle text separate. Final timings come from measured audio, never estimated reading speed.
+- Use frame-derived animation, pure physical models, and deterministic geometry. No accumulated real-time animation state.
+- Draft generation and review renders are authorized. Record science/script, storyboard, and final-video human approval separately; unapproved outputs remain drafts. Never publish automatically.
+- Preserve source audio and model/provider settings. Invalidate dependent artifacts when inputs change.
+- Use a local file pipeline, not a database/backend or multi-agent production orchestrator.
+- Run `npm run typecheck`, `npm run lint`, and the focused checks for changed behavior. Inspect real representative frames and the actual encoded video.
+- Do not commit environments, model weights, generated media, caches, or secrets.

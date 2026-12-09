@@ -1,0 +1,9 @@
+{
+  "provider": "vieneu",
+  "model": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+  "backend": "onnx",
+  "precision": "fp32",
+  "voice": "Thiện Minh",
+  "normalizerVersion": 1,
+  "reviewStatus": "not-reviewed"
+}

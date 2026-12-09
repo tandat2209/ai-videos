@@ -1,0 +1,9 @@
+node_modules/
+out/
+.cache/
+public/episodes/
+services/tts/.venv/
+services/tts/.models/
+.env*
+*.log
+.DS_Store

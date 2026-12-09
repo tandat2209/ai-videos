@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {
+      "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+      "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+      "license": "see downloaded model card"
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+      "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+      "license": "see downloaded model card"
+    }
+  ]
+}
