@@ -131,7 +131,11 @@ export function stageHash(path: string, stage: string): string {
     : stage === 'timeline' ? ['script.json', 'storyboard.json', 'voice.json']
     : ['timeline.json', 'script.json', 'storyboard.json'];
   const inputs: unknown[] = files.map(f => [f, existsSync(join(path, f)) ? fileHash(join(path, f)) : null]);
-  if (['preview', 'render'].includes(stage)) inputs.push(treeHash(join(root, 'src')), fileHash(join(root, 'config/visual-theme.json')));
+  if (['preview', 'render'].includes(stage)) {
+    inputs.push(treeHash(join(root, 'src')), fileHash(join(root, 'config/visual-theme.json')), fileHash(join(path, 'assets.json')));
+    const assets = Assets.parse(readJson(join(path, 'assets.json')));
+    inputs.push(assets.assets.map(asset => [asset.path, existsSync(publicAsset(asset.path)) ? fileHash(publicAsset(asset.path)) : null]));
+  }
   return hash(JSON.stringify(inputs));
 }
 export function completeStage(path: string, stage: string, outputs: string[]): void {

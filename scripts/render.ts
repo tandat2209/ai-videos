@@ -7,8 +7,13 @@ import {completeStage, gateStatus, isApproved, loadEpisode, loadTimeline, stageH
 import {fileHash, probe, publicAsset, readJson, root, writeJson} from './files';
 
 const chromiumOptions = {gl: 'angle' as const};
-function formatId(format: string): string {
+function formatId(format: string, episodeId = '001-moon-orbit'): string {
   if (!['vertical', 'horizontal'].includes(format)) throw new Error('Format must be vertical or horizontal.');
+  if (episodeId === '006-sound-echo') {
+    if (format !== 'vertical') throw new Error('The sound draft is authored for vertical video.');
+    return 'SoundEchoVertical';
+  }
+  if (episodeId !== '001-moon-orbit') throw new Error('No composition registered for episode ' + episodeId + '.');
   return format === 'vertical' ? 'MoonOrbitVertical' : 'MoonOrbitHorizontal';
 }
 async function renderingContext(path: string, format: string) {
@@ -17,7 +22,7 @@ async function renderingContext(path: string, format: string) {
   const browser = await openBrowser('chrome', {chromiumOptions});
   const inputProps = {timeline};
   try {
-    const composition = await selectComposition({serveUrl, id: formatId(format), inputProps, puppeteerInstance: browser, chromiumOptions});
+    const composition = await selectComposition({serveUrl, id: formatId(format, timeline.episodeId), inputProps, puppeteerInstance: browser, chromiumOptions});
     return {serveUrl, browser, inputProps, composition, timeline};
   } catch (error) {await browser.close({silent: true}); throw error;}
 }
@@ -39,6 +44,9 @@ export async function preview(path: string, format: string): Promise<void> {
   const onBrowserLog = (log: BrowserLog) => {if (log.text.includes('_LAYOUT ')) logs.push(log.text);};
   const images: string[] = [];
   try {
+    // Settle Chromium's initial compositor before comparing nonsequential frames.
+    await renderStill({serveUrl: c.serveUrl, composition: c.composition, inputProps: c.inputProps,
+      puppeteerInstance: c.browser, chromiumOptions, frame: 0, imageFormat: 'png'});
     for (const frame of ordered) {
       const image = join(out, `frame-${String(frame).padStart(5, '0')}.png`);
       await renderStill({serveUrl: c.serveUrl, composition: c.composition, inputProps: c.inputProps,
@@ -91,7 +99,7 @@ export async function render(path: string, format: string, draft: boolean): Prom
       concurrency: 2, isProduction: false, overwrite: true,
       onProgress: ({progress}) => {const p = Math.floor(progress * 20) * 5;
         if (p !== lastProgress) {console.log(`Rendering ${format}: ${p}%`); lastProgress = p;}}});
-    const cover = await selectComposition({serveUrl: c.serveUrl, id: 'MoonOrbitCover', puppeteerInstance: c.browser, chromiumOptions});
+    const cover = await selectComposition({serveUrl: c.serveUrl, id: c.timeline.episodeId === '006-sound-echo' ? 'SoundEchoCover' : 'MoonOrbitCover', puppeteerInstance: c.browser, chromiumOptions});
     await renderStill({serveUrl: c.serveUrl, composition: cover, puppeteerInstance: c.browser,
       chromiumOptions, frame: 0, output: join(out, 'thumbnail.rendering.png'), imageFormat: 'png'});
   } finally {await c.browser.close({silent: true});}

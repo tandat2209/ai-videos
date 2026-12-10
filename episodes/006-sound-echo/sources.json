@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "openstax-sound",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves",
+      "title": "17.1 Sound Waves",
+      "organization": "OpenStax",
+      "section": "Speaker and air molecules; Figure 17.3; Models Describing Sound",
+      "accessed": "2026-12-10",
+      "status": "read",
+      "usage": "Đối chiếu kiến thức và diễn giải nguyên bản; không sao chép hình, audio hay văn bản nguồn. Nguồn HOC247 là thứ cấp, không chứng nhận đã đọc SGK."
+    },
+    {
+      "id": "openstax-sound-basic",
+      "url": "https://openstax.org/books/college-physics-2e/pages/17-1-sound",
+      "title": "17.1 Sound",
+      "organization": "OpenStax",
+      "section": "Figures 17.3–17.6; pressure variations and eardrum",
+      "accessed": "2026-12-10",
+      "status": "read",
+      "usage": "Đối chiếu kiến thức và diễn giải nguyên bản; không sao chép hình, audio hay văn bản nguồn. Nguồn HOC247 là thứ cấp, không chứng nhận đã đọc SGK."
+    },
+    {
+      "id": "openstax-speed",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+      "title": "17.2 Speed of Sound",
+      "organization": "OpenStax",
+      "section": "Speed of Sound in Various Media; equation 17.7",
+      "accessed": "2026-12-10",
+      "status": "read",
+      "usage": "Đối chiếu kiến thức và diễn giải nguyên bản; không sao chép hình, audio hay văn bản nguồn. Nguồn HOC247 là thứ cấp, không chứng nhận đã đọc SGK."
+    },
+    {
+      "id": "sfu-echo",
+      "url": "https://www.sfu.ca/sonic-studio-webdav/handbook/Echo.html",
+      "title": "Echo",
+      "organization": "Simon Fraser University, Handbook for Acoustic Ecology",
+      "section": "Definition; delay, masking and relative intensity",
+      "accessed": "2026-12-10",
+      "status": "read",
+      "usage": "Đối chiếu kiến thức và diễn giải nguyên bản; không sao chép hình, audio hay văn bản nguồn. Nguồn HOC247 là thứ cấp, không chứng nhận đã đọc SGK."
+    },
+    {
+      "id": "sfu-reverberation",
+      "url": "https://www.sfu.ca/sonic-studio-webdav/handbook/Reverberation.html",
+      "title": "Reverberation",
+      "organization": "Simon Fraser University, Handbook for Acoustic Ecology",
+      "section": "Multiple reflections; absorption coefficient and reverberation time; speech clarity",
+      "accessed": "2026-12-10",
+      "status": "read",
+      "usage": "Đối chiếu kiến thức và diễn giải nguyên bản; không sao chép hình, audio hay văn bản nguồn. Nguồn HOC247 là thứ cấp, không chứng nhận đã đọc SGK."
+    },
+    {
+      "id": "iom3-absorption",
+      "url": "https://www.iom3.org/resource/acoustics-in-action-designing-in-sound-control.html",
+      "title": "Acoustics in action – designing in sound control",
+      "organization": "Institute of Materials, Minerals & Mining; Dr Han Zhang",
+      "section": "Absorption versus insulation; porous materials; polyurethane foams; textile-based materials",
+      "accessed": "2026-12-10",
+      "status": "read",
+      "usage": "Đối chiếu kiến thức và diễn giải nguyên bản; không sao chép hình, audio hay văn bản nguồn. Nguồn HOC247 là thứ cấp, không chứng nhận đã đọc SGK."
+    },
+    {
+      "id": "hoc247-ctst12",
+      "url": "https://hoc247.net/khoa-hoc-tu-nhien-7/bai-12-mo-ta-song-am-l13425.html",
+      "title": "Khoa học tự nhiên 7 Chân trời sáng tạo Bài 12: Mô tả sóng âm",
+      "organization": "HOC247",
+      "section": "1.1 Sóng âm; 1.2 Môi trường truyền âm; 1.3 Sự truyền sóng âm trong không khí; Luyện tập",
+      "accessed": "2026-12-10",
+      "status": "read",
+      "usage": "Đối chiếu kiến thức và diễn giải nguyên bản; không sao chép hình, audio hay văn bản nguồn. Nguồn HOC247 là thứ cấp, không chứng nhận đã đọc SGK."
+    }
+  ],
+  "claims": [
+    {
+      "id": "sound-source",
+      "statement": "Màng loa dao động tạo vùng nén–dãn lan trong không khí.",
+      "sourceIds": [
+        "openstax-sound",
+        "hoc247-ctst12"
+      ],
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "id": "particle-motion",
+      "statement": "Trong mô hình âm tuyến tính, phần tử khí dao động quanh vị trí cân bằng song song phương truyền.",
+      "sourceIds": [
+        "openstax-sound"
+      ],
+      "status": "simplified-model",
+      "note": "Bỏ qua chuyển động nhiệt và dòng khí trung bình; không mở rộng sang mọi loại sóng trong chất rắn."
+    },
+    {
+      "id": "hearing",
+      "statement": "Dao động áp suất tới tai làm màng nhĩ dao động.",
+      "sourceIds": [
+        "openstax-sound-basic"
+      ],
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "id": "echo",
+      "statement": "Âm phản xạ có thể nghe thành tiếng lặp riêng khi độ trễ và mức âm cho phép phân biệt.",
+      "sourceIds": [
+        "sfu-echo"
+      ],
+      "status": "verified",
+      "note": "Không dùng ngưỡng phổ quát hoặc khoảng cách tối thiểu cố định."
+    },
+    {
+      "id": "reverberation",
+      "statement": "Nhiều phản xạ sát nhau có thể tạo phần âm dội kéo dài, không tách thành từng tiếng riêng.",
+      "sourceIds": [
+        "sfu-reverberation"
+      ],
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "id": "absorption",
+      "statement": "Vật liệu dạng sợi hoặc rỗng thông nhau phù hợp tiêu tán một phần năng lượng âm thành nhiệt.",
+      "sourceIds": [
+        "iom3-absorption"
+      ],
+      "status": "verified",
+      "note": "Nhiệt rất nhỏ; không phải mọi mút đều hấp thụ tốt."
+    },
+    {
+      "id": "treatment",
+      "statement": "Tăng hấp thụ phù hợp có thể giảm âm phản xạ và thời gian âm dội trong phòng.",
+      "sourceIds": [
+        "iom3-absorption",
+        "sfu-reverberation"
+      ],
+      "status": "verified",
+      "note": "Phụ thuộc cấu trúc, độ dày, tần số, diện tích và cách lắp."
+    },
+    {
+      "id": "insulation",
+      "statement": "Tiêu âm trong phòng khác mục tiêu hạn chế truyền âm qua vách.",
+      "sourceIds": [
+        "iom3-absorption"
+      ],
+      "status": "verified",
+      "note": "Không hứa dán mút ngăn được mọi âm sang phòng bên."
+    },
+    {
+      "id": "propagation-delay",
+      "statement": "Trong mô hình đường truyền đơn giản, trễ tương đối là chênh lệch quãng đường chia tốc độ âm.",
+      "sourceIds": [
+        "openstax-speed",
+        "sfu-echo"
+      ],
+      "status": "simplified-model",
+      "note": "Suy ra từ t=L/c; ví dụ 343 m/s ở khoảng 20 °C. Không phải mô phỏng toàn phòng hoặc số đo vật liệu."
+    }
+  ]
+}

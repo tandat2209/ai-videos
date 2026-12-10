@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "title": "Vì sao phòng trống nghe vang?",
+  "titleOptions": [
+    "Vì sao phòng trống nghe vang?",
+    "Tiếng vỗ tay đi đâu?",
+    "Rèm và thảm làm phòng đỡ vang như thế nào?"
+  ],
+  "description": "Bản nháp khoa học: vật rung tạo sóng âm; âm phản xạ tạo tiếng vang và âm dội; vật liệu phù hợp hấp thụ bớt năng lượng âm. Dùng bản thu Single Clap của G.M_Isaac (Freesound 860150, CC0); các phản xạ âm được mô phỏng để so sánh, không phải phép đo phòng thực tế. Liên hệ KHTN 7 ở mức chủ đề, chưa xác minh trang SGK chính thức.",
+  "tags": [
+    "sóng âm",
+    "tiếng vang",
+    "tiêu âm",
+    "khoa học tự nhiên 7"
+  ],
+  "thumbnailBrief": "Phong cat mo Three.js, loa va nguoi nghe; tia truc tiep xanh va phan xa cam; chu SAO PHONG TRONG LAI VANG?",
+  "sourceUrls": [
+    "https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves",
+    "https://openstax.org/books/college-physics-2e/pages/17-1-sound",
+    "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+    "https://www.sfu.ca/sonic-studio-webdav/handbook/Echo.html",
+    "https://www.sfu.ca/sonic-studio-webdav/handbook/Reverberation.html",
+    "https://www.iom3.org/resource/acoustics-in-action-designing-in-sound-control.html",
+    "https://hoc247.net/khoa-hoc-tu-nhien-7/bai-12-mo-ta-song-am-l13425.html"
+  ],
+  "publishing": "manual-only",
+  "finalApproval": "pending"
+}

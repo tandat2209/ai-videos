@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "selectedId": "h01",
+  "rationale": "Selected h01: measured spoken duration 1.182 s. Editorial rationale is recorded with the candidate; listening review remains separate.",
+  "candidates": [
+    {
+      "id": "h01",
+      "text": "Sao phòng trống lại vang?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 4,
+        "clarity": 5,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 5,
+        "naturalDelivery": 5
+      },
+      "note": "Ưu tiên câu hỏi phòng trống, không hàm ý âm bị xóa.",
+      "measuredSeconds": 1.1818958333333334,
+      "audioPath": "episodes/006-sound-echo/audio/20e52cd12ac74739be170c0b.wav"
+    },
+    {
+      "id": "h02",
+      "text": "Tiếng vỗ tay đi đâu?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 4,
+        "clarity": 5,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 5,
+        "naturalDelivery": 5
+      },
+      "note": "Phương án so sánh; h03 không chọn vì dễ gợi ý mất năng lượng hoàn toàn.",
+      "measuredSeconds": 1.1268125,
+      "audioPath": "episodes/006-sound-echo/audio/cc7424cce3b97643507a682e.wav"
+    },
+    {
+      "id": "h03",
+      "text": "Rèm cửa làm âm thanh biến mất?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 4,
+        "clarity": 4,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 3,
+        "naturalDelivery": 4
+      },
+      "note": "Phương án so sánh; h03 không chọn vì dễ gợi ý mất năng lượng hoàn toàn.",
+      "measuredSeconds": 1.4017083333333333,
+      "audioPath": "episodes/006-sound-echo/audio/037fad0b42bf27a00bd2309b.wav"
+    },
+    {
+      "id": "h04",
+      "text": "Một tiếng vỗ, sao nghe mãi?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 4,
+        "clarity": 5,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 5,
+        "naturalDelivery": 5
+      },
+      "note": "Phương án so sánh; h03 không chọn vì dễ gợi ý mất năng lượng hoàn toàn.",
+      "measuredSeconds": 1.4206041666666667,
+      "audioPath": "episodes/006-sound-echo/audio/43d33af5d144b1037e106082.wav"
+    },
+    {
+      "id": "h05",
+      "text": "Vì sao phòng thu cần mút?",
+      "scores": {
+        "curiosity": 4,
+        "surprise": 3,
+        "clarity": 5,
+        "engagement": 4,
+        "visualPotential": 5,
+        "accuracy": 4,
+        "naturalDelivery": 5
+      },
+      "note": "Phương án so sánh; h03 không chọn vì dễ gợi ý mất năng lượng hoàn toàn.",
+      "measuredSeconds": 1.2645833333333334,
+      "audioPath": "episodes/006-sound-echo/audio/99d4cce031610288d63e6c86.wav"
+    }
+  ]
+}

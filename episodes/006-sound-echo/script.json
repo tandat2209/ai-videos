@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "006-sound-echo",
+  "segments": [
+    {
+      "id": "n01",
+      "sceneId": "opening",
+      "displayText": "PHÒNG TRỐNG",
+      "narrationText": "Sao phòng trống lại vang?",
+      "subtitleText": "Sao phòng trống lại vang?",
+      "claimIds": [],
+      "pauseAfterSeconds": 0.18,
+      "pronunciation": {}
+    },
+    {
+      "id": "n02",
+      "sceneId": "opening",
+      "displayText": "CÙNG MỘT TIẾNG VỖ TAY",
+      "narrationText": "Nghe cùng một tiếng vỗ tay nhé.",
+      "subtitleText": "Nghe cùng một tiếng vỗ tay nhé.",
+      "claimIds": [],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "n03",
+      "sceneId": "opening",
+      "displayText": "A · PHÒNG TRỐNG",
+      "narrationText": "Đầu tiên, phòng trống.",
+      "subtitleText": "Đầu tiên, phòng trống.",
+      "claimIds": [
+        "reverberation"
+      ],
+      "pauseAfterSeconds": 2.7,
+      "pronunciation": {}
+    },
+    {
+      "id": "n04",
+      "sceneId": "opening",
+      "displayText": "B · THÊM RÈM VÀ THẢM",
+      "narrationText": "Còn đây, thêm rèm dày và thảm.",
+      "subtitleText": "Còn đây, thêm rèm dày và thảm.",
+      "claimIds": [
+        "treatment"
+      ],
+      "pauseAfterSeconds": 2.7,
+      "pronunciation": {}
+    },
+    {
+      "id": "n05",
+      "sceneId": "opening",
+      "displayText": "ĐIỀU GÌ ĐÃ THAY ĐỔI?",
+      "narrationText": "Vì sao phần âm kéo dài lại ngắn đi?",
+      "subtitleText": "Vì sao phần âm kéo dài lại ngắn đi?",
+      "claimIds": [
+        "treatment"
+      ],
+      "pauseAfterSeconds": 0.25,
+      "pronunciation": {}
+    },
+    {
+      "id": "n06",
+      "sceneId": "source",
+      "displayText": "MÀNG LOA",
+      "narrationText": "Muốn hiểu, hãy nhìn thật gần một chiếc loa.",
+      "subtitleText": "Muốn hiểu, hãy nhìn thật gần một chiếc loa.",
+      "claimIds": [
+        "sound-source"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "n07",
+      "sceneId": "source",
+      "displayText": "RUNG TỚI LUI",
+      "narrationText": "Màng loa rung tới lui, đẩy rồi nhường chỗ cho không khí.",
+      "subtitleText": "Màng loa rung tới lui, đẩy rồi nhường chỗ cho không khí.",
+      "claimIds": [
+        "sound-source"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "n08",
+      "sceneId": "source",
+      "displayText": "NÉN → DÃN → NÉN",
+      "narrationText": "Các vùng không khí nén và dãn cứ thế lan ra.",
+      "subtitleText": "Các vùng không khí nén và dãn cứ thế lan ra.",
+      "claimIds": [
+        "sound-source"
+      ],
+      "pauseAfterSeconds": 1.4,
+      "pronunciation": {}
+    },
+    {
+      "id": "n09",
+      "sceneId": "particles",
+      "displayText": "THEO DÕI MỘT HẠT",
+      "narrationText": "Chú ý chấm màu vàng này.",
+      "subtitleText": "Chú ý chấm màu vàng này.",
+      "claimIds": [
+        "particle-motion"
+      ],
+      "pauseAfterSeconds": 0.15,
+      "pronunciation": {}
+    },
+    {
+      "id": "n10",
+      "sceneId": "particles",
+      "displayText": "DAO ĐỘNG QUANH VỊ TRÍ CÂN BẰNG",
+      "narrationText": "Nó chỉ dao động quanh vị trí ban đầu.",
+      "subtitleText": "Nó chỉ dao động quanh vị trí ban đầu.",
+      "claimIds": [
+        "particle-motion"
+      ],
+      "pauseAfterSeconds": 1.4,
+      "pronunciation": {}
+    },
+    {
+      "id": "n11",
+      "sceneId": "particles",
+      "displayText": "HẠT KHÔNG BAY TỚI TAI",
+      "narrationText": "Nó không bay một mạch từ loa vào tai bạn.",
+      "subtitleText": "Nó không bay một mạch từ loa vào tai bạn.",
+      "claimIds": [
+        "particle-motion"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "n12",
+      "sceneId": "particles",
+      "displayText": "DAO ĐỘNG LAN TRUYỀN",
+      "narrationText": "Chính sự nén, dãn truyền từ vùng này sang vùng kế tiếp.",
+      "subtitleText": "Chính sự nén, dãn truyền từ vùng này sang vùng kế tiếp.",
+      "claimIds": [
+        "sound-source"
+      ],
+      "pauseAfterSeconds": 0.8,
+      "pronunciation": {}
+    },
+    {
+      "id": "n13",
+      "sceneId": "particles",
+      "displayText": "SÓNG ÂM",
+      "narrationText": "Đó là sóng âm trong không khí.",
+      "subtitleText": "Đó là sóng âm trong không khí.",
+      "claimIds": [
+        "sound-source"
+      ],
+      "pauseAfterSeconds": 0.8,
+      "pronunciation": {}
+    },
+    {
+      "id": "n14",
+      "sceneId": "reflection",
+      "displayText": "ÂM TRỰC TIẾP",
+      "narrationText": "Một phần âm đi thẳng tới tai, làm màng nhĩ rung.",
+      "subtitleText": "Một phần âm đi thẳng tới tai, làm màng nhĩ rung.",
+      "claimIds": [
+        "hearing"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "n15",
+      "sceneId": "reflection",
+      "displayText": "ÂM PHẢN XẠ",
+      "narrationText": "Một phần gặp tường và phản xạ trở lại.",
+      "subtitleText": "Một phần gặp tường và phản xạ trở lại.",
+      "claimIds": [
+        "echo"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "n16",
+      "sceneId": "reflection",
+      "displayText": "ĐƯỜNG DÀI HƠN → ĐẾN MUỘN HƠN",
+      "narrationText": "Đường vòng dài hơn, nên phần âm ấy đến muộn hơn.",
+      "subtitleText": "Đường vòng dài hơn, nên phần âm ấy đến muộn hơn.",
+      "claimIds": [
+        "propagation-delay"
+      ],
+      "pauseAfterSeconds": 1.2,
+      "pronunciation": {}
+    },
+    {
+      "id": "n17",
+      "sceneId": "echo",
+      "displayText": "ĐẾN MUỘN, ĐỦ RÕ",
+      "narrationText": "Nếu âm trở lại đủ muộn và đủ rõ,",
+      "subtitleText": "Nếu âm trở lại đủ muộn và đủ rõ,",
+      "claimIds": [
+        "echo"
+      ],
+      "pauseAfterSeconds": 0.08,
+      "pronunciation": {}
+    },
+    {
+      "id": "n18",
+      "sceneId": "echo",
+      "displayText": "TIẾNG VANG",
+      "narrationText": "bạn nghe thành một tiếng lặp riêng: tiếng vang.",
+      "subtitleText": "bạn nghe thành một tiếng lặp riêng: tiếng vang.",
+      "claimIds": [
+        "echo"
+      ],
+      "pauseAfterSeconds": 2.7,
+      "pronunciation": {}
+    },
+    {
+      "id": "n19",
+      "sceneId": "reverb",
+      "displayText": "NHIỀU PHẢN XẠ",
+      "narrationText": "Trong phòng, âm có thể phản xạ nhiều lần giữa các bề mặt.",
+      "subtitleText": "Trong phòng, âm có thể phản xạ nhiều lần giữa các bề mặt.",
+      "claimIds": [
+        "reverberation"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "n20",
+      "sceneId": "reverb",
+      "displayText": "ĐẾN SÁT NHAU",
+      "narrationText": "Các âm đến sát nhau, chồng lên nhau,",
+      "subtitleText": "Các âm đến sát nhau, chồng lên nhau,",
+      "claimIds": [
+        "reverberation"
+      ],
+      "pauseAfterSeconds": 0.8,
+      "pronunciation": {}
+    },
+    {
+      "id": "n21",
+      "sceneId": "reverb",
+      "displayText": "ÂM DỘI KÉO DÀI",
+      "narrationText": "khiến tiếng vỗ tay nghe kéo dài.",
+      "subtitleText": "khiến tiếng vỗ tay nghe kéo dài.",
+      "claimIds": [
+        "reverberation"
+      ],
+      "pauseAfterSeconds": 2.7,
+      "pronunciation": {}
+    },
+    {
+      "id": "n22",
+      "sceneId": "reverb",
+      "displayText": "PHÒNG NGHE VANG",
+      "narrationText": "Ta thường nói căn phòng ấy nghe vang.",
+      "subtitleText": "Ta thường nói căn phòng ấy nghe vang.",
+      "claimIds": [
+        "reverberation"
+      ],
+      "pauseAfterSeconds": 0.2,
+      "pronunciation": {}
+    },
+    {
+      "id": "n23",
+      "sceneId": "treatment",
+      "displayText": "CÙNG PHÒNG · CÙNG NGUỒN",
+      "narrationText": "Bây giờ, giữ nguyên căn phòng và nguồn âm.",
+      "subtitleText": "Bây giờ, giữ nguyên căn phòng và nguồn âm.",
+      "claimIds": [],
+      "pauseAfterSeconds": 0.1,
+      "pronunciation": {}
+    },
+    {
+      "id": "n24",
+      "sceneId": "treatment",
+      "displayText": "THÊM VẬT LIỆU HẤP THỤ",
+      "narrationText": "Ta thêm rèm dày, thảm và đồ bọc mềm phù hợp.",
+      "subtitleText": "Ta thêm rèm dày, thảm và đồ bọc mềm phù hợp.",
+      "claimIds": [
+        "treatment"
+      ],
+      "pauseAfterSeconds": 0.15,
+      "pronunciation": {}
+    },
+    {
+      "id": "n25",
+      "sceneId": "treatment",
+      "displayText": "BỚT NĂNG LƯỢNG PHẢN XẠ",
+      "narrationText": "Chúng giúp hấp thụ bớt năng lượng âm.",
+      "subtitleText": "Chúng giúp hấp thụ bớt năng lượng âm.",
+      "claimIds": [
+        "absorption",
+        "treatment"
+      ],
+      "pauseAfterSeconds": 0.2,
+      "pronunciation": {}
+    },
+    {
+      "id": "n26",
+      "sceneId": "absorption",
+      "displayText": "CẤU TRÚC SỢI / LỖ RỖNG",
+      "narrationText": "Trong vật liệu dạng sợi hoặc có lỗ rỗng thông nhau,",
+      "subtitleText": "Trong vật liệu dạng sợi hoặc có lỗ rỗng thông nhau,",
+      "claimIds": [
+        "absorption"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "n27",
+      "sceneId": "absorption",
+      "displayText": "KHÔNG KHÍ DAO ĐỘNG",
+      "narrationText": "không khí dao động trong những khe nhỏ.",
+      "subtitleText": "không khí dao động trong những khe nhỏ.",
+      "claimIds": [
+        "absorption"
+      ],
+      "pauseAfterSeconds": 1.2,
+      "pronunciation": {}
+    },
+    {
+      "id": "n28",
+      "sceneId": "absorption",
+      "displayText": "MỘT PHẦN → NHIỆT RẤT NHỎ",
+      "narrationText": "Các tổn hao biến một phần năng lượng âm thành nhiệt rất nhỏ.",
+      "subtitleText": "Các tổn hao biến một phần năng lượng âm thành nhiệt rất nhỏ.",
+      "claimIds": [
+        "absorption"
+      ],
+      "pauseAfterSeconds": 0.15,
+      "pronunciation": {}
+    },
+    {
+      "id": "n29",
+      "sceneId": "absorption",
+      "displayText": "PHẦN PHẢN XẠ YẾU HƠN",
+      "narrationText": "Vì thế, phần âm dội lại yếu đi.",
+      "subtitleText": "Vì thế, phần âm dội lại yếu đi.",
+      "claimIds": [
+        "treatment"
+      ],
+      "pauseAfterSeconds": 0.2,
+      "pronunciation": {}
+    },
+    {
+      "id": "n30",
+      "sceneId": "compare",
+      "displayText": "A · PHÒNG TRỐNG",
+      "narrationText": "Nghe lại nhé. Phòng trống.",
+      "subtitleText": "Nghe lại nhé. Phòng trống.",
+      "claimIds": [],
+      "pauseAfterSeconds": 2.7,
+      "pronunciation": {}
+    },
+    {
+      "id": "n31",
+      "sceneId": "compare",
+      "displayText": "B · THÊM VẬT LIỆU HẤP THỤ",
+      "narrationText": "Và phòng có thêm vật liệu hấp thụ.",
+      "subtitleText": "Và phòng có thêm vật liệu hấp thụ.",
+      "claimIds": [
+        "treatment"
+      ],
+      "pauseAfterSeconds": 2.7,
+      "pronunciation": {}
+    },
+    {
+      "id": "n32",
+      "sceneId": "compare",
+      "displayText": "ÂM TRỰC TIẾP VẪN CÒN",
+      "narrationText": "Âm trực tiếp vẫn tới tai, nhưng phần dội kéo dài giảm đi.",
+      "subtitleText": "Âm trực tiếp vẫn tới tai, nhưng phần dội kéo dài giảm đi.",
+      "claimIds": [
+        "treatment",
+        "hearing"
+      ],
+      "pauseAfterSeconds": 0.7,
+      "pronunciation": {}
+    },
+    {
+      "id": "n33",
+      "sceneId": "ending",
+      "displayText": "TIÊU ÂM: GIẢM ÂM DỘI",
+      "narrationText": "Đó là tiêu âm: giảm phần âm phản xạ trong phòng.",
+      "subtitleText": "Đó là tiêu âm: giảm phần âm phản xạ trong phòng.",
+      "claimIds": [
+        "treatment"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "n34",
+      "sceneId": "ending",
+      "displayText": "CÁCH ÂM: HẠN CHẾ TRUYỀN QUA",
+      "narrationText": "Còn cách âm là hạn chế âm truyền sang nơi khác.",
+      "subtitleText": "Còn cách âm là hạn chế âm truyền sang nơi khác.",
+      "claimIds": [
+        "insulation"
+      ],
+      "pauseAfterSeconds": 0.15,
+      "pronunciation": {}
+    },
+    {
+      "id": "n35",
+      "sceneId": "ending",
+      "displayText": "TIÊU ÂM KHÁC CÁCH ÂM",
+      "narrationText": "Dán mút để đỡ vang không có nghĩa là hàng xóm hết nghe thấy.",
+      "subtitleText": "Dán mút để đỡ vang không có nghĩa là hàng xóm hết nghe thấy.",
+      "claimIds": [
+        "insulation"
+      ],
+      "pauseAfterSeconds": 0.3,
+      "pronunciation": {}
+    },
+    {
+      "id": "n36",
+      "sceneId": "ending",
+      "displayText": "VẬT LIỆU · ĐỘ DÀY · TẦN SỐ",
+      "narrationText": "Và không phải loại mút hay tấm rèm nào cũng hiệu quả như nhau.",
+      "subtitleText": "Và không phải loại mút hay tấm rèm nào cũng hiệu quả như nhau.",
+      "claimIds": [
+        "treatment"
+      ],
+      "pauseAfterSeconds": 2.4,
+      "pronunciation": {}
+    }
+  ]
+}

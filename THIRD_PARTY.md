@@ -16,3 +16,7 @@ Checked for the initial pilot on 9 December 2026. Keep the installed package lic
 All script wording, SVG geometry, schematic globe textures, storyboards and thumbnail layout were created for this project. Earth land silhouettes and Moon craters are stylized teaching artwork, not geographical or topographic datasets. NASA/ESA/textbooks are factual references; their illustrations were not copied. OpenMontage, Zulgo and Manim code are not integrated.
 
 The model bootstrap owns `.cache/huggingface` and resolves the pinned SDK's unversioned codec lookup to the lock revision inside that project cache. Inference runs with `HF_HUB_OFFLINE=1`. Keep `vieneu` pinned when changing this adapter and retest the SDK boundary before an upgrade.
+
+## Episode 006 recorded hand clap
+
+Single Clap by G.M_Isaac: https://freesound.org/people/G.M_Isaac/sounds/860150/ (CC0 1.0; accessed 10 December 2026). The public HQ MP3 preview is retained locally, decoded/resampled and used for identical direct sound in A/B demonstrations; room reflections are simulated. Exact URL, checksum and processing notes are in episodes/006-sound-echo/source-audio.json. No claim is made to have downloaded the login-protected original WAV.

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "006-sound-echo",
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "sound",
+      "title": "Sao phòng trống\nlại vang?",
+      "learningPurpose": "Đặt câu đố bằng âm thanh A/B.",
+      "visual": "Three.js cutaway room, floor and two walls, detailed loudspeaker and stylized listener; slow camera reveal; add real folded curtain, thick rug and sofa for B; same direct sound.",
+      "modelNote": "Mô hình 3D, hình làm chậm · Âm phản xạ được mô phỏng.",
+      "segmentIds": [
+        "n01",
+        "n02",
+        "n03",
+        "n04",
+        "n05"
+      ],
+      "provisionalStartSeconds": 0,
+      "provisionalEndSeconds": 12
+    },
+    {
+      "id": "source",
+      "kind": "sound",
+      "title": "Bắt đầu từ\nmột vật rung.",
+      "learningPurpose": "Màng loa dao động gây nén dãn.",
+      "visual": "Three.js closeup of speaker cone; cone oscillates along x, neighboring air elements form compressions/rarefactions in a 3D volume.",
+      "modelNote": "Phần tử khí được phóng đại, chuyển động làm chậm; bỏ qua chuyển động nhiệt.",
+      "segmentIds": [
+        "n06",
+        "n07",
+        "n08"
+      ],
+      "provisionalStartSeconds": 12,
+      "provisionalEndSeconds": 24
+    },
+    {
+      "id": "particles",
+      "kind": "sound",
+      "title": "Hạt rung.\nSóng lan.",
+      "learningPurpose": "Theo dõi một phần tử khí để tránh hiểu nhầm vận chuyển vật chất.",
+      "visual": "Frame-driven 3D longitudinal air-element lattice; one gold element oscillates about its fixed marker while compressed layers propagate along x.",
+      "modelNote": "Phần tử khí được phóng đại, chuyển động làm chậm; bỏ qua chuyển động nhiệt.",
+      "segmentIds": [
+        "n09",
+        "n10",
+        "n11",
+        "n12",
+        "n13"
+      ],
+      "provisionalStartSeconds": 24,
+      "provisionalEndSeconds": 36
+    },
+    {
+      "id": "reflection",
+      "kind": "sound",
+      "title": "Một âm.\nHai đường đến.",
+      "learningPurpose": "Đối chiếu đường trực tiếp và phản xạ.",
+      "visual": "Three.js room with source/listener positions fixed; direct teal path and reflected orange path computed by mirrored-source geometry at back wall; common slowed propagation speed.",
+      "modelNote": "Phòng cắt mở · Đường truyền minh họa, chuyển động làm chậm.",
+      "segmentIds": [
+        "n14",
+        "n15",
+        "n16"
+      ],
+      "provisionalStartSeconds": 36,
+      "provisionalEndSeconds": 48
+    },
+    {
+      "id": "echo",
+      "kind": "sound",
+      "title": "Nghe lại\nmột tiếng riêng.",
+      "learningPurpose": "Cho nghe một phản xạ tách biệt; không dùng ngưỡng tuyệt đối.",
+      "visual": "Three.js exterior wall and source/listener; a clearly delayed recorded clap repeat, selected schematic ray path.",
+      "modelNote": "Mô hình 3D, hình làm chậm · Âm phản xạ được mô phỏng.",
+      "segmentIds": [
+        "n17",
+        "n18"
+      ],
+      "provisionalStartSeconds": 48,
+      "provisionalEndSeconds": 60
+    },
+    {
+      "id": "reverb",
+      "kind": "sound",
+      "title": "Nhiều lần dội.\nMột đuôi âm.",
+      "learningPurpose": "Phân biệt âm dội trong phòng với echo đơn lẻ.",
+      "visual": "Three.js room with back, side, floor and two-bounce reflected paths; each pulse uses common illustrative speed; multiple delayed audio taps remain a separate illustrative response.",
+      "modelNote": "Mô hình 3D, hình làm chậm · Âm phản xạ được mô phỏng.",
+      "segmentIds": [
+        "n19",
+        "n20",
+        "n21",
+        "n22"
+      ],
+      "provisionalStartSeconds": 60,
+      "provisionalEndSeconds": 72
+    },
+    {
+      "id": "treatment",
+      "kind": "sound",
+      "title": "Thêm một lớp\nhấp thụ âm.",
+      "learningPurpose": "Giữ nguyên nguồn và phòng, thay vật liệu.",
+      "visual": "Keep same cutaway room; reveal curtain, thick rug and upholstered sofa after intervention phrase; direct path unchanged, reflected paths attenuate qualitatively.",
+      "modelNote": "Phòng cắt mở · Đường truyền minh họa, chuyển động làm chậm.",
+      "segmentIds": [
+        "n23",
+        "n24",
+        "n25"
+      ],
+      "provisionalStartSeconds": 72,
+      "provisionalEndSeconds": 84
+    },
+    {
+      "id": "absorption",
+      "kind": "sound",
+      "title": "Năng lượng âm\nđi đâu?",
+      "learningPurpose": "Cho thấy tổn hao trong cấu trúc dạng sợi/rỗng.",
+      "visual": "Three.js macro view of porous fibrous structure, air elements oscillate with declining amplitude through slab; no heating glow or complete disappearance.",
+      "modelNote": "Cấu trúc sợi phóng đại · Biên độ minh họa; nhiệt sinh ra rất nhỏ.",
+      "segmentIds": [
+        "n26",
+        "n27",
+        "n28",
+        "n29"
+      ],
+      "provisionalStartSeconds": 84,
+      "provisionalEndSeconds": 96
+    },
+    {
+      "id": "compare",
+      "kind": "sound",
+      "title": "Cùng tiếng vỗ.\nÍt đuôi âm hơn.",
+      "learningPurpose": "Trả lời câu hỏi bằng so sánh A/B cùng gain.",
+      "visual": "Same camera and same source/listener in A/B; same real clap sample; only furnishings and simulated reflected response change.",
+      "modelNote": "Mô hình 3D, hình làm chậm · Âm phản xạ được mô phỏng.",
+      "segmentIds": [
+        "n30",
+        "n31",
+        "n32"
+      ],
+      "provisionalStartSeconds": 96,
+      "provisionalEndSeconds": 108
+    },
+    {
+      "id": "ending",
+      "kind": "sound",
+      "title": "Đỡ vang\nnhờ tiêu âm.",
+      "learningPurpose": "Chốt và phân biệt tiêu âm/cách âm.",
+      "visual": "Three.js furnished room, subdued reflections and unchanged direct path; caption distinguishes absorption from transmission blocking.",
+      "modelNote": "Phòng cắt mở · Đường truyền minh họa, chuyển động làm chậm.",
+      "segmentIds": [
+        "n33",
+        "n34",
+        "n35",
+        "n36"
+      ],
+      "provisionalStartSeconds": 108,
+      "provisionalEndSeconds": 120
+    }
+  ]
+}

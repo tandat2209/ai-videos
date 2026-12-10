@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "h01",
+      "path": "episodes/006-sound-echo/audio/20e52cd12ac74739be170c0b.wav",
+      "type": "audio/wav",
+      "sha256": "ea12fe0881dca0c51b3e38bd77d3afcbca442f72061a4637a14f941fad8b93e0",
+      "durationSeconds": 1.1818958333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "h02",
+      "path": "episodes/006-sound-echo/audio/cc7424cce3b97643507a682e.wav",
+      "type": "audio/wav",
+      "sha256": "6ed7ed848eb38162c1d44278b447967c5b3a3375d26b22653a403cf9eb0d0287",
+      "durationSeconds": 1.1268125,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "h03",
+      "path": "episodes/006-sound-echo/audio/037fad0b42bf27a00bd2309b.wav",
+      "type": "audio/wav",
+      "sha256": "8f2fab97067732d201d04e5603512dce369d03a64c4577c4e7dca9d93fa82764",
+      "durationSeconds": 1.4017083333333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "h04",
+      "path": "episodes/006-sound-echo/audio/43d33af5d144b1037e106082.wav",
+      "type": "audio/wav",
+      "sha256": "ae84ba71ba59edf559279d5ef7b1ae1364e69bea9c1d1fad3c885d3da5bf4630",
+      "durationSeconds": 1.4206041666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "h05",
+      "path": "episodes/006-sound-echo/audio/99d4cce031610288d63e6c86.wav",
+      "type": "audio/wav",
+      "sha256": "788bbc61d11d399ef162a6aade05a9b3cfa8efeebf72d34c84a4d7f03767907e",
+      "durationSeconds": 1.2645833333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n01",
+      "path": "episodes/006-sound-echo/audio/20e52cd12ac74739be170c0b.wav",
+      "type": "audio/wav",
+      "sha256": "ea12fe0881dca0c51b3e38bd77d3afcbca442f72061a4637a14f941fad8b93e0",
+      "durationSeconds": 1.1818958333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n02",
+      "path": "episodes/006-sound-echo/audio/8d58e8e7a0b6ea8de84f768f.wav",
+      "type": "audio/wav",
+      "sha256": "9cb4a03d9cbc7727a050b1183e1e8b44635efd22e2e37e38a1a7a6bbe42a0ece",
+      "durationSeconds": 1.4258125,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n03",
+      "path": "episodes/006-sound-echo/audio/87c5b97ca64c30c10a1ed07c.wav",
+      "type": "audio/wav",
+      "sha256": "c228d67e03957fc6ef60d1cdafb7d59bb4ca058aa69c5b31126707126901fc74",
+      "durationSeconds": 1.1834583333333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n04",
+      "path": "episodes/006-sound-echo/audio/fca0f3680bd6e02eb7e1f31c.wav",
+      "type": "audio/wav",
+      "sha256": "2bd7cb4c6eab35d46fd3d314ed3fad82cafc975e7f154135d872428c539accc7",
+      "durationSeconds": 1.5830416666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n05",
+      "path": "episodes/006-sound-echo/audio/ce89a5310a407b579788cd85.wav",
+      "type": "audio/wav",
+      "sha256": "92d823ac588583abd4666e3cac9acd9ab9717233b9c8276b76b074c9e83a6565",
+      "durationSeconds": 1.7301458333333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n06",
+      "path": "episodes/006-sound-echo/audio/665ce5e7720ffce7a6eada33.wav",
+      "type": "audio/wav",
+      "sha256": "b23ac715aaedf6f49bdf09f41effb02b86fd13da5fa430a77b379fcb31b7fb6b",
+      "durationSeconds": 2.1141666666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n07",
+      "path": "episodes/006-sound-echo/audio/2c91b906b5ec3a7e672220cc.wav",
+      "type": "audio/wav",
+      "sha256": "6bc856cc5607b3967974d2f8dfe00b9b24c4b9907c20a72138ecabf7397f0d25",
+      "durationSeconds": 2.703479166666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n08",
+      "path": "episodes/006-sound-echo/audio/223996f330db053a8e896c83.wav",
+      "type": "audio/wav",
+      "sha256": "e889a83922de7551f74f1207ba4040781c8b4e36c2e6d9a17c57debe0346e7c0",
+      "durationSeconds": 2.128604166666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n09",
+      "path": "episodes/006-sound-echo/audio/69cd31d54ac14d90c466163f.wav",
+      "type": "audio/wav",
+      "sha256": "18cd3d33c7c81ed20dd74a09778ce029550f0990e7cfc744e7bc576e26c927f3",
+      "durationSeconds": 1.2392916666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n10",
+      "path": "episodes/006-sound-echo/audio/68d359659d9f2ceca46a9e54.wav",
+      "type": "audio/wav",
+      "sha256": "5b08902026522d64e01f69181d0d1a927ec33696c99cecbd41a858c6a55a604c",
+      "durationSeconds": 1.9086458333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n11",
+      "path": "episodes/006-sound-echo/audio/309593c2fc3f76a467c0e2c3.wav",
+      "type": "audio/wav",
+      "sha256": "99dfcb885c49ad45fab0152ac0b3b6cb626c77a5623cc223af0d8188e16f2e1a",
+      "durationSeconds": 1.9220833333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n12",
+      "path": "episodes/006-sound-echo/audio/4d0c2f8910df6e1bf10fd361.wav",
+      "type": "audio/wav",
+      "sha256": "874a410de3f137595f261ca7a20ba01cebc642e4f3202c39f6111e1b4192ceca",
+      "durationSeconds": 2.5965416666666665,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n13",
+      "path": "episodes/006-sound-echo/audio/93498c10de3b73f94cd06686.wav",
+      "type": "audio/wav",
+      "sha256": "085d7c71ba71815d5099174f9f0f9efbb36d88c4075bc42cd0076f42a3bffd55",
+      "durationSeconds": 1.5886875,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n14",
+      "path": "episodes/006-sound-echo/audio/9e974a0f75e38ed23163d76b.wav",
+      "type": "audio/wav",
+      "sha256": "320edb4e65d31cc6879ade0747b0a0a946e582cd76d23d998185c74abe5d3ade",
+      "durationSeconds": 2.2905416666666665,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n15",
+      "path": "episodes/006-sound-echo/audio/8de28dc0d1c497a7c3a490eb.wav",
+      "type": "audio/wav",
+      "sha256": "0b549aa88593b7832ed5c804ae1ac35920454bf891d8d9711251b3654265c2e3",
+      "durationSeconds": 1.7506041666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n16",
+      "path": "episodes/006-sound-echo/audio/79378ec377f1e9d05e5e5bfe.wav",
+      "type": "audio/wav",
+      "sha256": "00b680aadb4fc289c0fcc3dea7a5d514e09d39e2dfa93dcc7c60fed126f58b9c",
+      "durationSeconds": 2.4747708333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n17",
+      "path": "episodes/006-sound-echo/audio/001d5c2fab31f6a5fddcb9cd.wav",
+      "type": "audio/wav",
+      "sha256": "cd745ffbf5cf82035e173744db3fa75d95581673d915331cad3e3a2dd89c4c0c",
+      "durationSeconds": 1.81375,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n18",
+      "path": "episodes/006-sound-echo/audio/b9ecf880ec6b7ee081e07713.wav",
+      "type": "audio/wav",
+      "sha256": "efd343fa266d486bf0331a6bdaa653334bd89b175b68f91c871d79605d821773",
+      "durationSeconds": 1.9845416666666666,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n19",
+      "path": "episodes/006-sound-echo/audio/345791396d682485d25ccbdb.wav",
+      "type": "audio/wav",
+      "sha256": "849b112c266137f82d09ac6d707831a52d974d38f90e414c952ecc0b2050be29",
+      "durationSeconds": 2.7063333333333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n20",
+      "path": "episodes/006-sound-echo/audio/ca0868eed900c98b50ba3c33.wav",
+      "type": "audio/wav",
+      "sha256": "291688aff07c6c53ef238eec05b52ce3bd96180c5ca27953195edce75cdaba5e",
+      "durationSeconds": 1.9618958333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n21",
+      "path": "episodes/006-sound-echo/audio/2314373c79d5b100cd6c8397.wav",
+      "type": "audio/wav",
+      "sha256": "00ca9f9e14906378df84dd461915a50d5d2280a6d18c4c4ab1517848694bd8f2",
+      "durationSeconds": 1.4968333333333332,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n22",
+      "path": "episodes/006-sound-echo/audio/f6e6bccd88a33c234986bd09.wav",
+      "type": "audio/wav",
+      "sha256": "7dd0422497197c55428a48b79a94ccb45124d8f46e8a144fe13c5486fad91b59",
+      "durationSeconds": 1.6034375,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n23",
+      "path": "episodes/006-sound-echo/audio/e98c92f086b0b37b266076b4.wav",
+      "type": "audio/wav",
+      "sha256": "229414c38384410d5770a64bc23c980bf2e8f3b4b79d2695cb8c377498bc1ba6",
+      "durationSeconds": 2.1021666666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n24",
+      "path": "episodes/006-sound-echo/audio/3d87d3df521da12f71ad9c17.wav",
+      "type": "audio/wav",
+      "sha256": "62896eb8a5a591fa87383e1c8eaa3395af3c6111e48015977dd17ea429ccf445",
+      "durationSeconds": 2.214770833333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n25",
+      "path": "episodes/006-sound-echo/audio/50b8ebd9e8e3ccaa41f5dc2d.wav",
+      "type": "audio/wav",
+      "sha256": "6c91ebf0700721a55e029cc4e5df4a357427be97147f8d50f2291365e0add0e6",
+      "durationSeconds": 1.6175625,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n26",
+      "path": "episodes/006-sound-echo/audio/2779049dd4af7f0e3250bf41.wav",
+      "type": "audio/wav",
+      "sha256": "68f5f99ab4c36ce416c5654eb80fadd77fdadeea3c7b3fada59c7896e67511a0",
+      "durationSeconds": 2.526291666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n27",
+      "path": "episodes/006-sound-echo/audio/88de8372f59230fb3628aad3.wav",
+      "type": "audio/wav",
+      "sha256": "9bea4a141a6a0b063515172bf9f773aa9f751504450f8a2bf643951dba7cf7b0",
+      "durationSeconds": 1.76,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n28",
+      "path": "episodes/006-sound-echo/audio/0e970f113ad1ecf20ce2973a.wav",
+      "type": "audio/wav",
+      "sha256": "df5e1e73bc3011a5edc68167897cd5970ca97165459e2254548a6fe1a422d263",
+      "durationSeconds": 2.3893541666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n29",
+      "path": "episodes/006-sound-echo/audio/8fe4e0a7fe63eeb3c3ae07a8.wav",
+      "type": "audio/wav",
+      "sha256": "ee8b86b953c682d8957269e96fa3f09c080e7f2a8a6a43e14573e778e70c2bcf",
+      "durationSeconds": 1.77925,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n30",
+      "path": "episodes/006-sound-echo/audio/274210ce4c40e3eed46b92cf.wav",
+      "type": "audio/wav",
+      "sha256": "c3250fca3f0f65e9fd058e1e21284666a44821916da9c18b976e50749760ff94",
+      "durationSeconds": 1.4922708333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n31",
+      "path": "episodes/006-sound-echo/audio/ad42a2baf05576d7173595f6.wav",
+      "type": "audio/wav",
+      "sha256": "36fda72fd221df5ca892e327836603bbd1494ec94d0c8d51fa370049a2c7d527",
+      "durationSeconds": 1.6210625,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n32",
+      "path": "episodes/006-sound-echo/audio/cb5c3a27f8bcec1052451e61.wav",
+      "type": "audio/wav",
+      "sha256": "313c57ac8c0d1757dda390d14e5475f1a1335f7052901dfa187c9627537eb28a",
+      "durationSeconds": 2.8034583333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n33",
+      "path": "episodes/006-sound-echo/audio/46e9338a779d51236b44f2c2.wav",
+      "type": "audio/wav",
+      "sha256": "880c4982ee0368a57dfd7b118265637b56897d6e474900efc4691f39e75f03ed",
+      "durationSeconds": 2.568375,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n34",
+      "path": "episodes/006-sound-echo/audio/f6ec057d1e470d5ce65c3d9a.wav",
+      "type": "audio/wav",
+      "sha256": "e5a77e6ecbe29602ca6c7f2057d0384b58929ed77a9304ee7b75051f1ee44f98",
+      "durationSeconds": 2.111104166666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n35",
+      "path": "episodes/006-sound-echo/audio/080abae795add0a4e44c850f.wav",
+      "type": "audio/wav",
+      "sha256": "f0ac5bc3c6d26553b259a7dc925b02aae0ce9b29b17bfec7c7f86999d8ff57ea",
+      "durationSeconds": 2.7548333333333335,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n36",
+      "path": "episodes/006-sound-echo/audio/4325db7aba62675a4300dc61.wav",
+      "type": "audio/wav",
+      "sha256": "d60cdd6503e9d2428a3448f255ed3dfe579e8d8dd565da8eb8394782a99d26cf",
+      "durationSeconds": 2.657583333333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "narration",
+      "path": "episodes/006-sound-echo/narration.wav",
+      "type": "audio/wav",
+      "sha256": "6b7ca71370c2cd67eb2a0bb1ad6e9845e1a20585144cba48ca4ecf812358ccef",
+      "durationSeconds": 97.195208,
+      "provenance": "Measured phrase concatenation and FFmpeg loudness normalization",
+      "license": "Original narration using Apache-2.0 model"
+    },
+    {
+      "id": "demo-dry",
+      "path": "episodes/006-sound-echo/demos/recorded-dry.wav",
+      "type": "audio/wav",
+      "sha256": "1583f0eb2eb249e3671aa9e17247bb5ba45fcc5ed40507268a42a3cc5c83a513",
+      "durationSeconds": 2.45,
+      "provenance": "Single Clap by G.M_Isaac, Freesound 860150, CC0; HQ preview resampled to 48 kHz mono; common gain and illustrative multi-tap response, seed 731. See source-audio.json.",
+      "license": "CC0 1.0 source recording; original illustrative processing"
+    },
+    {
+      "id": "demo-empty",
+      "path": "episodes/006-sound-echo/demos/recorded-empty.wav",
+      "type": "audio/wav",
+      "sha256": "ccaaa77d90612ecbc1248c6679ba88b742ecf4e2ca5e3f521156be8aef75a917",
+      "durationSeconds": 2.45,
+      "provenance": "Single Clap by G.M_Isaac, Freesound 860150, CC0; HQ preview resampled to 48 kHz mono; common gain and illustrative multi-tap response, seed 731. See source-audio.json.",
+      "license": "CC0 1.0 source recording; original illustrative processing"
+    },
+    {
+      "id": "demo-treated",
+      "path": "episodes/006-sound-echo/demos/recorded-treated.wav",
+      "type": "audio/wav",
+      "sha256": "96c742250d5e071803accf2a883a4b4acf56feef8f924347305fee3d4e2b3502",
+      "durationSeconds": 2.45,
+      "provenance": "Single Clap by G.M_Isaac, Freesound 860150, CC0; HQ preview resampled to 48 kHz mono; common gain and illustrative multi-tap response, seed 731. See source-audio.json.",
+      "license": "CC0 1.0 source recording; original illustrative processing"
+    },
+    {
+      "id": "demo-echo",
+      "path": "episodes/006-sound-echo/demos/recorded-echo.wav",
+      "type": "audio/wav",
+      "sha256": "cd366ea6ca02c113c7f57fae8c0f5797b55732a6a689151c61afc7ce0e9422ec",
+      "durationSeconds": 2.45,
+      "provenance": "Single Clap by G.M_Isaac, Freesound 860150, CC0; HQ preview resampled to 48 kHz mono; common gain and illustrative multi-tap response, seed 731. See source-audio.json.",
+      "license": "CC0 1.0 source recording; original illustrative processing"
+    },
+    {
+      "id": "source-clap-mp3",
+      "path": "episodes/006-sound-echo/source-audio/single-clap-860150.mp3",
+      "type": "audio/mpeg",
+      "sha256": "eb1b843e2fdec6c86467144ea3261dc270b0f1361a02b37a734859e7479643f8",
+      "provenance": "Single Clap by G.M_Isaac; Freesound 860150, public HQ preview. See source-audio.json.",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": "source-clap-wav",
+      "path": "episodes/006-sound-echo/source-audio/single-clap-860150.wav",
+      "type": "audio/wav",
+      "sha256": "1d78b172a458cc29c619d0dda52a40ee95e4d248bd10f733246f9da90de8cfce",
+      "provenance": "Single Clap by G.M_Isaac; Freesound 860150, public HQ preview. See source-audio.json.",
+      "license": "CC0 1.0"
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "006-sound-echo",
+  "fps": 30,
+  "durationInFrames": 2916,
+  "durationSeconds": 97.2,
+  "audioPath": "episodes/006-sound-echo/narration.wav",
+  "audioSha256": "6b7ca71370c2cd67eb2a0bb1ad6e9845e1a20585144cba48ca4ecf812358ccef",
+  "inputHash": "76309559471caef658588589a5ad2b1a0898945a02b48eed09fedc4b9e9fc195",
+  "measured": true,
+  "segments": [
+    {
+      "id": "n01",
+      "startSeconds": 0,
+      "endSeconds": 1.1014375,
+      "audioPath": "episodes/006-sound-echo/audio/20e52cd12ac74739be170c0b.wav",
+      "sourceSha256": "ea12fe0881dca0c51b3e38bd77d3afcbca442f72061a4637a14f941fad8b93e0"
+    },
+    {
+      "id": "n02",
+      "startSeconds": 1.2814375,
+      "endSeconds": 2.615,
+      "audioPath": "episodes/006-sound-echo/audio/8d58e8e7a0b6ea8de84f768f.wav",
+      "sourceSha256": "9cb4a03d9cbc7727a050b1183e1e8b44635efd22e2e37e38a1a7a6bbe42a0ece"
+    },
+    {
+      "id": "n03",
+      "startSeconds": 2.735,
+      "endSeconds": 3.8496875,
+      "audioPath": "episodes/006-sound-echo/audio/87c5b97ca64c30c10a1ed07c.wav",
+      "sourceSha256": "c228d67e03957fc6ef60d1cdafb7d59bb4ca058aa69c5b31126707126901fc74"
+    },
+    {
+      "id": "n04",
+      "startSeconds": 6.5496875,
+      "endSeconds": 8.020520833333334,
+      "audioPath": "episodes/006-sound-echo/audio/fca0f3680bd6e02eb7e1f31c.wav",
+      "sourceSha256": "2bd7cb4c6eab35d46fd3d314ed3fad82cafc975e7f154135d872428c539accc7"
+    },
+    {
+      "id": "n05",
+      "startSeconds": 10.720520833333333,
+      "endSeconds": 12.334979166666667,
+      "audioPath": "episodes/006-sound-echo/audio/ce89a5310a407b579788cd85.wav",
+      "sourceSha256": "92d823ac588583abd4666e3cac9acd9ab9717233b9c8276b76b074c9e83a6565"
+    },
+    {
+      "id": "n06",
+      "startSeconds": 12.584979166666667,
+      "endSeconds": 14.558354166666666,
+      "audioPath": "episodes/006-sound-echo/audio/665ce5e7720ffce7a6eada33.wav",
+      "sourceSha256": "b23ac715aaedf6f49bdf09f41effb02b86fd13da5fa430a77b379fcb31b7fb6b"
+    },
+    {
+      "id": "n07",
+      "startSeconds": 14.678354166666667,
+      "endSeconds": 17.207229166666668,
+      "audioPath": "episodes/006-sound-echo/audio/2c91b906b5ec3a7e672220cc.wav",
+      "sourceSha256": "6bc856cc5607b3967974d2f8dfe00b9b24c4b9907c20a72138ecabf7397f0d25"
+    },
+    {
+      "id": "n08",
+      "startSeconds": 17.327229166666665,
+      "endSeconds": 19.309958333333334,
+      "audioPath": "episodes/006-sound-echo/audio/223996f330db053a8e896c83.wav",
+      "sourceSha256": "e889a83922de7551f74f1207ba4040781c8b4e36c2e6d9a17c57debe0346e7c0"
+    },
+    {
+      "id": "n09",
+      "startSeconds": 20.709958333333333,
+      "endSeconds": 21.86520833333333,
+      "audioPath": "episodes/006-sound-echo/audio/69cd31d54ac14d90c466163f.wav",
+      "sourceSha256": "18cd3d33c7c81ed20dd74a09778ce029550f0990e7cfc744e7bc576e26c927f3"
+    },
+    {
+      "id": "n10",
+      "startSeconds": 22.015208333333334,
+      "endSeconds": 23.79425,
+      "audioPath": "episodes/006-sound-echo/audio/68d359659d9f2ceca46a9e54.wav",
+      "sourceSha256": "5b08902026522d64e01f69181d0d1a927ec33696c99cecbd41a858c6a55a604c"
+    },
+    {
+      "id": "n11",
+      "startSeconds": 25.19425,
+      "endSeconds": 26.994604166666665,
+      "audioPath": "episodes/006-sound-echo/audio/309593c2fc3f76a467c0e2c3.wav",
+      "sourceSha256": "99dfcb885c49ad45fab0152ac0b3b6cb626c77a5623cc223af0d8188e16f2e1a"
+    },
+    {
+      "id": "n12",
+      "startSeconds": 27.114604166666666,
+      "endSeconds": 29.542520833333334,
+      "audioPath": "episodes/006-sound-echo/audio/4d0c2f8910df6e1bf10fd361.wav",
+      "sourceSha256": "874a410de3f137595f261ca7a20ba01cebc642e4f3202c39f6111e1b4192ceca"
+    },
+    {
+      "id": "n13",
+      "startSeconds": 30.34252083333333,
+      "endSeconds": 31.835333333333335,
+      "audioPath": "episodes/006-sound-echo/audio/93498c10de3b73f94cd06686.wav",
+      "sourceSha256": "085d7c71ba71815d5099174f9f0f9efbb36d88c4075bc42cd0076f42a3bffd55"
+    },
+    {
+      "id": "n14",
+      "startSeconds": 32.635333333333335,
+      "endSeconds": 34.7718125,
+      "audioPath": "episodes/006-sound-echo/audio/9e974a0f75e38ed23163d76b.wav",
+      "sourceSha256": "320edb4e65d31cc6879ade0747b0a0a946e582cd76d23d998185c74abe5d3ade"
+    },
+    {
+      "id": "n15",
+      "startSeconds": 34.8918125,
+      "endSeconds": 36.53875,
+      "audioPath": "episodes/006-sound-echo/audio/8de28dc0d1c497a7c3a490eb.wav",
+      "sourceSha256": "0b549aa88593b7832ed5c804ae1ac35920454bf891d8d9711251b3654265c2e3"
+    },
+    {
+      "id": "n16",
+      "startSeconds": 36.65875,
+      "endSeconds": 38.96454166666667,
+      "audioPath": "episodes/006-sound-echo/audio/79378ec377f1e9d05e5e5bfe.wav",
+      "sourceSha256": "00b680aadb4fc289c0fcc3dea7a5d514e09d39e2dfa93dcc7c60fed126f58b9c"
+    },
+    {
+      "id": "n17",
+      "startSeconds": 40.164541666666665,
+      "endSeconds": 41.871375,
+      "audioPath": "episodes/006-sound-echo/audio/001d5c2fab31f6a5fddcb9cd.wav",
+      "sourceSha256": "cd745ffbf5cf82035e173744db3fa75d95581673d915331cad3e3a2dd89c4c0c"
+    },
+    {
+      "id": "n18",
+      "startSeconds": 41.951375,
+      "endSeconds": 43.80339583333333,
+      "audioPath": "episodes/006-sound-echo/audio/b9ecf880ec6b7ee081e07713.wav",
+      "sourceSha256": "efd343fa266d486bf0331a6bdaa653334bd89b175b68f91c871d79605d821773"
+    },
+    {
+      "id": "n19",
+      "startSeconds": 46.503395833333336,
+      "endSeconds": 49.031020833333336,
+      "audioPath": "episodes/006-sound-echo/audio/345791396d682485d25ccbdb.wav",
+      "sourceSha256": "849b112c266137f82d09ac6d707831a52d974d38f90e414c952ecc0b2050be29"
+    },
+    {
+      "id": "n20",
+      "startSeconds": 49.151020833333334,
+      "endSeconds": 50.97666666666667,
+      "audioPath": "episodes/006-sound-echo/audio/ca0868eed900c98b50ba3c33.wav",
+      "sourceSha256": "291688aff07c6c53ef238eec05b52ce3bd96180c5ca27953195edce75cdaba5e"
+    },
+    {
+      "id": "n21",
+      "startSeconds": 51.776666666666664,
+      "endSeconds": 53.18035416666667,
+      "audioPath": "episodes/006-sound-echo/audio/2314373c79d5b100cd6c8397.wav",
+      "sourceSha256": "00ca9f9e14906378df84dd461915a50d5d2280a6d18c4c4ab1517848694bd8f2"
+    },
+    {
+      "id": "n22",
+      "startSeconds": 55.88035416666666,
+      "endSeconds": 57.37802083333333,
+      "audioPath": "episodes/006-sound-echo/audio/f6e6bccd88a33c234986bd09.wav",
+      "sourceSha256": "7dd0422497197c55428a48b79a94ccb45124d8f46e8a144fe13c5486fad91b59"
+    },
+    {
+      "id": "n23",
+      "startSeconds": 57.57802083333333,
+      "endSeconds": 59.531,
+      "audioPath": "episodes/006-sound-echo/audio/e98c92f086b0b37b266076b4.wav",
+      "sourceSha256": "229414c38384410d5770a64bc23c980bf2e8f3b4b79d2695cb8c377498bc1ba6"
+    },
+    {
+      "id": "n24",
+      "startSeconds": 59.631,
+      "endSeconds": 61.702,
+      "audioPath": "episodes/006-sound-echo/audio/3d87d3df521da12f71ad9c17.wav",
+      "sourceSha256": "62896eb8a5a591fa87383e1c8eaa3395af3c6111e48015977dd17ea429ccf445"
+    },
+    {
+      "id": "n25",
+      "startSeconds": 61.852,
+      "endSeconds": 63.36360416666667,
+      "audioPath": "episodes/006-sound-echo/audio/50b8ebd9e8e3ccaa41f5dc2d.wav",
+      "sourceSha256": "6c91ebf0700721a55e029cc4e5df4a357427be97147f8d50f2291365e0add0e6"
+    },
+    {
+      "id": "n26",
+      "startSeconds": 63.563604166666664,
+      "endSeconds": 65.91902083333333,
+      "audioPath": "episodes/006-sound-echo/audio/2779049dd4af7f0e3250bf41.wav",
+      "sourceSha256": "68f5f99ab4c36ce416c5654eb80fadd77fdadeea3c7b3fada59c7896e67511a0"
+    },
+    {
+      "id": "n27",
+      "startSeconds": 66.03902083333334,
+      "endSeconds": 67.693375,
+      "audioPath": "episodes/006-sound-echo/audio/88de8372f59230fb3628aad3.wav",
+      "sourceSha256": "9bea4a141a6a0b063515172bf9f773aa9f751504450f8a2bf643951dba7cf7b0"
+    },
+    {
+      "id": "n28",
+      "startSeconds": 68.893375,
+      "endSeconds": 71.1308125,
+      "audioPath": "episodes/006-sound-echo/audio/0e970f113ad1ecf20ce2973a.wav",
+      "sourceSha256": "df5e1e73bc3011a5edc68167897cd5970ca97165459e2254548a6fe1a422d263"
+    },
+    {
+      "id": "n29",
+      "startSeconds": 71.2808125,
+      "endSeconds": 72.95154166666667,
+      "audioPath": "episodes/006-sound-echo/audio/8fe4e0a7fe63eeb3c3ae07a8.wav",
+      "sourceSha256": "ee8b86b953c682d8957269e96fa3f09c080e7f2a8a6a43e14573e778e70c2bcf"
+    },
+    {
+      "id": "n30",
+      "startSeconds": 73.15154166666666,
+      "endSeconds": 74.54777083333333,
+      "audioPath": "episodes/006-sound-echo/audio/274210ce4c40e3eed46b92cf.wav",
+      "sourceSha256": "c3250fca3f0f65e9fd058e1e21284666a44821916da9c18b976e50749760ff94"
+    },
+    {
+      "id": "n31",
+      "startSeconds": 77.24777083333333,
+      "endSeconds": 78.77572916666666,
+      "audioPath": "episodes/006-sound-echo/audio/ad42a2baf05576d7173595f6.wav",
+      "sourceSha256": "36fda72fd221df5ca892e327836603bbd1494ec94d0c8d51fa370049a2c7d527"
+    },
+    {
+      "id": "n32",
+      "startSeconds": 81.47572916666667,
+      "endSeconds": 84.0935625,
+      "audioPath": "episodes/006-sound-echo/audio/cb5c3a27f8bcec1052451e61.wav",
+      "sourceSha256": "313c57ac8c0d1757dda390d14e5475f1a1335f7052901dfa187c9627537eb28a"
+    },
+    {
+      "id": "n33",
+      "startSeconds": 84.7935625,
+      "endSeconds": 87.18672916666667,
+      "audioPath": "episodes/006-sound-echo/audio/46e9338a779d51236b44f2c2.wav",
+      "sourceSha256": "880c4982ee0368a57dfd7b118265637b56897d6e474900efc4691f39e75f03ed"
+    },
+    {
+      "id": "n34",
+      "startSeconds": 87.30672916666667,
+      "endSeconds": 89.27566666666667,
+      "audioPath": "episodes/006-sound-echo/audio/f6ec057d1e470d5ce65c3d9a.wav",
+      "sourceSha256": "e5a77e6ecbe29602ca6c7f2057d0384b58929ed77a9304ee7b75051f1ee44f98"
+    },
+    {
+      "id": "n35",
+      "startSeconds": 89.42566666666667,
+      "endSeconds": 92.00752083333333,
+      "audioPath": "episodes/006-sound-echo/audio/080abae795add0a4e44c850f.wav",
+      "sourceSha256": "f0ac5bc3c6d26553b259a7dc925b02aae0ce9b29b17bfec7c7f86999d8ff57ea"
+    },
+    {
+      "id": "n36",
+      "startSeconds": 92.30752083333333,
+      "endSeconds": 94.79520833333333,
+      "audioPath": "episodes/006-sound-echo/audio/4325db7aba62675a4300dc61.wav",
+      "sourceSha256": "d60cdd6503e9d2428a3448f255ed3dfe579e8d8dd565da8eb8394782a99d26cf"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "sound",
+      "title": "Sao phòng trống\nlại vang?",
+      "modelNote": "Âm thanh mô phỏng để so sánh.",
+      "startFrame": 0,
+      "endFrame": 378
+    },
+    {
+      "id": "source",
+      "kind": "sound",
+      "title": "Bắt đầu từ\nmột vật rung.",
+      "modelNote": "Mô hình phóng đại · Chuyển động làm chậm.",
+      "startFrame": 378,
+      "endFrame": 621
+    },
+    {
+      "id": "particles",
+      "kind": "sound",
+      "title": "Hạt rung.\nSóng lan.",
+      "modelNote": "Ký hiệu phần tử khí · Phóng đại, làm chậm; bỏ qua chuyển động nhiệt.",
+      "startFrame": 621,
+      "endFrame": 979
+    },
+    {
+      "id": "reflection",
+      "kind": "sound",
+      "title": "Một âm.\nHai đường đến.",
+      "modelNote": "Sơ đồ đường truyền · Không theo tỉ lệ; hình chuyển động làm chậm.",
+      "startFrame": 979,
+      "endFrame": 1205
+    },
+    {
+      "id": "echo",
+      "kind": "sound",
+      "title": "Nghe lại\nmột tiếng riêng.",
+      "modelNote": "Âm thanh mô phỏng · Độ trễ được chọn để nghe rõ tiếng lặp.",
+      "startFrame": 1205,
+      "endFrame": 1395
+    },
+    {
+      "id": "reverb",
+      "kind": "sound",
+      "title": "Nhiều lần dội.\nMột đuôi âm.",
+      "modelNote": "Âm thanh mô phỏng · Sơ đồ các đường phản xạ chọn lọc.",
+      "startFrame": 1395,
+      "endFrame": 1727
+    },
+    {
+      "id": "treatment",
+      "kind": "sound",
+      "title": "Thêm một lớp\nhấp thụ âm.",
+      "modelNote": "Sơ đồ minh họa · Hiệu quả phụ thuộc vật liệu và cách lắp.",
+      "startFrame": 1727,
+      "endFrame": 1907
+    },
+    {
+      "id": "absorption",
+      "kind": "sound",
+      "title": "Năng lượng âm\nđi đâu?",
+      "modelNote": "Cấu trúc sợi được phóng đại · Nhiệt sinh ra rất nhỏ.",
+      "startFrame": 1907,
+      "endFrame": 2195
+    },
+    {
+      "id": "compare",
+      "kind": "sound",
+      "title": "Cùng tiếng vỗ.\nÍt đuôi âm hơn.",
+      "modelNote": "Âm thanh mô phỏng · Giữ nguyên mức âm trực tiếp.",
+      "startFrame": 2195,
+      "endFrame": 2544
+    },
+    {
+      "id": "ending",
+      "kind": "sound",
+      "title": "Đỡ vang\nnhờ tiêu âm.",
+      "modelNote": "Minh họa định tính · Không tuyên bố khả năng cách âm của sản phẩm.",
+      "startFrame": 2544,
+      "endFrame": 2916
+    }
+  ],
+  "captions": [
+    {
+      "text": "Sao phòng trống lại vang?",
+      "startMs": 0,
+      "endMs": 1101.4375,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n01"
+    },
+    {
+      "text": "Nghe cùng một tiếng vỗ tay nhé.",
+      "startMs": 1281.4375,
+      "endMs": 2615,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n02"
+    },
+    {
+      "text": "Đầu tiên, phòng trống.",
+      "startMs": 2735,
+      "endMs": 3849.6875,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n03"
+    },
+    {
+      "text": "Còn đây, thêm rèm dày và thảm.",
+      "startMs": 6549.6875,
+      "endMs": 8020.520833333334,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n04"
+    },
+    {
+      "text": "Vì sao phần âm kéo dài lại ngắn đi?",
+      "startMs": 10720.520833333334,
+      "endMs": 12334.979166666666,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n05"
+    },
+    {
+      "text": "Muốn hiểu, hãy nhìn thật gần một chiếc loa.",
+      "startMs": 12584.979166666666,
+      "endMs": 14558.354166666666,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n06"
+    },
+    {
+      "text": "Màng loa rung tới lui, đẩy rồi nhường chỗ cho không khí.",
+      "startMs": 14678.354166666666,
+      "endMs": 17207.229166666668,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n07"
+    },
+    {
+      "text": "Các vùng không khí nén và dãn cứ thế lan ra.",
+      "startMs": 17327.229166666664,
+      "endMs": 19309.958333333336,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n08"
+    },
+    {
+      "text": "Chú ý chấm màu vàng này.",
+      "startMs": 20709.958333333332,
+      "endMs": 21865.208333333332,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n09"
+    },
+    {
+      "text": "Nó chỉ dao động quanh vị trí ban đầu.",
+      "startMs": 22015.208333333332,
+      "endMs": 23794.25,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n10"
+    },
+    {
+      "text": "Nó không bay một mạch từ loa vào tai bạn.",
+      "startMs": 25194.25,
+      "endMs": 26994.604166666664,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n11"
+    },
+    {
+      "text": "Chính sự nén, dãn truyền từ vùng này sang vùng kế tiếp.",
+      "startMs": 27114.604166666668,
+      "endMs": 29542.520833333336,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n12"
+    },
+    {
+      "text": "Đó là sóng âm trong không khí.",
+      "startMs": 30342.520833333332,
+      "endMs": 31835.333333333336,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n13"
+    },
+    {
+      "text": "Một phần âm đi thẳng tới tai, làm màng nhĩ rung.",
+      "startMs": 32635.333333333336,
+      "endMs": 34771.8125,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n14"
+    },
+    {
+      "text": "Một phần gặp tường và phản xạ trở lại.",
+      "startMs": 34891.8125,
+      "endMs": 36538.75,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n15"
+    },
+    {
+      "text": "Đường vòng dài hơn, nên phần âm ấy đến muộn hơn.",
+      "startMs": 36658.75,
+      "endMs": 38964.54166666667,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n16"
+    },
+    {
+      "text": "Nếu âm trở lại đủ muộn và đủ rõ,",
+      "startMs": 40164.541666666664,
+      "endMs": 41871.375,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n17"
+    },
+    {
+      "text": "bạn nghe thành một tiếng lặp riêng: tiếng vang.",
+      "startMs": 41951.375,
+      "endMs": 43803.395833333336,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n18"
+    },
+    {
+      "text": "Trong phòng, âm có thể phản xạ nhiều lần giữa các bề mặt.",
+      "startMs": 46503.395833333336,
+      "endMs": 49031.020833333336,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n19"
+    },
+    {
+      "text": "Các âm đến sát nhau, chồng lên nhau,",
+      "startMs": 49151.020833333336,
+      "endMs": 50976.666666666664,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n20"
+    },
+    {
+      "text": "khiến tiếng vỗ tay nghe kéo dài.",
+      "startMs": 51776.666666666664,
+      "endMs": 53180.354166666664,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n21"
+    },
+    {
+      "text": "Ta thường nói căn phòng ấy nghe vang.",
+      "startMs": 55880.354166666664,
+      "endMs": 57378.02083333333,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n22"
+    },
+    {
+      "text": "Bây giờ, giữ nguyên căn phòng và nguồn âm.",
+      "startMs": 57578.020833333336,
+      "endMs": 59531,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n23"
+    },
+    {
+      "text": "Ta thêm rèm dày, thảm và đồ bọc mềm phù hợp.",
+      "startMs": 59631,
+      "endMs": 61702,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n24"
+    },
+    {
+      "text": "Chúng giúp hấp thụ bớt năng lượng âm.",
+      "startMs": 61852,
+      "endMs": 63363.60416666667,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n25"
+    },
+    {
+      "text": "Trong vật liệu dạng sợi hoặc có lỗ rỗng thông nhau,",
+      "startMs": 63563.604166666664,
+      "endMs": 65919.02083333333,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n26"
+    },
+    {
+      "text": "không khí dao động trong những khe nhỏ.",
+      "startMs": 66039.02083333334,
+      "endMs": 67693.375,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n27"
+    },
+    {
+      "text": "Các tổn hao biến một phần năng lượng âm thành nhiệt rất nhỏ.",
+      "startMs": 68893.375,
+      "endMs": 71130.8125,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n28"
+    },
+    {
+      "text": "Vì thế, phần âm dội lại yếu đi.",
+      "startMs": 71280.8125,
+      "endMs": 72951.54166666667,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n29"
+    },
+    {
+      "text": "Nghe lại nhé. Phòng trống.",
+      "startMs": 73151.54166666666,
+      "endMs": 74547.77083333333,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n30"
+    },
+    {
+      "text": "Và phòng có thêm vật liệu hấp thụ.",
+      "startMs": 77247.77083333333,
+      "endMs": 78775.72916666667,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n31"
+    },
+    {
+      "text": "Âm trực tiếp vẫn tới tai, nhưng phần dội kéo dài giảm đi.",
+      "startMs": 81475.72916666667,
+      "endMs": 84093.5625,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n32"
+    },
+    {
+      "text": "Đó là tiêu âm: giảm phần âm phản xạ trong phòng.",
+      "startMs": 84793.5625,
+      "endMs": 87186.72916666667,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n33"
+    },
+    {
+      "text": "Còn cách âm là hạn chế âm truyền sang nơi khác.",
+      "startMs": 87306.72916666667,
+      "endMs": 89275.66666666667,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n34"
+    },
+    {
+      "text": "Dán mút để đỡ vang không có nghĩa là hàng xóm hết nghe thấy.",
+      "startMs": 89425.66666666667,
+      "endMs": 92007.52083333333,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n35"
+    },
+    {
+      "text": "Và không phải loại mút hay tấm rèm nào cũng hiệu quả như nhau.",
+      "startMs": 92307.52083333333,
+      "endMs": 94795.20833333333,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n36"
+    }
+  ]
+}

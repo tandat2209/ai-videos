@@ -37,7 +37,7 @@ export function generateVoice(path: string): void {
   }
   const chosen = hooks.candidates.find(h => h.id === hooks.selectedId)!;
   if (chosen.measuredSeconds! > 3) throw new Error('Chosen spoken hook exceeds 3 seconds. Rewrite and regenerate.');
-  hooks.rationale = `Selected ${chosen.id}: names the Moon, creates an honest contradiction, and measures ${chosen.measuredSeconds!.toFixed(3)} s. Scores are editorial, not automated truth checks.`;
+  hooks.rationale = `Selected ${chosen.id}: measured spoken duration ${chosen.measuredSeconds!.toFixed(3)} s. Editorial rationale is recorded with the candidate; listening review remains separate.`;
   writeJson(join(path, 'hooks.json'), hooks);
   completeStage(path, 'voice', [join(path, 'voice.json')]);
 }

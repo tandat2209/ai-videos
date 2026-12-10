@@ -1,0 +1,15 @@
+{
+  "title": "Single Clap",
+  "creator": "G.M_Isaac",
+  "sourcePage": "https://freesound.org/people/G.M_Isaac/sounds/860150/",
+  "downloadUrl": "https://cdn.freesound.org/previews/860/860150_18954119-hq.mp3",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "accessed": "2026-12-10",
+  "descriptionFromCreator": "The sound of a hand clapping (Recorded with my Intel Smart Sound mic, Edited in Audacity.)",
+  "originalDownloadRequiresLogin": true,
+  "usedFile": "Public HQ MP3 preview, not original WAV download",
+  "path": "public/episodes/006-sound-echo/source-audio/single-clap-860150.mp3",
+  "sha256": "eb1b843e2fdec6c86467144ea3261dc270b0f1361a02b37a734859e7479643f8",
+  "processing": "FFmpeg decode/resample to 48 kHz mono, trim near-silence, common gain; same recording in all A/B conditions; illustrative reflections added. Source recording retained."
+}
