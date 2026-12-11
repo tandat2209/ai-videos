@@ -12,3 +12,4 @@ Build original Vietnamese science stories for ages 11–15. The user has approve
 - Use a local file pipeline, not a database/backend or multi-agent production orchestrator.
 - Run `npm run typecheck`, `npm run lint`, and the focused checks for changed behavior. Inspect real representative frames and the actual encoded video.
 - Do not commit environments, model weights, generated media, caches, or secrets.
+- For TikTok-bound vertical videos, read `.agents/skills/tiktok-safe-zone/SKILL.md` before layout and final review. Keep required text, scientific objects/arrows and model notes inside the selected sourced mask; use measured bounds and overlays from encoded frames. Distinguish the official ad template from the organic-post proxy. Diagnostic drafts may fail, but do not mark them ready for TikTok until critical overlaps and coverage gaps are resolved.

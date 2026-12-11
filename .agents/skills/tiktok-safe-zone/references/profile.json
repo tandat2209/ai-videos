@@ -1,0 +1,13 @@
+{
+  "id": "tiktok-standard-ltr-conservative",
+  "version": "2026-12-11",
+  "canvas": {"width": 1080, "height": 1920},
+  "sourcePlacement": "TikTok In-Feed Standard LTR ad; no anchor",
+  "organicUse": "conservative project proxy, not an official organic-post specification",
+  "sourceUrl": "https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads",
+  "safeOuter": {"x": 120, "y": 240, "width": 840, "height": 1020},
+  "cutouts": [{"id": "right-buttons", "x": 780, "y": 840, "width": 180, "height": 420}],
+  "defaultPadding": 24,
+  "paddingAuthority": "project convention, not TikTok's measurement",
+  "limits": "Does not cover anchor/Shop/TopView/RTL, expanded descriptions, comments, accessibility/font changes, or every device. Verify the intended app view."
+}

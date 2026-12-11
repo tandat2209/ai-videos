@@ -21,6 +21,8 @@ review.md, quality.json and visual-inspection.json with honest verdicts and rema
 2. Inspect representative frames, transitions, long captions and full playback; listen to the complete narration. Record exact frame/file evidence.
 3. Separate agent technical/visual inspection from human final approval. Ask the human to approve the exact final video checksum; never auto-publish.
 
+For TikTok-bound vertical output, use [tiktok-safe-zone](../tiktok-safe-zone/SKILL.md) to select the placement/profile, verify critical bounds and inspect encoded overlays. Keep diagnostic overlays out of the delivered MP4; a diagnostic draft may fail, but must not be labelled ready for TikTok.
+
 ## Quality criteria
 
 No uninspected video is marked visually approved, and no unheard narration is marked listening-approved.

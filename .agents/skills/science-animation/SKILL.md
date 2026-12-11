@@ -21,6 +21,8 @@ Reusable scene components plus representative rendered frames.
 2. Separate model units from screen coordinates. Derive every state from frame and props; use ThreeCanvas for 3D.
 3. Verify physical invariants and nonsequential frames, label simplifications and inspect the actual output.
 
+For TikTok-bound vertical output, use [tiktok-safe-zone](../tiktok-safe-zone/SKILL.md) to select the placement/profile, verify critical bounds and inspect encoded overlays. Keep diagnostic overlays out of the delivered MP4; a diagnostic draft may fail, but must not be labelled ready for TikTok.
+
 ## Quality criteria
 
 Directly rendering any frame reproduces the same physical state.
