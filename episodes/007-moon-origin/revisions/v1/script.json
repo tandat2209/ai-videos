@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "007-moon-origin",
+  "segments": [
+    {
+      "id": "n01",
+      "sceneId": "opening",
+      "displayText": "AI ĐẨY MẶT TRĂNG QUAY?",
+      "narrationText": "Ai đẩy Mặt Trăng quay?",
+      "subtitleText": "Ai đẩy Mặt Trăng quay?",
+      "claimIds": [],
+      "pauseAfterSeconds": 0.25,
+      "pronunciation": {}
+    },
+    {
+      "id": "n02",
+      "sceneId": "opening",
+      "displayText": "TIẾP NỐI TẬP 001",
+      "narrationText": "Tập trước, ta nói Mặt Trăng đang rơi quanh Trái Đất.",
+      "subtitleText": "Tập trước, ta nói Mặt Trăng đang rơi quanh Trái Đất.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.15,
+      "pronunciation": {}
+    },
+    {
+      "id": "n03",
+      "sceneId": "opening",
+      "displayText": "CHUYỂN ĐỘNG TỪ ĐÂU?",
+      "narrationText": "Nhưng vì sao nó đã có chuyển động sang bên từ đầu?",
+      "subtitleText": "Nhưng vì sao nó đã có chuyển động sang bên từ đầu?",
+      "claimIds": [],
+      "pauseAfterSeconds": 0.5,
+      "pronunciation": {}
+    },
+    {
+      "id": "n04",
+      "sceneId": "past",
+      "displayText": "KHOẢNG 4,5 TỈ NĂM TRƯỚC",
+      "narrationText": "Muốn biết, hãy tua ngược khoảng bốn phẩy năm tỉ năm.",
+      "subtitleText": "Muốn biết, hãy tua ngược khoảng bốn phẩy năm tỉ năm.",
+      "claimIds": [
+        "origin"
+      ],
+      "pauseAfterSeconds": 0.35,
+      "pronunciation": {}
+    },
+    {
+      "id": "n05",
+      "sceneId": "past",
+      "displayText": "GIẢ THUYẾT VA CHẠM LỚN",
+      "narrationText": "Theo giả thuyết va chạm lớn, một thiên thể cỡ Sao Hỏa",
+      "subtitleText": "Theo giả thuyết va chạm lớn, một thiên thể cỡ Sao Hỏa",
+      "claimIds": [
+        "origin"
+      ],
+      "pauseAfterSeconds": 0.08,
+      "pronunciation": {}
+    },
+    {
+      "id": "n06",
+      "sceneId": "past",
+      "displayText": "TRÁI ĐẤT NON TRẺ",
+      "narrationText": "đã đâm vào Trái Đất còn non trẻ.",
+      "subtitleText": "đã đâm vào Trái Đất còn non trẻ.",
+      "claimIds": [
+        "origin"
+      ],
+      "pauseAfterSeconds": 0.5,
+      "pronunciation": {}
+    },
+    {
+      "id": "n07",
+      "sceneId": "formation",
+      "displayText": "VẬT CHẤT BỊ TUNG RA",
+      "narrationText": "Cú va chạm tung vật chất nóng ra xung quanh.",
+      "subtitleText": "Cú va chạm tung vật chất nóng ra xung quanh.",
+      "claimIds": [
+        "origin"
+      ],
+      "pauseAfterSeconds": 0.35,
+      "pronunciation": {}
+    },
+    {
+      "id": "n08",
+      "sceneId": "formation",
+      "displayText": "MỘT PHẦN Ở LẠI TRÊN QUỸ ĐẠO",
+      "narrationText": "Một phần rơi trở lại. Một phần bay quanh Trái Đất.",
+      "subtitleText": "Một phần rơi trở lại. Một phần bay quanh Trái Đất.",
+      "claimIds": [
+        "inheritance"
+      ],
+      "pauseAfterSeconds": 0.7,
+      "pronunciation": {}
+    },
+    {
+      "id": "n09",
+      "sceneId": "formation",
+      "displayText": "ĐÃ CÓ CHUYỂN ĐỘNG",
+      "narrationText": "Chú ý: vật chất này đã chuyển động từ cú va chạm.",
+      "subtitleText": "Chú ý: vật chất này đã chuyển động từ cú va chạm.",
+      "claimIds": [
+        "inheritance"
+      ],
+      "pauseAfterSeconds": 0.6,
+      "pronunciation": {}
+    },
+    {
+      "id": "n10",
+      "sceneId": "formation",
+      "displayText": "VỪA CHUYỂN ĐỘNG…",
+      "narrationText": "Dưới tác dụng của lực hấp dẫn, vật chất tụ lại,",
+      "subtitleText": "Dưới tác dụng của lực hấp dẫn, vật chất tụ lại,",
+      "claimIds": [
+        "inheritance"
+      ],
+      "pauseAfterSeconds": 0.12,
+      "pronunciation": {}
+    },
+    {
+      "id": "n11",
+      "sceneId": "formation",
+      "displayText": "…VỪA TỤ THÀNH MẶT TRĂNG",
+      "narrationText": "tạo thành Mặt Trăng, trong khi vẫn chuyển động quanh Trái Đất.",
+      "subtitleText": "tạo thành Mặt Trăng, trong khi vẫn chuyển động quanh Trái Đất.",
+      "claimIds": [
+        "inheritance"
+      ],
+      "pauseAfterSeconds": 1.2,
+      "pronunciation": {}
+    },
+    {
+      "id": "n12",
+      "sceneId": "inherit",
+      "displayText": "CHUYỂN ĐỘNG ĐƯỢC TIẾP NỐI",
+      "narrationText": "Vậy Mặt Trăng hình thành từ vật chất vốn đã chuyển động.",
+      "subtitleText": "Vậy Mặt Trăng hình thành từ vật chất vốn đã chuyển động.",
+      "claimIds": [
+        "inheritance"
+      ],
+      "pauseAfterSeconds": 0.4,
+      "pronunciation": {}
+    },
+    {
+      "id": "n13",
+      "sceneId": "inherit",
+      "displayText": "KHÔNG BẮT ĐẦU TỪ ĐỨNG YÊN",
+      "narrationText": "Nó không cần đợi thành hình rồi mới được đẩy đi.",
+      "subtitleText": "Nó không cần đợi thành hình rồi mới được đẩy đi.",
+      "claimIds": [
+        "inheritance"
+      ],
+      "pauseAfterSeconds": 0.5,
+      "pronunciation": {}
+    },
+    {
+      "id": "n14",
+      "sceneId": "inherit",
+      "displayText": "MINH HỌA MỘT KỊCH BẢN",
+      "narrationText": "Đây là hình minh họa; quá trình thật phức tạp hơn.",
+      "subtitleText": "Đây là hình minh họa; quá trình thật phức tạp hơn.",
+      "claimIds": [
+        "origin",
+        "inheritance"
+      ],
+      "pauseAfterSeconds": 0.45,
+      "pronunciation": {}
+    },
+    {
+      "id": "n15",
+      "sceneId": "straight",
+      "displayText": "VÌ SAO ĐƯỜNG ĐI CONG?",
+      "narrationText": "Nhưng vì sao nó không cứ bay thẳng?",
+      "subtitleText": "Nhưng vì sao nó không cứ bay thẳng?",
+      "claimIds": [],
+      "pauseAfterSeconds": 0.4,
+      "pronunciation": {}
+    },
+    {
+      "id": "n16",
+      "sceneId": "straight",
+      "displayText": "GIẢ SỬ KHÔNG CÒN LỰC",
+      "narrationText": "Thử tưởng tượng không còn lực nào tác dụng lên Mặt Trăng.",
+      "subtitleText": "Thử tưởng tượng không còn lực nào tác dụng lên Mặt Trăng.",
+      "claimIds": [
+        "inertia"
+      ],
+      "pauseAfterSeconds": 0.4,
+      "pronunciation": {}
+    },
+    {
+      "id": "n17",
+      "sceneId": "straight",
+      "displayText": "GIỮ HƯỚNG ĐANG ĐI",
+      "narrationText": "Nó sẽ tiếp tục bay thẳng theo hướng đang đi.",
+      "subtitleText": "Nó sẽ tiếp tục bay thẳng theo hướng đang đi.",
+      "claimIds": [
+        "inertia"
+      ],
+      "pauseAfterSeconds": 1.0,
+      "pronunciation": {}
+    },
+    {
+      "id": "n18",
+      "sceneId": "curve",
+      "displayText": "LỰC HÚT HƯỚNG VỀ TRÁI ĐẤT",
+      "narrationText": "Bây giờ, cho lực hút của Trái Đất tác dụng trở lại.",
+      "subtitleText": "Bây giờ, cho lực hút của Trái Đất tác dụng trở lại.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.5,
+      "pronunciation": {}
+    },
+    {
+      "id": "n19",
+      "sceneId": "curve",
+      "displayText": "ĐƯỜNG ĐI BỊ BẺ CONG",
+      "narrationText": "Mặt Trăng vẫn đi tới, nhưng đường đi bị kéo cong vào.",
+      "subtitleText": "Mặt Trăng vẫn đi tới, nhưng đường đi bị kéo cong vào.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.7,
+      "pronunciation": {}
+    },
+    {
+      "id": "n20",
+      "sceneId": "curve",
+      "displayText": "Ở ĐÂU CŨNG BỊ KÉO VÀO",
+      "narrationText": "Đến vị trí mới, lực hút lại kéo nó về phía Trái Đất.",
+      "subtitleText": "Đến vị trí mới, lực hút lại kéo nó về phía Trái Đất.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.8,
+      "pronunciation": {}
+    },
+    {
+      "id": "n21",
+      "sceneId": "curve",
+      "displayText": "LIÊN TỤC ĐỔI HƯỚNG",
+      "narrationText": "Hướng đi cứ đổi như vậy, tạo thành quỹ đạo.",
+      "subtitleText": "Hướng đi cứ đổi như vậy, tạo thành quỹ đạo.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.9,
+      "pronunciation": {}
+    },
+    {
+      "id": "n22",
+      "sceneId": "compare",
+      "displayText": "CÙNG VỊ TRÍ · CÙNG VẬN TỐC",
+      "narrationText": "Nhìn hai trường hợp từ cùng một vị trí nhé.",
+      "subtitleText": "Nhìn hai trường hợp từ cùng một vị trí nhé.",
+      "claimIds": [
+        "inertia",
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.4,
+      "pronunciation": {}
+    },
+    {
+      "id": "n23",
+      "sceneId": "compare",
+      "displayText": "KHÔNG CÓ LỰC → ĐI THẲNG",
+      "narrationText": "Không có lực tác dụng: đường thẳng.",
+      "subtitleText": "Không có lực tác dụng: đường thẳng.",
+      "claimIds": [
+        "inertia"
+      ],
+      "pauseAfterSeconds": 0.6,
+      "pronunciation": {}
+    },
+    {
+      "id": "n24",
+      "sceneId": "compare",
+      "displayText": "CÓ LỰC HÚT → ĐI CONG",
+      "narrationText": "Có lực hút: đường cong quanh Trái Đất.",
+      "subtitleText": "Có lực hút: đường cong quanh Trái Đất.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 1.2,
+      "pronunciation": {}
+    },
+    {
+      "id": "n25",
+      "sceneId": "evidence",
+      "displayText": "DẤU VẾT NÀO ỦNG HỘ?",
+      "narrationText": "Còn câu chuyện va chạm, vì sao các nhà khoa học tin như vậy?",
+      "subtitleText": "Còn câu chuyện va chạm, vì sao các nhà khoa học tin như vậy?",
+      "claimIds": [],
+      "pauseAfterSeconds": 0.25,
+      "pronunciation": {}
+    },
+    {
+      "id": "n26",
+      "sceneId": "evidence",
+      "displayText": "ĐÁ TRÁI ĐẤT ↔ ĐÁ MẶT TRĂNG",
+      "narrationText": "Một dấu vết là thành phần đá Mặt Trăng rất giống đá Trái Đất.",
+      "subtitleText": "Một dấu vết là thành phần đá Mặt Trăng rất giống đá Trái Đất.",
+      "claimIds": [
+        "evidence"
+      ],
+      "pauseAfterSeconds": 0.4,
+      "pronunciation": {}
+    },
+    {
+      "id": "n27",
+      "sceneId": "evidence",
+      "displayText": "CHI TIẾT VẪN ĐANG NGHIÊN CỨU",
+      "narrationText": "Tuy nhiên, chi tiết Mặt Trăng hình thành vẫn đang được nghiên cứu.",
+      "subtitleText": "Tuy nhiên, chi tiết Mặt Trăng hình thành vẫn đang được nghiên cứu.",
+      "claimIds": [
+        "origin"
+      ],
+      "pauseAfterSeconds": 0.4,
+      "pronunciation": {}
+    },
+    {
+      "id": "n28",
+      "sceneId": "ending",
+      "displayText": "CHUYỂN ĐỘNG CÓ SẴN",
+      "narrationText": "Ta có hai mảnh ghép: chuyển động có từ lúc hình thành,",
+      "subtitleText": "Ta có hai mảnh ghép: chuyển động có từ lúc hình thành,",
+      "claimIds": [
+        "inheritance"
+      ],
+      "pauseAfterSeconds": 0.3,
+      "pronunciation": {}
+    },
+    {
+      "id": "n29",
+      "sceneId": "ending",
+      "displayText": "LỰC HÚT ĐỔI HƯỚNG",
+      "narrationText": "và lực hút liên tục làm đường đi cong lại.",
+      "subtitleText": "và lực hút liên tục làm đường đi cong lại.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 0.4,
+      "pronunciation": {}
+    },
+    {
+      "id": "n30",
+      "sceneId": "ending",
+      "displayText": "QUỸ ĐẠO CŨNG ĐÃ THAY ĐỔI",
+      "narrationText": "Quỹ đạo cũng đã thay đổi qua hàng tỉ năm.",
+      "subtitleText": "Quỹ đạo cũng đã thay đổi qua hàng tỉ năm.",
+      "claimIds": [
+        "evolution"
+      ],
+      "pauseAfterSeconds": 0.35,
+      "pronunciation": {}
+    },
+    {
+      "id": "n31",
+      "sceneId": "ending",
+      "displayText": "ĐÃ BAY TỪ ĐẦU · VẪN BỊ HÚT",
+      "narrationText": "Vì thế, Mặt Trăng vừa chuyển động, vừa rơi quanh Trái Đất.",
+      "subtitleText": "Vì thế, Mặt Trăng vừa chuyển động, vừa rơi quanh Trái Đất.",
+      "claimIds": [
+        "orbit"
+      ],
+      "pauseAfterSeconds": 1.6,
+      "pronunciation": {}
+    }
+  ]
+}

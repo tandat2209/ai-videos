@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "voiceConfig": {
+    "provider": "vieneu",
+    "model": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+    "backend": "onnx",
+    "precision": "fp32",
+    "voice": "Trúc Ly",
+    "normalizerVersion": 1,
+    "reviewStatus": "pending-human-review",
+    "readingRate": 1.07
+  },
+  "providerModels": {
+    "schemaVersion": 1,
+    "models": [
+      {
+        "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+        "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+        "license": "see downloaded model card"
+      },
+      {
+        "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+        "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+        "license": "see downloaded model card"
+      }
+    ]
+  },
+  "narrationTiming": "measured phrase clips; assembly readingRate 1.07",
+  "visualModel": "original deterministic SVG; formation schematic, circular orbit teaching model",
+  "inputFilesSha256": {
+    "episodes/007-moon-origin/script.json": "587b8c58cccd61d414bc43f857fff963c105b72e7f4fb4040bb887d85d94bcb0",
+    "episodes/007-moon-origin/storyboard.json": "af15399d2d82f23c46b736fe672c334cf73a0021a2baf9a6b33d6e290dacae3a",
+    "episodes/007-moon-origin/sources.json": "46b86aa53abf189fb1c011207dcb34855d079b5516c283a6443210ae9996052e",
+    "config/voice.json": "c24b9fb324bb113f74a68096a1d14ad5187c6664d5e19c0c70dbe239170b645e",
+    "services/tts/models.lock.json": "c44cafbe3b36c70f98cfdb72d77885e27f6e7929bfbda6146f7d717a0206ebad"
+  },
+  "spokenCaptionsRendered": false,
+  "revision": 3,
+  "layout": {
+    "brandHeader": false,
+    "chapterNumbers": false,
+    "progressIndicator": false,
+    "spokenCaptionsRendered": false,
+    "titleTop": 142,
+    "diagramTop": 555,
+    "keyPointTop": 1510,
+    "modelNoteTop": 1740,
+    "coreDiagramScale": 1.28
+  }
+}

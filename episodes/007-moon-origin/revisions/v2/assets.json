@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "h01",
+      "path": "episodes/007-moon-origin/audio/eb622c8532548b2f73ccd4a4.wav",
+      "type": "audio/wav",
+      "sha256": "90248caa6dce2782228f480f31bc8f9c2222eecb19d9d595cd992adbd85d0c23",
+      "durationSeconds": 1.0196666666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "h02",
+      "path": "episodes/007-moon-origin/audio/23718f7fca752afd8ec04458.wav",
+      "type": "audio/wav",
+      "sha256": "1767edaf80128c1041aa0518bb781dd3239ed6cdb2aafe1694191a0fed9af302",
+      "durationSeconds": 1.5042083333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "h03",
+      "path": "episodes/007-moon-origin/audio/eea5dfc18471d6ac827686ac.wav",
+      "type": "audio/wav",
+      "sha256": "107a32d143d21f91f5d962fb47c14bf5c1d7cf998156507b425f2f286abb8730",
+      "durationSeconds": 1.428125,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "h04",
+      "path": "episodes/007-moon-origin/audio/2d3c229ebf24fceb2c0849a4.wav",
+      "type": "audio/wav",
+      "sha256": "1973ca8b26162b85492fb53c07cba874e8d70f4e387369d822d9f6fbe1dc7621",
+      "durationSeconds": 1.6774583333333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "h05",
+      "path": "episodes/007-moon-origin/audio/599e1fa4d66a8a4d0ad0a7a0.wav",
+      "type": "audio/wav",
+      "sha256": "bd1933a3471de500f7c12d2c6cd7264c07dea74c2de81f68098863f2a1ff1c97",
+      "durationSeconds": 1.8114375,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n01",
+      "path": "episodes/007-moon-origin/audio/eb622c8532548b2f73ccd4a4.wav",
+      "type": "audio/wav",
+      "sha256": "90248caa6dce2782228f480f31bc8f9c2222eecb19d9d595cd992adbd85d0c23",
+      "durationSeconds": 1.0196666666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n02",
+      "path": "episodes/007-moon-origin/audio/51035f358e7b6500bf13141d.wav",
+      "type": "audio/wav",
+      "sha256": "64e2509ca2160a8d433105ded1478f61402f7fb1369fe883df213d2c7809baf3",
+      "durationSeconds": 2.4941458333333335,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n03",
+      "path": "episodes/007-moon-origin/audio/e560fe34f2e887ee1072c947.wav",
+      "type": "audio/wav",
+      "sha256": "600e6a13da7cecd5b2f7a659919db4f2dc63e2ea8ac19071ac18ea21eb425641",
+      "durationSeconds": 2.3753125,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n04",
+      "path": "episodes/007-moon-origin/audio/f58ad24e45b70ea01ede53c7.wav",
+      "type": "audio/wav",
+      "sha256": "52bb454d755f4544aab08fd1c9683071d6a3e0e9460b121fe679aee629868551",
+      "durationSeconds": 2.520208333333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n05",
+      "path": "episodes/007-moon-origin/audio/68b1e1d50733f66be75500fc.wav",
+      "type": "audio/wav",
+      "sha256": "ef16abe2804e0ea549593144432202c7e412755b28dcdf0240117c64d35a339b",
+      "durationSeconds": 2.694375,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n06",
+      "path": "episodes/007-moon-origin/audio/562dc58a0e4d71477680a482.wav",
+      "type": "audio/wav",
+      "sha256": "0ac3b78d1a1393e9ab3a0e51dc50d3d604a64dfe3bad0e04017741236d1f1b50",
+      "durationSeconds": 1.701875,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n07",
+      "path": "episodes/007-moon-origin/audio/dbfbc3d840bf0079513d81ac.wav",
+      "type": "audio/wav",
+      "sha256": "88541db80ca2a2bfe58f8d99e7f1887ecfdceef24e689026dd86b52b636aab43",
+      "durationSeconds": 2.0354791666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n08",
+      "path": "episodes/007-moon-origin/audio/565c547c723dac937139636f.wav",
+      "type": "audio/wav",
+      "sha256": "d594c13242c1405e5fc7488aec7d8f1aa4210b7e2eadfd4658c31f8cb59fa8e4",
+      "durationSeconds": 2.4139583333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n09",
+      "path": "episodes/007-moon-origin/audio/2cd53951c5c523fb931ce8b9.wav",
+      "type": "audio/wav",
+      "sha256": "70ec175c6ac14922e7a7897efa012725f77afcf2b9113a14adf2311c4776e354",
+      "durationSeconds": 2.2268125,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n09a",
+      "path": "episodes/007-moon-origin/audio/ff0a1529090f2fa610478113.wav",
+      "type": "audio/wav",
+      "sha256": "5eda9be2790a7300fa08dc7bfe31eb93d6788419dabc7378ca3c10f49d6e1156",
+      "durationSeconds": 1.7883333333333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n09b",
+      "path": "episodes/007-moon-origin/audio/16785957b1b45acda9cc8272.wav",
+      "type": "audio/wav",
+      "sha256": "c451d7a3376d09848e9ab4bd883ece2b81c5d02533048602bec7bcd85bcee295",
+      "durationSeconds": 2.0555625,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n09c",
+      "path": "episodes/007-moon-origin/audio/590a8b1912e9b8a407648b7f.wav",
+      "type": "audio/wav",
+      "sha256": "60091f82f56eb6ee8b54f5238dac7d23ca20ba7622ab48ff4b4958da57d1c8e9",
+      "durationSeconds": 3.2353958333333335,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n10",
+      "path": "episodes/007-moon-origin/audio/dd6eef8dc50ef5d6a976dfba.wav",
+      "type": "audio/wav",
+      "sha256": "b2619ade03ca2fc6d4730f9abac62f16ff97c3a50d0edbd549e3445c0a648cf0",
+      "durationSeconds": 2.7770208333333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n10a",
+      "path": "episodes/007-moon-origin/audio/9ee4c4d00f7db3e4c90a4c00.wav",
+      "type": "audio/wav",
+      "sha256": "d02bef0c3453a1438f76061234a4eabd3583ac4fbc4b8a8fb02c15e5a20904a3",
+      "durationSeconds": 3.3790625,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n11",
+      "path": "episodes/007-moon-origin/audio/b538b31ca8067191f5911ef1.wav",
+      "type": "audio/wav",
+      "sha256": "979386108d9e25b64274a5a85b04beabfb416cfaa70d889668d87ac4f7b426f5",
+      "durationSeconds": 2.655625,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n12",
+      "path": "episodes/007-moon-origin/audio/7513f0b8f299739918fd231e.wav",
+      "type": "audio/wav",
+      "sha256": "f451620bf2a7b21c98561fe25e6c6d31ea8d4c1a8ede31ce1eb80577fd0dc699",
+      "durationSeconds": 2.324520833333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n13",
+      "path": "episodes/007-moon-origin/audio/a11a1d04d3d5fb339025ce7a.wav",
+      "type": "audio/wav",
+      "sha256": "4851c628890ccac2af3d77e697ca4f2ffeb141f22b2e292b82b3e9b8dee51374",
+      "durationSeconds": 2.2176666666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n14",
+      "path": "episodes/007-moon-origin/audio/418fa4d7ad7fc5993c6e1ef7.wav",
+      "type": "audio/wav",
+      "sha256": "21c72856b7c01e614383ca73919f3dc51a6ef6288319d2d54f488c0bde2de20b",
+      "durationSeconds": 2.2299166666666665,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n15",
+      "path": "episodes/007-moon-origin/audio/0ec19fc345e1e1efb4be3301.wav",
+      "type": "audio/wav",
+      "sha256": "9a3c16f35046741e1dea45a2e6efdda7824b5afae15e32c254420c3b2e8897c2",
+      "durationSeconds": 1.6653541666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n16",
+      "path": "episodes/007-moon-origin/audio/759dc6ffc34e49390e95762c.wav",
+      "type": "audio/wav",
+      "sha256": "47f32767961b5b64e85219317e2a82d4a9a731ed0d8bee8812e6859b9705673e",
+      "durationSeconds": 2.3184791666666666,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n17",
+      "path": "episodes/007-moon-origin/audio/4cba09c8bac4eb7c3cd60a1b.wav",
+      "type": "audio/wav",
+      "sha256": "ac6a04c734ff0fd8e6f8465462c4ec7ac5cfdc7e978fb732ef42a4aa9dcef7f8",
+      "durationSeconds": 2.0478541666666668,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n18",
+      "path": "episodes/007-moon-origin/audio/de78f61b5deecd6d6c26fcc0.wav",
+      "type": "audio/wav",
+      "sha256": "89ce2d4158a8ecdb71134aaf1dd829cfdea88c057a1264a1ca6da0184e934b1d",
+      "durationSeconds": 2.643104166666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n19",
+      "path": "episodes/007-moon-origin/audio/881ce4e41561e96105656bff.wav",
+      "type": "audio/wav",
+      "sha256": "d5439baae8308055112ad00e5f607b117b79e28614c8d5e544eaa7d0d48cd459",
+      "durationSeconds": 2.6573333333333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n20",
+      "path": "episodes/007-moon-origin/audio/57119c929f9c1729f07a7378.wav",
+      "type": "audio/wav",
+      "sha256": "24d704d1fbf58584acc5a8f970e67b47a92b0654d619483060e6157736e4d1b0",
+      "durationSeconds": 2.6335,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n21",
+      "path": "episodes/007-moon-origin/audio/c9c919a9b193c3056975b6c3.wav",
+      "type": "audio/wav",
+      "sha256": "a44966090f21340e3f378b8076b6677b47031665a0c4f481465465069cd41621",
+      "durationSeconds": 1.9649375,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n22",
+      "path": "episodes/007-moon-origin/audio/869c5b56c396bba337e33d86.wav",
+      "type": "audio/wav",
+      "sha256": "f7f7f53f92e5ef7752da554649f4ebd702229e822154b62c3a2a5935c2413e8e",
+      "durationSeconds": 1.8890416666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n23",
+      "path": "episodes/007-moon-origin/audio/b9e03897632a9fe46e956e26.wav",
+      "type": "audio/wav",
+      "sha256": "010b133b30bb36cdc1e40b89ae80122e12aa6cf3c11b489f2c1d591fbdb20ae5",
+      "durationSeconds": 1.462,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n24",
+      "path": "episodes/007-moon-origin/audio/902a8d6070c4b7fe0c70b47a.wav",
+      "type": "audio/wav",
+      "sha256": "2cbc9c85a50925fb4c9be1fdee8f7a13b1aa2719a5e27df84e376f10159bb2db",
+      "durationSeconds": 1.831375,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n25",
+      "path": "episodes/007-moon-origin/audio/335ff5a3536acb67ebfd5b2c.wav",
+      "type": "audio/wav",
+      "sha256": "cd0829b9cbb5cada3a0de9032e7e1ceb01d5e940e936ae97705eacbea7866dcd",
+      "durationSeconds": 2.890979166666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n26",
+      "path": "episodes/007-moon-origin/audio/c9585289fcbd5d31e7791352.wav",
+      "type": "audio/wav",
+      "sha256": "2f8ffb2e4fce795aa53a1e36883f71fd19b0a69a0f0c10af81c44d400d9d1725",
+      "durationSeconds": 2.653583333333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n27",
+      "path": "episodes/007-moon-origin/audio/d90daaf05ab48b9f93901e7a.wav",
+      "type": "audio/wav",
+      "sha256": "559cf12e382c927cdb442aa86d51742dfac0ccd5e1d3185be3d1879d9b39eed2",
+      "durationSeconds": 2.7800208333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n28",
+      "path": "episodes/007-moon-origin/audio/f59b8ecce5a94ffbabcccec5.wav",
+      "type": "audio/wav",
+      "sha256": "9a7423936a2abde099da3c2a5358ea90c41cd50fe254b5e27807e53caabd17cf",
+      "durationSeconds": 2.458270833333333,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n29",
+      "path": "episodes/007-moon-origin/audio/162400ea3cabdb5dfd71eebb.wav",
+      "type": "audio/wav",
+      "sha256": "2e4024f1c7f27fb37d0f6bc7538839e3f3dabaff01f85fec2711558fa85573f6",
+      "durationSeconds": 2.0140208333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n30",
+      "path": "episodes/007-moon-origin/audio/48d10f2884dfb89ecc20ff54.wav",
+      "type": "audio/wav",
+      "sha256": "14e427e5be16640990a8c56ee80771f6e8a884a32b5e11bef5b62b62c4e29735",
+      "durationSeconds": 1.9172083333333334,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "n31",
+      "path": "episodes/007-moon-origin/audio/f82c16275f4b9f990fbbc396.wav",
+      "type": "audio/wav",
+      "sha256": "1a8694e1e3f019e3a422765f1e89ea420bc7c56b4e50d2c21faf339fdf172694",
+      "durationSeconds": 2.511041666666667,
+      "provenance": "Local VieNeu-TTS v3 Turbo, pinned model/codec; original Vietnamese script",
+      "license": "Apache-2.0 model; see THIRD_PARTY.md"
+    },
+    {
+      "id": "narration",
+      "path": "episodes/007-moon-origin/narration.wav",
+      "type": "audio/wav",
+      "sha256": "04dab358dd5d97b08d13dd0ebf682ab4a7291d8331ae411bfab1cd79824d824e",
+      "durationSeconds": 97.424104,
+      "provenance": "Measured phrase concatenation and FFmpeg loudness normalization",
+      "license": "Original narration using Apache-2.0 model"
+    }
+  ]
+}

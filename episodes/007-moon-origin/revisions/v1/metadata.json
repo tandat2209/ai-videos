@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "title": "Ai đẩy Mặt Trăng quay? | Tiếp nối Mặt Trăng đang rơi",
+  "titleOptions": [
+    "Ai đẩy Mặt Trăng quay?",
+    "Mặt Trăng đã chuyển động từ khi nào?"
+  ],
+  "description": "Bản nháp tiếp nối tập 001 cho học sinh THCS. Giả thuyết va chạm lớn nối nguồn gốc vật chất đã có chuyển động với quán tính và lực hấp dẫn. Hoạt họa cơ chế giản lược, không theo tỉ lệ; không phải mô phỏng số vụ va chạm. Chi tiết hình thành Mặt Trăng còn được nghiên cứu. Chỉ nói về quay quanh Trái Đất, không giải thích tự quay. Chưa có duyệt cuối.",
+  "tags": [
+    "Mặt Trăng",
+    "nguồn gốc Mặt Trăng",
+    "quỹ đạo",
+    "lực hấp dẫn",
+    "Giải mã quanh ta"
+  ],
+  "thumbnailBrief": "Trái Đất non trẻ, dòng vật chất nóng đang tụ thành Mặt Trăng, câu hỏi AI ĐẨY MẶT TRĂNG QUAY?",
+  "sourceUrls": [
+    "https://science.nasa.gov/moon/formation/",
+    "https://ares.jsc.nasa.gov/interaction/lmdp/documents/HowourMoonformed_back.pdf",
+    "https://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits",
+    "https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law",
+    "https://www.amnh.org/content/download/73424/1377884/file/cosmic_ed_guide.pdf"
+  ],
+  "publishing": "manual-only",
+  "finalApproval": "pending"
+}

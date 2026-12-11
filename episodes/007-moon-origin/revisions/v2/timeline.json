@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "007-moon-origin",
+  "fps": 30,
+  "durationInFrames": 2923,
+  "durationSeconds": 97.43333333333334,
+  "audioPath": "episodes/007-moon-origin/narration.wav",
+  "audioSha256": "04dab358dd5d97b08d13dd0ebf682ab4a7291d8331ae411bfab1cd79824d824e",
+  "inputHash": "609a569217880dfb2eae0003da15477ef4fd8c63dff55faa48411209621ff3cc",
+  "measured": true,
+  "segments": [
+    {
+      "id": "n01",
+      "startSeconds": 0,
+      "endSeconds": 0.9485416666666666,
+      "audioPath": "episodes/007-moon-origin/audio/eb622c8532548b2f73ccd4a4.wav",
+      "sourceSha256": "90248caa6dce2782228f480f31bc8f9c2222eecb19d9d595cd992adbd85d0c23"
+    },
+    {
+      "id": "n02",
+      "startSeconds": 1.1985416666666666,
+      "endSeconds": 3.539458333333333,
+      "audioPath": "episodes/007-moon-origin/audio/51035f358e7b6500bf13141d.wav",
+      "sourceSha256": "64e2509ca2160a8d433105ded1478f61402f7fb1369fe883df213d2c7809baf3"
+    },
+    {
+      "id": "n03",
+      "startSeconds": 3.6894583333333335,
+      "endSeconds": 5.911375,
+      "audioPath": "episodes/007-moon-origin/audio/e560fe34f2e887ee1072c947.wav",
+      "sourceSha256": "600e6a13da7cecd5b2f7a659919db4f2dc63e2ea8ac19071ac18ea21eb425641"
+    },
+    {
+      "id": "n04",
+      "startSeconds": 6.411375,
+      "endSeconds": 8.7721875,
+      "audioPath": "episodes/007-moon-origin/audio/f58ad24e45b70ea01ede53c7.wav",
+      "sourceSha256": "52bb454d755f4544aab08fd1c9683071d6a3e0e9460b121fe679aee629868551"
+    },
+    {
+      "id": "n05",
+      "startSeconds": 9.1221875,
+      "endSeconds": 11.638791666666666,
+      "audioPath": "episodes/007-moon-origin/audio/68b1e1d50733f66be75500fc.wav",
+      "sourceSha256": "ef16abe2804e0ea549593144432202c7e412755b28dcdf0240117c64d35a339b"
+    },
+    {
+      "id": "n06",
+      "startSeconds": 11.718791666666666,
+      "endSeconds": 13.317875,
+      "audioPath": "episodes/007-moon-origin/audio/562dc58a0e4d71477680a482.wav",
+      "sourceSha256": "0ac3b78d1a1393e9ab3a0e51dc50d3d604a64dfe3bad0e04017741236d1f1b50"
+    },
+    {
+      "id": "n07",
+      "startSeconds": 13.817875,
+      "endSeconds": 15.713229166666666,
+      "audioPath": "episodes/007-moon-origin/audio/dbfbc3d840bf0079513d81ac.wav",
+      "sourceSha256": "88541db80ca2a2bfe58f8d99e7f1887ecfdceef24e689026dd86b52b636aab43"
+    },
+    {
+      "id": "n08",
+      "startSeconds": 16.063229166666666,
+      "endSeconds": 18.321375,
+      "audioPath": "episodes/007-moon-origin/audio/565c547c723dac937139636f.wav",
+      "sourceSha256": "d594c13242c1405e5fc7488aec7d8f1aa4210b7e2eadfd4658c31f8cb59fa8e4"
+    },
+    {
+      "id": "n09",
+      "startSeconds": 19.021375,
+      "endSeconds": 21.1159375,
+      "audioPath": "episodes/007-moon-origin/audio/2cd53951c5c523fb931ce8b9.wav",
+      "sourceSha256": "70ec175c6ac14922e7a7897efa012725f77afcf2b9113a14adf2311c4776e354"
+    },
+    {
+      "id": "n09a",
+      "startSeconds": 21.7159375,
+      "endSeconds": 23.398291666666665,
+      "audioPath": "episodes/007-moon-origin/audio/ff0a1529090f2fa610478113.wav",
+      "sourceSha256": "5eda9be2790a7300fa08dc7bfe31eb93d6788419dabc7378ca3c10f49d6e1156"
+    },
+    {
+      "id": "n09b",
+      "startSeconds": 23.598291666666668,
+      "endSeconds": 25.516083333333334,
+      "audioPath": "episodes/007-moon-origin/audio/16785957b1b45acda9cc8272.wav",
+      "sourceSha256": "c451d7a3376d09848e9ab4bd883ece2b81c5d02533048602bec7bcd85bcee295"
+    },
+    {
+      "id": "n09c",
+      "startSeconds": 26.816083333333335,
+      "endSeconds": 29.8501875,
+      "audioPath": "episodes/007-moon-origin/audio/590a8b1912e9b8a407648b7f.wav",
+      "sourceSha256": "60091f82f56eb6ee8b54f5238dac7d23ca20ba7622ab48ff4b4958da57d1c8e9"
+    },
+    {
+      "id": "n10",
+      "startSeconds": 30.8501875,
+      "endSeconds": 33.45227083333333,
+      "audioPath": "episodes/007-moon-origin/audio/dd6eef8dc50ef5d6a976dfba.wav",
+      "sourceSha256": "b2619ade03ca2fc6d4730f9abac62f16ff97c3a50d0edbd549e3445c0a648cf0"
+    },
+    {
+      "id": "n10a",
+      "startSeconds": 34.45227083333333,
+      "endSeconds": 37.6065,
+      "audioPath": "episodes/007-moon-origin/audio/9ee4c4d00f7db3e4c90a4c00.wav",
+      "sourceSha256": "d02bef0c3453a1438f76061234a4eabd3583ac4fbc4b8a8fb02c15e5a20904a3"
+    },
+    {
+      "id": "n11",
+      "startSeconds": 39.6065,
+      "endSeconds": 42.10104166666667,
+      "audioPath": "episodes/007-moon-origin/audio/b538b31ca8067191f5911ef1.wav",
+      "sourceSha256": "979386108d9e25b64274a5a85b04beabfb416cfaa70d889668d87ac4f7b426f5"
+    },
+    {
+      "id": "n12",
+      "startSeconds": 43.30104166666667,
+      "endSeconds": 45.47929166666667,
+      "audioPath": "episodes/007-moon-origin/audio/7513f0b8f299739918fd231e.wav",
+      "sourceSha256": "f451620bf2a7b21c98561fe25e6c6d31ea8d4c1a8ede31ce1eb80577fd0dc699"
+    },
+    {
+      "id": "n13",
+      "startSeconds": 45.87929166666667,
+      "endSeconds": 47.956541666666666,
+      "audioPath": "episodes/007-moon-origin/audio/a11a1d04d3d5fb339025ce7a.wav",
+      "sourceSha256": "4851c628890ccac2af3d77e697ca4f2ffeb141f22b2e292b82b3e9b8dee51374"
+    },
+    {
+      "id": "n14",
+      "startSeconds": 48.456541666666666,
+      "endSeconds": 50.5403125,
+      "audioPath": "episodes/007-moon-origin/audio/418fa4d7ad7fc5993c6e1ef7.wav",
+      "sourceSha256": "21c72856b7c01e614383ca73919f3dc51a6ef6288319d2d54f488c0bde2de20b"
+    },
+    {
+      "id": "n15",
+      "startSeconds": 50.9903125,
+      "endSeconds": 52.553354166666665,
+      "audioPath": "episodes/007-moon-origin/audio/0ec19fc345e1e1efb4be3301.wav",
+      "sourceSha256": "9a3c16f35046741e1dea45a2e6efdda7824b5afae15e32c254420c3b2e8897c2"
+    },
+    {
+      "id": "n16",
+      "startSeconds": 52.953354166666664,
+      "endSeconds": 55.119145833333334,
+      "audioPath": "episodes/007-moon-origin/audio/759dc6ffc34e49390e95762c.wav",
+      "sourceSha256": "47f32767961b5b64e85219317e2a82d4a9a731ed0d8bee8812e6859b9705673e"
+    },
+    {
+      "id": "n17",
+      "startSeconds": 55.51914583333333,
+      "endSeconds": 57.4356875,
+      "audioPath": "episodes/007-moon-origin/audio/4cba09c8bac4eb7c3cd60a1b.wav",
+      "sourceSha256": "ac6a04c734ff0fd8e6f8465462c4ec7ac5cfdc7e978fb732ef42a4aa9dcef7f8"
+    },
+    {
+      "id": "n18",
+      "startSeconds": 58.4356875,
+      "endSeconds": 60.913666666666664,
+      "audioPath": "episodes/007-moon-origin/audio/de78f61b5deecd6d6c26fcc0.wav",
+      "sourceSha256": "89ce2d4158a8ecdb71134aaf1dd829cfdea88c057a1264a1ca6da0184e934b1d"
+    },
+    {
+      "id": "n19",
+      "startSeconds": 61.413666666666664,
+      "endSeconds": 63.8963125,
+      "audioPath": "episodes/007-moon-origin/audio/881ce4e41561e96105656bff.wav",
+      "sourceSha256": "d5439baae8308055112ad00e5f607b117b79e28614c8d5e544eaa7d0d48cd459"
+    },
+    {
+      "id": "n20",
+      "startSeconds": 64.5963125,
+      "endSeconds": 67.06195833333334,
+      "audioPath": "episodes/007-moon-origin/audio/57119c929f9c1729f07a7378.wav",
+      "sourceSha256": "24d704d1fbf58584acc5a8f970e67b47a92b0654d619483060e6157736e4d1b0"
+    },
+    {
+      "id": "n21",
+      "startSeconds": 67.86195833333333,
+      "endSeconds": 69.70677083333334,
+      "audioPath": "episodes/007-moon-origin/audio/c9c919a9b193c3056975b6c3.wav",
+      "sourceSha256": "a44966090f21340e3f378b8076b6677b47031665a0c4f481465465069cd41621"
+    },
+    {
+      "id": "n22",
+      "startSeconds": 70.60677083333333,
+      "endSeconds": 72.368125,
+      "audioPath": "episodes/007-moon-origin/audio/869c5b56c396bba337e33d86.wav",
+      "sourceSha256": "f7f7f53f92e5ef7752da554649f4ebd702229e822154b62c3a2a5935c2413e8e"
+    },
+    {
+      "id": "n23",
+      "startSeconds": 72.768125,
+      "endSeconds": 74.11139583333333,
+      "audioPath": "episodes/007-moon-origin/audio/b9e03897632a9fe46e956e26.wav",
+      "sourceSha256": "010b133b30bb36cdc1e40b89ae80122e12aa6cf3c11b489f2c1d591fbdb20ae5"
+    },
+    {
+      "id": "n24",
+      "startSeconds": 74.71139583333333,
+      "endSeconds": 76.419125,
+      "audioPath": "episodes/007-moon-origin/audio/902a8d6070c4b7fe0c70b47a.wav",
+      "sourceSha256": "2cbc9c85a50925fb4c9be1fdee8f7a13b1aa2719a5e27df84e376f10159bb2db"
+    },
+    {
+      "id": "n25",
+      "startSeconds": 77.619125,
+      "endSeconds": 80.3148125,
+      "audioPath": "episodes/007-moon-origin/audio/335ff5a3536acb67ebfd5b2c.wav",
+      "sourceSha256": "cd0829b9cbb5cada3a0de9032e7e1ceb01d5e940e936ae97705eacbea7866dcd"
+    },
+    {
+      "id": "n26",
+      "startSeconds": 80.5648125,
+      "endSeconds": 83.04977083333333,
+      "audioPath": "episodes/007-moon-origin/audio/c9585289fcbd5d31e7791352.wav",
+      "sourceSha256": "2f8ffb2e4fce795aa53a1e36883f71fd19b0a69a0f0c10af81c44d400d9d1725"
+    },
+    {
+      "id": "n27",
+      "startSeconds": 83.44977083333333,
+      "endSeconds": 86.05241666666667,
+      "audioPath": "episodes/007-moon-origin/audio/d90daaf05ab48b9f93901e7a.wav",
+      "sourceSha256": "559cf12e382c927cdb442aa86d51742dfac0ccd5e1d3185be3d1879d9b39eed2"
+    },
+    {
+      "id": "n28",
+      "startSeconds": 86.45241666666666,
+      "endSeconds": 88.74829166666666,
+      "audioPath": "episodes/007-moon-origin/audio/f59b8ecce5a94ffbabcccec5.wav",
+      "sourceSha256": "9a7423936a2abde099da3c2a5358ea90c41cd50fe254b5e27807e53caabd17cf"
+    },
+    {
+      "id": "n29",
+      "startSeconds": 89.04829166666667,
+      "endSeconds": 90.94127083333333,
+      "audioPath": "episodes/007-moon-origin/audio/162400ea3cabdb5dfd71eebb.wav",
+      "sourceSha256": "2e4024f1c7f27fb37d0f6bc7538839e3f3dabaff01f85fec2711558fa85573f6"
+    },
+    {
+      "id": "n30",
+      "startSeconds": 91.34127083333334,
+      "endSeconds": 93.12533333333333,
+      "audioPath": "episodes/007-moon-origin/audio/48d10f2884dfb89ecc20ff54.wav",
+      "sourceSha256": "14e427e5be16640990a8c56ee80771f6e8a884a32b5e11bef5b62b62c4e29735"
+    },
+    {
+      "id": "n31",
+      "startSeconds": 93.47533333333334,
+      "endSeconds": 95.82410416666667,
+      "audioPath": "episodes/007-moon-origin/audio/f82c16275f4b9f990fbbc396.wav",
+      "sourceSha256": "1a8694e1e3f019e3a422765f1e89ea420bc7c56b4e50d2c21faf339fdf172694"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "moon-origin",
+      "title": "AI ĐẨY\nMẶT TRĂNG QUAY?",
+      "modelNote": "Minh họa không theo tỉ lệ; chuyển động và thời gian được giản lược.",
+      "startFrame": 0,
+      "endFrame": 192
+    },
+    {
+      "id": "past",
+      "kind": "moon-origin",
+      "title": "TRƯỚC KHI\nCÓ MẶT TRĂNG",
+      "modelNote": "Giả thuyết va chạm lớn · Kịch bản minh họa, không theo tỉ lệ; thời gian nén.",
+      "startFrame": 192,
+      "endFrame": 415
+    },
+    {
+      "id": "eject",
+      "kind": "moon-origin",
+      "title": "VẬT CHẤT\nBỊ TUNG RA",
+      "modelNote": "Giả thuyết va chạm lớn · Kịch bản minh họa, không theo tỉ lệ; thời gian nén.",
+      "startFrame": 415,
+      "endFrame": 651
+    },
+    {
+      "id": "retention",
+      "kind": "moon-origin",
+      "title": "ĐIỀU GÌ\nGIỮ CHÚNG LẠI?",
+      "modelNote": "Giả sử bỏ lực hút Trái Đất và các thiên thể khác; sơ đồ không theo tỉ lệ.",
+      "startFrame": 651,
+      "endFrame": 926
+    },
+    {
+      "id": "formation",
+      "kind": "moon-origin",
+      "title": "QUAY QUANH…\nRỒI DẦN TỤ LẠI",
+      "modelNote": "Giả thuyết va chạm lớn · Kịch bản minh họa, không theo tỉ lệ; thời gian nén.",
+      "startFrame": 926,
+      "endFrame": 1299
+    },
+    {
+      "id": "inherit",
+      "kind": "moon-origin",
+      "title": "CHUYỂN ĐỘNG\nĐƯỢC TIẾP NỐI",
+      "modelNote": "Giả thuyết va chạm lớn · Kịch bản minh họa, không theo tỉ lệ; thời gian nén.",
+      "startFrame": 1299,
+      "endFrame": 1530
+    },
+    {
+      "id": "straight",
+      "kind": "moon-origin",
+      "title": "NẾU KHÔNG\nCÓ LỰC NÀO?",
+      "modelNote": "Giả sử bỏ mọi lực ở trường hợp đi thẳng; mô hình không theo tỉ lệ.",
+      "startFrame": 1530,
+      "endFrame": 1753
+    },
+    {
+      "id": "curve",
+      "kind": "moon-origin",
+      "title": "LỰC HÚT\nLÀM ĐỔI HƯỚNG",
+      "modelNote": "Mô hình quỹ đạo tròn; bỏ các thiên thể khác; không theo tỉ lệ.",
+      "startFrame": 1753,
+      "endFrame": 2118
+    },
+    {
+      "id": "compare",
+      "kind": "moon-origin",
+      "title": "CÙNG ĐIỂM ĐẦU.\nHAI ĐƯỜNG ĐI.",
+      "modelNote": "Giả sử bỏ mọi lực ở trường hợp đi thẳng; mô hình không theo tỉ lệ.",
+      "startFrame": 2118,
+      "endFrame": 2329
+    },
+    {
+      "id": "evidence",
+      "kind": "moon-origin",
+      "title": "CÂU CHUYỆN\nCÓ BẰNG CHỨNG",
+      "modelNote": "Mẫu đá vẽ minh họa, không phải ảnh mẫu vật hay dữ liệu đo.",
+      "startFrame": 2329,
+      "endFrame": 2594
+    },
+    {
+      "id": "ending",
+      "kind": "moon-origin",
+      "title": "CHUYỂN ĐỘNG\nVÀ LỰC HÚT",
+      "modelNote": "Mô hình quỹ đạo tròn; bỏ các thiên thể khác; không theo tỉ lệ.",
+      "startFrame": 2594,
+      "endFrame": 2923
+    }
+  ],
+  "captions": [
+    {
+      "text": "Ai đẩy Mặt Trăng quay?",
+      "startMs": 0,
+      "endMs": 948.5416666666666,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n01"
+    },
+    {
+      "text": "Tập trước, ta nói Mặt Trăng đang rơi quanh Trái Đất.",
+      "startMs": 1198.5416666666665,
+      "endMs": 3539.458333333333,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n02"
+    },
+    {
+      "text": "Nhưng vì sao nó đã có chuyển động sang bên từ đầu?",
+      "startMs": 3689.4583333333335,
+      "endMs": 5911.375,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n03"
+    },
+    {
+      "text": "Muốn biết, hãy tua ngược khoảng bốn phẩy năm tỉ năm.",
+      "startMs": 6411.375,
+      "endMs": 8772.1875,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n04"
+    },
+    {
+      "text": "Theo giả thuyết va chạm lớn, một thiên thể cỡ Sao Hỏa",
+      "startMs": 9122.1875,
+      "endMs": 11638.791666666666,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n05"
+    },
+    {
+      "text": "đã đâm vào Trái Đất còn non trẻ.",
+      "startMs": 11718.791666666666,
+      "endMs": 13317.875,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n06"
+    },
+    {
+      "text": "Cú va chạm tung vật chất nóng ra xung quanh.",
+      "startMs": 13817.875,
+      "endMs": 15713.229166666666,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n07"
+    },
+    {
+      "text": "Một phần rơi trở lại. Một phần bay quanh Trái Đất.",
+      "startMs": 16063.229166666666,
+      "endMs": 18321.375,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n08"
+    },
+    {
+      "text": "Chú ý: vật chất này đã chuyển động từ cú va chạm.",
+      "startMs": 19021.375,
+      "endMs": 21115.9375,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n09"
+    },
+    {
+      "text": "Giả sử không có lực hút của Trái Đất,",
+      "startMs": 21715.9375,
+      "endMs": 23398.291666666664,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n09a"
+    },
+    {
+      "text": "những mảnh đang bay ra sẽ tiếp tục đi xa.",
+      "startMs": 23598.291666666668,
+      "endMs": 25516.083333333336,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n09b"
+    },
+    {
+      "text": "Lực hút kéo cong đường đi, giữ một phần vật chất bay quanh Trái Đất.",
+      "startMs": 26816.083333333336,
+      "endMs": 29850.1875,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n09c"
+    },
+    {
+      "text": "Các mảnh quay quanh Trái Đất, có mảnh nhanh, có mảnh chậm.",
+      "startMs": 30850.1875,
+      "endMs": 33452.27083333333,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n10"
+    },
+    {
+      "text": "Khi gặp nhau, chúng va chạm, kết hợp và dần tụ thành một khối lớn hơn.",
+      "startMs": 34452.27083333333,
+      "endMs": 37606.5,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n10a"
+    },
+    {
+      "text": "tạo thành Mặt Trăng, trong khi vẫn chuyển động quanh Trái Đất.",
+      "startMs": 39606.5,
+      "endMs": 42101.041666666664,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n11"
+    },
+    {
+      "text": "Vậy Mặt Trăng hình thành từ vật chất vốn đã chuyển động.",
+      "startMs": 43301.04166666667,
+      "endMs": 45479.29166666667,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n12"
+    },
+    {
+      "text": "Nó không cần đợi thành hình rồi mới được đẩy đi.",
+      "startMs": 45879.291666666664,
+      "endMs": 47956.541666666664,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n13"
+    },
+    {
+      "text": "Đây là hình minh họa; quá trình thật phức tạp hơn.",
+      "startMs": 48456.541666666664,
+      "endMs": 50540.3125,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n14"
+    },
+    {
+      "text": "Nhưng vì sao nó không cứ bay thẳng?",
+      "startMs": 50990.3125,
+      "endMs": 52553.354166666664,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n15"
+    },
+    {
+      "text": "Thử tưởng tượng không còn lực nào tác dụng lên Mặt Trăng.",
+      "startMs": 52953.354166666664,
+      "endMs": 55119.145833333336,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n16"
+    },
+    {
+      "text": "Nó sẽ tiếp tục bay thẳng theo hướng đang đi.",
+      "startMs": 55519.145833333336,
+      "endMs": 57435.6875,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n17"
+    },
+    {
+      "text": "Bây giờ, cho lực hút của Trái Đất tác dụng trở lại.",
+      "startMs": 58435.6875,
+      "endMs": 60913.666666666664,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n18"
+    },
+    {
+      "text": "Mặt Trăng vẫn đi tới, nhưng đường đi bị kéo cong vào.",
+      "startMs": 61413.666666666664,
+      "endMs": 63896.3125,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n19"
+    },
+    {
+      "text": "Đến vị trí mới, lực hút lại kéo nó về phía Trái Đất.",
+      "startMs": 64596.31249999999,
+      "endMs": 67061.95833333334,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n20"
+    },
+    {
+      "text": "Hướng đi cứ đổi như vậy, tạo thành quỹ đạo.",
+      "startMs": 67861.95833333333,
+      "endMs": 69706.77083333334,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n21"
+    },
+    {
+      "text": "Nhìn hai trường hợp từ cùng một vị trí nhé.",
+      "startMs": 70606.77083333333,
+      "endMs": 72368.125,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n22"
+    },
+    {
+      "text": "Không có lực tác dụng: đường thẳng.",
+      "startMs": 72768.125,
+      "endMs": 74111.39583333333,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n23"
+    },
+    {
+      "text": "Có lực hút: đường cong quanh Trái Đất.",
+      "startMs": 74711.39583333333,
+      "endMs": 76419.125,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n24"
+    },
+    {
+      "text": "Còn câu chuyện va chạm, vì sao các nhà khoa học tin như vậy?",
+      "startMs": 77619.125,
+      "endMs": 80314.8125,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n25"
+    },
+    {
+      "text": "Một dấu vết là thành phần đá Mặt Trăng rất giống đá Trái Đất.",
+      "startMs": 80564.8125,
+      "endMs": 83049.77083333333,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n26"
+    },
+    {
+      "text": "Tuy nhiên, chi tiết Mặt Trăng hình thành vẫn đang được nghiên cứu.",
+      "startMs": 83449.77083333333,
+      "endMs": 86052.41666666667,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n27"
+    },
+    {
+      "text": "Ta có hai mảnh ghép: chuyển động có từ lúc hình thành,",
+      "startMs": 86452.41666666667,
+      "endMs": 88748.29166666666,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n28"
+    },
+    {
+      "text": "và lực hút liên tục làm đường đi cong lại.",
+      "startMs": 89048.29166666667,
+      "endMs": 90941.27083333333,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n29"
+    },
+    {
+      "text": "Quỹ đạo cũng đã thay đổi qua hàng tỉ năm.",
+      "startMs": 91341.27083333334,
+      "endMs": 93125.33333333333,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n30"
+    },
+    {
+      "text": "Vì thế, Mặt Trăng vừa chuyển động, vừa rơi quanh Trái Đất.",
+      "startMs": 93475.33333333334,
+      "endMs": 95824.10416666667,
+      "timestampMs": null,
+      "confidence": null,
+      "segmentId": "n31"
+    }
+  ]
+}

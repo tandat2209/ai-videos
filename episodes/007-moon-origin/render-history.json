@@ -1,0 +1,32 @@
+[
+  {
+    "schemaVersion": 1,
+    "path": "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/revision-c2ee526c98.mp4",
+    "sha256": "c2ee526c984a9b313bba093690dadb486c3bf04fe4b8ae8cf5cb2a43a1304741",
+    "format": "vertical",
+    "sourceHash": "f98de195ac51ccc1bac4dfe18c186d004bb6a52de2e4579a9110b9cb34597546",
+    "renderedAt": "2026-12-11T04:56:56.081Z",
+    "draft": true,
+    "finalHumanApproval": "pending"
+  },
+  {
+    "schemaVersion": 1,
+    "path": "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/revision-62bc886049.mp4",
+    "sha256": "62bc8860496a6eb67b0bf1beaeb4dbc5ecf3406132b83e93ecbb9c02e6af8f5b",
+    "format": "vertical",
+    "sourceHash": "cebfbd25939de20a002f1fecc355830fc5bf7b7f5d5b5d70900eac04a8290be8",
+    "renderedAt": "2026-12-11T05:12:09.311Z",
+    "draft": true,
+    "finalHumanApproval": "pending"
+  },
+  {
+    "schemaVersion": 1,
+    "path": "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/revision-a2fb6abd85.mp4",
+    "sha256": "a2fb6abd852540620b5472bd51e0c98f53559ad579c4fe18d89bbe5ebd68c6bd",
+    "format": "vertical",
+    "sourceHash": "4693a25c1f1553ea8e91a2168b526e8a20226ef9941197b4473ad699159abd0c",
+    "renderedAt": "2026-12-11T05:14:37.087Z",
+    "draft": true,
+    "finalHumanApproval": "pending"
+  }
+]

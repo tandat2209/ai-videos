@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "stages": {
+    "voice": {
+      "status": "completed",
+      "completedAt": "2026-12-11T04:51:00.654Z",
+      "inputHash": "cd9ded279c25a03ffffb08b2f9526e2425959a663278569b6075f1f812febc8c",
+      "outputs": {
+        "/Users/datnguyen/Projects/ai-videos/episodes/007-moon-origin/voice.json": "8905221619a838578e4110db55259e4a8c7659fc26bd0746cd05fbb44d8a05d8"
+      }
+    },
+    "timeline": {
+      "status": "completed",
+      "completedAt": "2026-12-11T04:53:15.405Z",
+      "inputHash": "1daf4030beff4735fbc00317656cb42fb287703fee2ce8d455466d17ffda24b8",
+      "outputs": {
+        "/Users/datnguyen/Projects/ai-videos/episodes/007-moon-origin/timeline.json": "c0a68000298657cf382093ad74c861bc570e50817cf30d0ceaf0e6ba797f6026",
+        "/Users/datnguyen/Projects/ai-videos/public/episodes/007-moon-origin/narration.wav": "03f7c8792f58a35cc25c562e2e7310b4bfeb5d822696b97ae4f4f8fb29fe2863",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/subtitles.srt": "864a878d773142fe385116d13701a17e892692ef25af2d4532338ce4fe627c82"
+      }
+    },
+    "preview": {
+      "status": "completed",
+      "completedAt": "2026-12-11T04:55:36.697Z",
+      "inputHash": "f98de195ac51ccc1bac4dfe18c186d004bb6a52de2e4579a9110b9cb34597546",
+      "outputs": {
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/preview.json": "17c3ab2d1a4a1b95f5f3f00a2b5af29b2f4132f3743fbec8133082d02833409d",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00000.png": "c7d89231cbaccca32cc6e8453b39fcd55823fddd3780351bc204c61e07068df2",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00010.png": "da4b12be360b1eaee30c98d265dc58b453dc4ff91fb2520da7d7ec5b85f18d0a",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00014.png": "2a50426d666a3d589dccec66354390d849f718d4be94a73ce29ae43d5ce889b0",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00020.png": "bc6ce7c4f1a81415e103cfd47796d2ee823c42bd7b0e7816dbb83ebfde2fef73",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00045.png": "44f75a71f8eb7d87e30d4613a0a18f741be5e24caa56c3b9451a7553b1fd0a05",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00071.png": "000d87f84ff57b4057052418691134fe1f1b16fa12c8777956f84093647a4150",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00096.png": "2434cdf0e7c7ad7fba4c2958ca170ef29835bc94386712f903d67b28f76b0d3d",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00144.png": "ac4a698dd4bfc559e78a7820fc81748e6964ee150ef20b52662154b1aeb48755",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00191.png": "8f6d273accf66a3942876d17301efc54a3729fabc4662a843ef224a5fc527d7c",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00192.png": "7d5ba755dfd1586373192e74de3e81d70c2d34cc000076597c68a62d3ccdaa4a",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00202.png": "06ca0a718dbbd28c15c03de925e9312dc7d90e230a92bc413074ecc6d2d068ce",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00227.png": "de1a724d2cacdc7042e2d21e55af873bf012c826ed99f95a375fe7530423698e",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00303.png": "bfc523d601538e4f7538cbd7bfe379f2eb4b60ef4e9ec15b783ebf474d7108b3",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00311.png": "c77b8290c92bbce42760220fa7d3b83b0eb38890a92a00dbdb9c56bb8602142a",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00375.png": "a60eb49ea46c5535c9106a064219741fe4f0a090324a4d781ee1603aff20c66b",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00414.png": "46c44aa8ef7d566d6bf2ab11ac915e2627220b97106e2f81f3eca27d9eca6ec5",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00415.png": "74fbcd98c03891f3c672596a1aacaf6c205445f033d9dc6dac23160a56a7203f",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00425.png": "dfc50ae8930640054df8f9ca317326f0b56a01260154ba923bcdbaa3aeed4d10",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00442.png": "778d2591ac1f328f3db0c32227c9095fec8393842cf72156334de51d0ab9282a",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00515.png": "371f6d1dcd295309aa25125fac16c262dcf0dca2ae9e9c864b4c1d590e523c5d",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00602.png": "d11c16c29aa1c52ff37ab4d6a2cf08ac47bce1103889ac81c6f41ffceaaefa13",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00623.png": "ddf1ff61eb8073da1920a2965a4d8decf01931e1b141849cf4672343e1ea2eae",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00684.png": "63f0eb33e646da5b34136d08984ef3246946d1ff98217c33fd62660657ce51f3",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00757.png": "6e8a13abbc11587811a7dea48b33fb387bb027877597259199f21a2b3134db02",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00830.png": "cdbbb6c71df52e665c8e47d07bc33a78aa4dca6b3b7158a285a7033724820e18",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00831.png": "d313e89719a8962f8e5a5de4f123b01ce0ad7487f7e0304457a121e667c395ef",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00841.png": "bc2e65b96e2c10b05a8cefe14a6e700b12a5b766ac0486afac919573d32e7abd",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00864.png": "de1def810ede43c5aabb3aec762177116b29341a70067b0b3e5d58abcee6d39e",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00939.png": "5484baa9b2a6650d3ae3339dcae4bdeb48f80602a6324f742b003c323b2c83c3",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-00946.png": "06630956cc2b5dc69b8edbabd464538e15b864936892bb5c763e3d72f1865796",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01017.png": "0ebd697752e2735e8aedecdafae3605c8d4a15be6d01f294ff70943eb4a94047",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01061.png": "db05c159018e090c6b8253b1ac7bc9224d4b9dd4df624246a25798659ce13c4c",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01062.png": "9306b0c411bca6ec275a9f3f7f841b6f60c3ef2f0f5aab02d43625d20350c4de",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01072.png": "9d534f6e43b9cdea0d95ed890264aa01d2c8701367f71196d59aea461256827c",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01085.png": "3b8247be81e3d23febb9077778c444695df4a6b92fdb9f9ab98094fd9d81d930",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01153.png": "f9897300155224e7dfabb428f0778fe1a6816752f11dda3b169250d72e1a3fce",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01173.png": "8fd8f7e8a709107d63309a7505a7abfe8a666d6d649f26d7aaeb6cae9f298aed",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01226.png": "8f3c5d8b1bcdc8f844f91fe9c1a9678b9d3aa9635e356b0b2af9ce9527ef4266",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01284.png": "8c9dacdd1a62acbb11c589b9684cd45379baf637fdeb3afde2241f42483d4955",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01285.png": "413caf86966fd0a3e132cd0c7b83c41d9a3cc36fb881cd30718d89108165d49c",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01295.png": "5107d5caeb1825bf1b4ebc09fe241a7fed39143d775dbe8d5cf4002cc8b6bf1c",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01322.png": "54870e964eadddf9b6f4c03428a8e3de47999134af1d79cbc2ebf360190e2b1a",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01411.png": "e649cfc1384a62adbe797f82fc0caf035c0d722846945856d28b9c16a7956d6d",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01468.png": "3b4ce89866c1663b93665196eba87be0813883d78d7b5b5bd4938eaca7724af4",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01507.png": "8085e7e5e7c6c48257bf8a17fdf1d284b7f31e4f5269d6452bf4b2ccd4f0c498",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01595.png": "2a712c7070ca7a970c1935a96dd1e1c7e7c6b274b468454ac2a7eb6f297c37cc",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01650.png": "33432ccaf1c90aad5aa9efb9cd8255f3916697b1a64a8b0d7b82e409ac74d60e",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01651.png": "9e01e3a8c12fe21dae2cf8260709a92b34468555b8187f53a80a143bfaa2eb53",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01661.png": "6606324e57664d5e3d9d6484deb29cab5200a3a154225541451e528fe1a1dfd5",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01676.png": "87949c2a52a7ec8bae43f1b64c5a5af572589aaf7b9b7c1421e04935fb6b1b49",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01735.png": "41f03bf7f4cfe0d22da257e198858171e150913a6e16cf978d397648d6f064c3",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01756.png": "2cd026308d96650145200768f732ced376d18ccd7cee8c6c2fdccb5f8ffee28d",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01799.png": "ee8fafdd94da2c43afaf3cbf59415ecb0a9daf9961b929076f22a9175ae6a2eb",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01860.png": "589e60eb0595226beb8431c710c89e86f2de60652ed89c7d8bb661c1f08ab29d",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01861.png": "24ce1b2caacb00d48febf85e7d0661d9e69945af6c9cbcf050931b27ba7684d8",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01871.png": "c266ef5a17e96ce628959be5a32f8e98f50fbdc5a4249d0ffe064cf195541fc7",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01901.png": "4771efad951aa02fbfb5529cdeda0af33fa1157b76ba3a9c7aaa8147587deaa0",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01986.png": "f87cd95a38dcf23dbe534a7516f026e5123212a7aa7eb1a9b01f0bb235708f20",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-01993.png": "cc462b8d4115a1394478ece2a323670df75fdf739a90b57938701ccd187a5e9d",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-02074.png": "86f6af08645a56af285e9cceb155beef0754d84d6e9359ee0e381cdd564c9a7d",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-02125.png": "845867c207fc8c6c941b536db24b9c412402369e7f402b963952848ec524ff7c",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-02126.png": "d7aff99b12988cd3f0ed7c500d6dbeabb0f5f321182ea6c3af3c3a0002907636",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-02136.png": "7807668c3ac3cdbd4e968c30383c35ca3b61abda46b7dee92b739f70fda65e65",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-02160.png": "07698efd4344a8938306abae9fd21dc10d86e2c8f41f4aab37fd9d3f4d3573fe",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-02232.png": "1403396d165ad3fc77ba0e300e1d71380825c4cf4fc70b63d3e5b8517ebc45cb",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-02291.png": "e4a7c144e7751159fdbe6b26487fb11f3c3829fbbf8aa03fb31027fcdbe2a857",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-02299.png": "6cfb447f11677a5480c39849d416103df063924232c7f3864d4c06cbbff1c414",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-02371.png": "1ca2cb642ca40688b5c8211c192a8439be61a7f49769bc0ea05ef63242ec8849",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/preview-vertical/frame-02455.png": "21641475ba7126b790fedb658e9e6b1ec28f35ef152a209aff94cbdf191d92ec"
+      }
+    },
+    "render": {
+      "status": "completed",
+      "completedAt": "2026-12-11T04:56:56.083Z",
+      "inputHash": "f98de195ac51ccc1bac4dfe18c186d004bb6a52de2e4579a9110b9cb34597546",
+      "outputs": {
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/draft-vertical.mp4": "c2ee526c984a9b313bba093690dadb486c3bf04fe4b8ae8cf5cb2a43a1304741",
+        "/Users/datnguyen/Projects/ai-videos/episodes/007-moon-origin/render.json": "c7108487b2f3171474b3316674d7928fc7649ef3fff11ad11a0feb6cf8cc0843",
+        "/Users/datnguyen/Projects/ai-videos/out/007-moon-origin/thumbnail.png": "6e8eaba28a210798622a2062742f4ace7caa0774d39d1780cb61c2d90d78331a"
+      }
+    }
+  }
+}

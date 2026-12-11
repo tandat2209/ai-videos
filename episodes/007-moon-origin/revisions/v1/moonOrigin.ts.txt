@@ -1,0 +1,36 @@
+/** Teaching geometry only. Screen units and compressed time are not a simulation of lunar formation. */
+export const MOON_ORIGIN_COLORS = {bg:'#080f20', ink:'#f7f2e8', muted:'#a0b1c9', cyan:'#7de4ed', amber:'#ffc36b', hot:'#ff7855', line:'#263a53'};
+export const clamp01 = (n:number) => Math.max(0,Math.min(1,n));
+export const smooth01 = (n:number) => {const p=clamp01(n);return p*p*(3-2*p);};
+export const mix = (a:number,b:number,p:number) => a+(b-a)*p;
+export function orbitPoint(angle:number,radius=290,cx=540,cy=420) {
+  return {x:cx+radius*Math.sin(angle),y:cy-radius*Math.cos(angle),
+    vx:Math.cos(angle),vy:Math.sin(angle),fx:-Math.sin(angle),fy:Math.cos(angle)};
+}
+/** Identical initial position and velocity; no-force branch is the tangent to the circular branch. */
+export function orbitComparison(time:number,gravity:boolean,radius=150,omega=.28) {
+  return gravity?{x:radius*Math.sin(omega*time),y:-radius*Math.cos(omega*time)}:{x:radius*omega*time,y:-radius};
+}
+export function formationParticle(index:number,time:number,launch:number,accretion:number) {
+  const theta0=index*2.399963229728653;
+  const radius=270+(index%7)*11;
+  const theta=theta0+time*.24*Math.pow(305/radius,1.5);
+  const disk={x:540+radius*Math.sin(theta),y:420-radius*Math.cos(theta)};
+  const launchX=620+(index%5)*8,launchY=310+(index%3)*9;
+  const launchP=smooth01(launch);
+  let x=mix(launchX,disk.x,launchP),y=mix(launchY,disk.y,launchP);
+  if(index<10) {
+    // A labelled subset returns to Earth; not all ejected material becomes the Moon.
+    const returned=smooth01((launch-.5)*2);
+    x=mix(x,540+35*Math.sin(theta0),returned);y=mix(y,420+35*Math.cos(theta0),returned);
+    return {x,y,opacity:1-returned,size:3+index%4};
+  }
+  if(index<66) {
+    const p=smooth01(accretion),moon=orbitPoint(time*.24+.65,305);
+    const swirl=theta+accretion*2;
+    x=mix(x,moon.x+Math.sin(swirl)*(7+index%11),p);
+    y=mix(y,moon.y+Math.cos(swirl)*(7+index%11),p);
+    return {x,y,opacity:1-smooth01((accretion-.65)/.35),size:3+index%5};
+  }
+  return {x,y,opacity:1-.75*smooth01(accretion),size:2+index%4};
+}

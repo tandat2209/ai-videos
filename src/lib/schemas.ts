@@ -24,7 +24,7 @@ export const Script = z.object({...version, episodeId: id,
     subtitleText: text, claimIds: z.array(id), pauseAfterSeconds: z.number().min(0).max(3),
     pronunciation: z.record(z.string(), z.string()).default({})})).min(1)});
 export const Storyboard = z.object({...version, episodeId: id,
-  scenes: z.array(z.object({id, kind: z.enum(['hook', 'apple', 'projectile', 'cannon', 'vectors', 'escape', 'conclusion', 'sound']),
+  scenes: z.array(z.object({id, kind: z.enum(['hook', 'apple', 'projectile', 'cannon', 'vectors', 'escape', 'conclusion', 'sound', 'moon-origin']),
     segmentIds: z.array(id).min(1), title: text, learningPurpose: text, visual: text,
     modelNote: text, provisionalStartSeconds: z.number().min(0), provisionalEndSeconds: z.number().positive()})).min(1)});
 export const AudioItem = z.object({id, path: text, samples: z.number().int().positive(),

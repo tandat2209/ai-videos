@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "nasa-formation",
+      "url": "https://science.nasa.gov/moon/formation/",
+      "title": "Moon Formation",
+      "organization": "NASA Science",
+      "section": "How did the Moon form?; Written in Stone; Model Behavior",
+      "status": "read",
+      "accessed": "2026-12-11",
+      "usage": "Read supporting section; original paraphrase and SVG diagrams; no source imagery copied."
+    },
+    {
+      "id": "nasa-education",
+      "url": "https://ares.jsc.nasa.gov/interaction/lmdp/documents/HowourMoonformed_back.pdf",
+      "title": "How Our Moon was Formed Poster (Back)",
+      "organization": "NASA Johnson Space Center",
+      "section": "p. 1, How did our Moon form?; impact at an angle and angular momentum",
+      "status": "read",
+      "accessed": "2026-12-11",
+      "usage": "Read supporting section; original paraphrase and SVG diagrams; no source imagery copied."
+    },
+    {
+      "id": "esa-orbits",
+      "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits",
+      "title": "Types of orbits",
+      "organization": "European Space Agency",
+      "section": "What is an orbit?; Reaching orbit",
+      "status": "read",
+      "accessed": "2026-12-11",
+      "usage": "Read supporting section; original paraphrase and SVG diagrams; no source imagery copied."
+    },
+    {
+      "id": "openstax-inertia",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law",
+      "title": "University Physics Volume 1, 5.2 Newton’s First Law",
+      "organization": "OpenStax, Rice University",
+      "section": "Newton’s First Law of Motion; Inertial Reference Frames",
+      "status": "read",
+      "accessed": "2026-12-11",
+      "usage": "Read supporting section; original paraphrase and SVG diagrams; no source imagery copied."
+    },
+    {
+      "id": "amnh-collisions",
+      "url": "https://www.amnh.org/content/download/73424/1377884/file/cosmic_ed_guide.pdf",
+      "title": "Cosmic Collisions — Educator’s Guide",
+      "organization": "American Museum of Natural History",
+      "section": "PDF p. 5, What’s the evidence? How do we know the Moon formed from a collision with Earth?",
+      "status": "read",
+      "accessed": "2026-12-11",
+      "usage": "Cross-check that some ejecta returns to Earth; original paraphrase only, no images copied."
+    },
+    {
+      "id": "openstax-circular",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy",
+      "title": "University Physics Volume 1, 13.4 Satellite Orbits and Energy",
+      "organization": "OpenStax, Rice University",
+      "section": "Circular Orbits, equations 13.7–13.8",
+      "accessed": "2026-12-11",
+      "status": "read",
+      "usage": "Cross-check orbital angular speed varies with radius; schematic accretion paths, no copied figures."
+    }
+  ],
+  "claims": [
+    {
+      "id": "origin",
+      "statement": "Giả thuyết va chạm lớn: khoảng 4,5 tỉ năm trước, va chạm với Trái Đất non trẻ tạo vật chất hình thành Mặt Trăng.",
+      "sourceIds": [
+        "nasa-formation"
+      ],
+      "status": "simplified-model",
+      "note": "Là kịch bản khoa học được nhiều bằng chứng ủng hộ, không phải diễn biến đã xác định hoàn toàn. Không ấn định góc, thời lượng bồi tụ hoặc tỉ lệ thành phần."
+    },
+    {
+      "id": "inheritance",
+      "statement": "Trong kịch bản bồi tụ từ đĩa, vật chất đã có chuyển động quỹ đạo trước khi tụ thành Mặt Trăng.",
+      "sourceIds": [
+        "nasa-education",
+        "amnh-collisions"
+      ],
+      "status": "simplified-model",
+      "note": "Va chạm xiên truyền mômen động lượng. Không nói từng mảnh giữ nguyên vận tốc khi va chạm; không bảo toàn động năng trong bồi tụ. Hoạt họa kể cơ chế, không mô phỏng thủy động lực học. AMNH p. 5 đối chiếu một phần vật chất rơi trở lại Trái Đất."
+    },
+    {
+      "id": "inertia",
+      "statement": "Vật đang chuyển động giữ chuyển động thẳng đều nếu không chịu hợp lực.",
+      "sourceIds": [
+        "openstax-inertia"
+      ],
+      "status": "verified",
+      "note": "Phản thực tế bỏ tất cả lực; không chỉ tắt lực hút Trái Đất."
+    },
+    {
+      "id": "orbit",
+      "statement": "Lực hấp dẫn liên tục đổi hướng chuyển động, tạo quỹ đạo quanh Trái Đất; có thể hiểu là rơi tự do quanh Trái Đất.",
+      "sourceIds": [
+        "esa-orbits"
+      ],
+      "status": "simplified-model",
+      "note": "Mô hình tròn hai vật với tâm Trái Đất cố định; lực hướng tâm, vận tốc tiếp tuyến, không có lực ly tâm cân bằng."
+    },
+    {
+      "id": "evidence",
+      "statement": "Mẫu đá Mặt Trăng có thành phần hóa học giống đá Trái Đất, là một nhóm bằng chứng cho nguồn gốc va chạm.",
+      "sourceIds": [
+        "nasa-formation"
+      ],
+      "status": "verified",
+      "note": "Một dấu vết ủng hộ, không tự nó chứng minh duy nhất kịch bản va chạm."
+    },
+    {
+      "id": "evolution",
+      "statement": "Quỹ đạo Mặt Trăng đã thay đổi từ lúc hình thành; không giữ nguyên khoảng cách và tốc độ ban đầu.",
+      "sourceIds": [
+        "nasa-formation"
+      ],
+      "status": "verified",
+      "note": "Không trình bày tốc độ hiện tại là vận tốc từ cú va chạm được giữ nguyên."
+    },
+    {
+      "id": "disk-motion",
+      "statement": "Trong mô hình các quỹ đạo tròn, bán kính khác nhau cho tốc độ và chu kì khác nhau.",
+      "sourceIds": [
+        "openstax-circular"
+      ],
+      "status": "simplified-model",
+      "note": "Trước bồi tụ dùng omega tỉ lệ r^(-3/2). Cung gom về cụm là sơ đồ kể cơ chế, không mô phỏng lực hút giữa các mảnh; không gán tốc độ cho khối lượng riêng từng hạt."
+    }
+  ]
+}

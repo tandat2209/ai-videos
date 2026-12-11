@@ -9,6 +9,10 @@ import {fileHash, probe, publicAsset, readJson, root, writeJson} from './files';
 const chromiumOptions = {gl: 'angle' as const};
 function formatId(format: string, episodeId = '001-moon-orbit'): string {
   if (!['vertical', 'horizontal'].includes(format)) throw new Error('Format must be vertical or horizontal.');
+  if (episodeId === '007-moon-origin') {
+    if (format !== 'vertical') throw new Error('The moon origin draft is authored for vertical video.');
+    return 'MoonOriginVertical';
+  }
   if (episodeId === '006-sound-echo') {
     if (format !== 'vertical') throw new Error('The sound draft is authored for vertical video.');
     return 'SoundEchoVertical';
@@ -99,7 +103,7 @@ export async function render(path: string, format: string, draft: boolean): Prom
       concurrency: 2, isProduction: false, overwrite: true,
       onProgress: ({progress}) => {const p = Math.floor(progress * 20) * 5;
         if (p !== lastProgress) {console.log(`Rendering ${format}: ${p}%`); lastProgress = p;}}});
-    const cover = await selectComposition({serveUrl: c.serveUrl, id: c.timeline.episodeId === '006-sound-echo' ? 'SoundEchoCover' : 'MoonOrbitCover', puppeteerInstance: c.browser, chromiumOptions});
+    const cover = await selectComposition({serveUrl: c.serveUrl, id: c.timeline.episodeId === '007-moon-origin' ? 'MoonOriginCover' : c.timeline.episodeId === '006-sound-echo' ? 'SoundEchoCover' : 'MoonOrbitCover', puppeteerInstance: c.browser, chromiumOptions});
     await renderStill({serveUrl: c.serveUrl, composition: cover, puppeteerInstance: c.browser,
       chromiumOptions, frame: 0, output: join(out, 'thumbnail.rendering.png'), imageFormat: 'png'});
   } finally {await c.browser.close({silent: true});}

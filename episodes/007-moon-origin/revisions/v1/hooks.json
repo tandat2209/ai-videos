@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "selectedId": "h01",
+  "rationale": "Selected h01: measured spoken duration 1.020 s. Editorial rationale is recorded with the candidate; listening review remains separate.",
+  "candidates": [
+    {
+      "id": "h01",
+      "text": "Ai đẩy Mặt Trăng quay?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 4,
+        "clarity": 5,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 5,
+        "naturalDelivery": 5
+      },
+      "note": "Hỏi về chuyển động quanh Trái Đất; video giải thích nguồn gốc và cơ chế. Hook h01 ngắn, tự nhiên; đo bằng VieNeu trước render.",
+      "measuredSeconds": 1.0196666666666667,
+      "audioPath": "episodes/007-moon-origin/audio/eb622c8532548b2f73ccd4a4.wav"
+    },
+    {
+      "id": "h02",
+      "text": "Mặt Trăng bắt đầu quay từ đâu?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 4,
+        "clarity": 5,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 5,
+        "naturalDelivery": 4
+      },
+      "note": "Hỏi về chuyển động quanh Trái Đất; video giải thích nguồn gốc và cơ chế. Hook h01 ngắn, tự nhiên; đo bằng VieNeu trước render.",
+      "measuredSeconds": 1.5042083333333334,
+      "audioPath": "episodes/007-moon-origin/audio/23718f7fca752afd8ec04458.wav"
+    },
+    {
+      "id": "h03",
+      "text": "Mặt Trăng sinh ra thế nào?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 3,
+        "clarity": 5,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 5,
+        "naturalDelivery": 4
+      },
+      "note": "Hỏi về chuyển động quanh Trái Đất; video giải thích nguồn gốc và cơ chế. Hook h01 ngắn, tự nhiên; đo bằng VieNeu trước render.",
+      "measuredSeconds": 1.428125,
+      "audioPath": "episodes/007-moon-origin/audio/eea5dfc18471d6ac827686ac.wav"
+    },
+    {
+      "id": "h04",
+      "text": "Ai cho Mặt Trăng cú đẩy đầu tiên?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 4,
+        "clarity": 5,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 5,
+        "naturalDelivery": 4
+      },
+      "note": "Hỏi về chuyển động quanh Trái Đất; video giải thích nguồn gốc và cơ chế. Hook h01 ngắn, tự nhiên; đo bằng VieNeu trước render.",
+      "measuredSeconds": 1.6774583333333333,
+      "audioPath": "episodes/007-moon-origin/audio/2d3c229ebf24fceb2c0849a4.wav"
+    },
+    {
+      "id": "h05",
+      "text": "Trái Đất hút. Sao Trăng đi vòng?",
+      "scores": {
+        "curiosity": 5,
+        "surprise": 4,
+        "clarity": 5,
+        "engagement": 5,
+        "visualPotential": 5,
+        "accuracy": 5,
+        "naturalDelivery": 4
+      },
+      "note": "Hỏi về chuyển động quanh Trái Đất; video giải thích nguồn gốc và cơ chế. Hook h01 ngắn, tự nhiên; đo bằng VieNeu trước render.",
+      "measuredSeconds": 1.8114375,
+      "audioPath": "episodes/007-moon-origin/audio/599e1fa4d66a8a4d0ad0a7a0.wav"
+    }
+  ]
+}

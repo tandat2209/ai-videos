@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "007-moon-origin",
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "moon-origin",
+      "segmentIds": [
+        "n01",
+        "n02",
+        "n03"
+      ],
+      "title": "AI ĐẨY\nMẶT TRĂNG QUAY?",
+      "learningPurpose": "Nêu đúng nguồn gốc chuyển động còn thiếu ở tập 001.",
+      "visual": "Trái Đất hiện đại và Trăng chuyển động; chỉ dấu hướng đi, không vẽ bàn tay hay động cơ.",
+      "modelNote": "Minh họa không theo tỉ lệ; chuyển động và thời gian được giản lược.",
+      "provisionalStartSeconds": 0,
+      "provisionalEndSeconds": 13
+    },
+    {
+      "id": "past",
+      "kind": "moon-origin",
+      "segmentIds": [
+        "n04",
+        "n05",
+        "n06"
+      ],
+      "title": "TRƯỚC KHI\nCÓ MẶT TRĂNG",
+      "learningPurpose": "Giới thiệu giả thuyết, tránh khẳng định tuyệt đối.",
+      "visual": "Mốc khoảng 4,5 tỉ năm; Trái Đất non trẻ màu nóng; thiên thể tiếp cận xiên, vệt đường đi.",
+      "modelNote": "Giả thuyết va chạm lớn · Kịch bản minh họa, không theo tỉ lệ; thời gian nén.",
+      "provisionalStartSeconds": 13,
+      "provisionalEndSeconds": 26
+    },
+    {
+      "id": "formation",
+      "kind": "moon-origin",
+      "segmentIds": [
+        "n07",
+        "n08",
+        "n09",
+        "n10",
+        "n11"
+      ],
+      "title": "ĐÃ BAY…\nRỒI MỚI TỤ LẠI",
+      "learningPurpose": "Chuyển động có trước khi Mặt Trăng thành hình.",
+      "visual": "Va chạm minh họa, vật chất nóng văng ra; phần trở lại Trái Đất, phần trên đĩa quỹ đạo; các hạt tiếp tục chuyển động khi tụ vào một cụm, không dừng hay khởi động lại. Đĩa có phần vật chất còn dư, không gom tất cả thành Trăng.",
+      "modelNote": "Giả thuyết va chạm lớn · Kịch bản minh họa, không theo tỉ lệ; thời gian nén.",
+      "provisionalStartSeconds": 26,
+      "provisionalEndSeconds": 39
+    },
+    {
+      "id": "inherit",
+      "kind": "moon-origin",
+      "segmentIds": [
+        "n12",
+        "n13",
+        "n14"
+      ],
+      "title": "CHUYỂN ĐỘNG\nĐƯỢC TIẾP NỐI",
+      "learningPurpose": "Tách nguồn gốc chuyển động khỏi lực giữ quỹ đạo.",
+      "visual": "Cụm Trăng chuyển động nối từ scene trước; vệt phía sau và mũi tên xanh hướng chuyển động. Chú thích kịch bản bồi tụ, không phải mô phỏng số vụ va chạm.",
+      "modelNote": "Giả thuyết va chạm lớn · Kịch bản minh họa, không theo tỉ lệ; thời gian nén.",
+      "provisionalStartSeconds": 39,
+      "provisionalEndSeconds": 52
+    },
+    {
+      "id": "straight",
+      "kind": "moon-origin",
+      "segmentIds": [
+        "n15",
+        "n16",
+        "n17"
+      ],
+      "title": "NẾU KHÔNG\nCÓ LỰC NÀO?",
+      "learningPurpose": "Thiết lập phản thực tế rõ ràng.",
+      "visual": "Tại đỉnh quỹ đạo, đóng băng điểm xuất phát, đường nét đứt ngang; một Trăng chuyển động thẳng đều. Nhãn GIẢ SỬ luôn có mặt.",
+      "modelNote": "Giả sử bỏ mọi lực ở trường hợp đi thẳng; mô hình không theo tỉ lệ.",
+      "provisionalStartSeconds": 52,
+      "provisionalEndSeconds": 65
+    },
+    {
+      "id": "curve",
+      "kind": "moon-origin",
+      "segmentIds": [
+        "n18",
+        "n19",
+        "n20",
+        "n21"
+      ],
+      "title": "LỰC HÚT\nLÀM ĐỔI HƯỚNG",
+      "learningPurpose": "Thấy rõ lực hướng vào tâm ở nhiều vị trí.",
+      "visual": "Từ điểm xuất phát giống scene thẳng, đường xanh theo quỹ đạo tròn; đường thẳng giả định mờ. Tại hai vị trí mới lần lượt cho mũi tên vàng hướng vào Trái Đất, mũi tên xanh tiếp tuyến; vòng lặp dừng có chủ ý để quan sát.",
+      "modelNote": "Mô hình quỹ đạo tròn; bỏ các thiên thể khác; không theo tỉ lệ.",
+      "provisionalStartSeconds": 65,
+      "provisionalEndSeconds": 78
+    },
+    {
+      "id": "compare",
+      "kind": "moon-origin",
+      "segmentIds": [
+        "n22",
+        "n23",
+        "n24"
+      ],
+      "title": "CÙNG ĐIỂM ĐẦU.\nHAI ĐƯỜNG ĐI.",
+      "learningPurpose": "So sánh có kiểm soát.",
+      "visual": "Hai bảng trên-dưới cùng bán kính, vận tốc đầu và thời gian; bảng trên giả sử bỏ mọi lực, bảng dưới hấp dẫn. Hiện hai đường đi đồng thời, màu xanh là chuyển động, vàng là lực.",
+      "modelNote": "Giả sử bỏ mọi lực ở trường hợp đi thẳng; mô hình không theo tỉ lệ.",
+      "provisionalStartSeconds": 78,
+      "provisionalEndSeconds": 91
+    },
+    {
+      "id": "evidence",
+      "kind": "moon-origin",
+      "segmentIds": [
+        "n25",
+        "n26",
+        "n27"
+      ],
+      "title": "CÂU CHUYỆN\nCÓ BẰNG CHỨNG",
+      "learningPurpose": "Phân biệt mô hình nguồn gốc với luật cơ học.",
+      "visual": "Hai mẫu đá minh họa gắn nhãn Trái Đất và Mặt Trăng, các dải thành phần giống nhau nhưng không phải phổ đo hoặc hình mẫu Apollo; không giả dữ liệu.",
+      "modelNote": "Mẫu đá vẽ minh họa, không phải ảnh mẫu vật hay dữ liệu đo.",
+      "provisionalStartSeconds": 91,
+      "provisionalEndSeconds": 104
+    },
+    {
+      "id": "ending",
+      "kind": "moon-origin",
+      "segmentIds": [
+        "n28",
+        "n29",
+        "n30",
+        "n31"
+      ],
+      "title": "ĐÃ BAY TỪ ĐẦU.\nVẪN BỊ HÚT.",
+      "learningPurpose": "Nối trọn câu chuyện vào tập 001.",
+      "visual": "Trăng chuyển động quanh Trái Đất, lần lượt nhấn chuyển động có sẵn và lực đổi hướng. Khi nói quỹ đạo thay đổi, nhãn rõ không giữ nguyên từ lúc sinh ra; không vẽ quỹ đạo cổ như hiện nay.",
+      "modelNote": "Mô hình quỹ đạo tròn; bỏ các thiên thể khác; không theo tỉ lệ.",
+      "provisionalStartSeconds": 104,
+      "provisionalEndSeconds": 117
+    }
+  ]
+}
