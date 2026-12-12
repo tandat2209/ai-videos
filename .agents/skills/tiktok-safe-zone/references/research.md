@@ -44,3 +44,9 @@ The ZIP contains vertical, square and horizontal versions, each with one through
 ## Applied finding from episode 007 v3
 
 Actual encoded representative frames were available. The v3 headline at approximately y=142 and model note at y=1740 sit outside this standard reference; a key point at y=1510 is also in the lower UI reserve. A composition that looks balanced full-screen can therefore still fail TikTok visibility. This is a baseline finding, not an automatic instruction to change an episode during a research-only request. Keep the video draft until a scoped layout fix and verification are complete.
+
+## Interpretation correction — 12 December 2026
+
+The template coordinates above are unchanged. Earlier project wording incorrectly required whole scientific objects/rendering containers to fit inside the information-safe polygon. That was a project interpretation, not a conclusion supported by the cited template. The red regions indicate possible UI overlap for information; imagery can still render underneath. Protect essential text and the local scientific feature being explained, while allowing extended context to use the full canvas.
+
+The user supplied `v14044g50000dbvaomvog65hvcump38g.MP4`. Ten sampled frames show full-frame grid/context and broad cards/charts, rather than a scene clipped to a small safe panel. Timestamped evidence and limitations are in `references/videos/v14044g50000dbvaomvog65hvcump38g/style-notes.md` at the repository root. The downloaded clip lacks live app controls and cannot establish a replacement organic mask or certify its own text placement.

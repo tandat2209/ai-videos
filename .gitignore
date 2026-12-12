@@ -8,3 +8,6 @@ services/tts/.models/
 *.log
 .DS_Store
 .pipeline.lock
+
+# Downloaded reference videos, captions and extracted samples
+references/videos/*/media/

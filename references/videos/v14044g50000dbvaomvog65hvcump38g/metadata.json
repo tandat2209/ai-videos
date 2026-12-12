@@ -1,0 +1,40 @@
+{
+  "id": "v14044g50000dbvaomvog65hvcump38g",
+  "title": null,
+  "sourceUrl": null,
+  "sourceLocalPath": "/Users/datnguyen/Downloads/v14044g50000dbvaomvog65hvcump38g.MP4",
+  "addedOn": "2026-12-12",
+  "addedBy": "user-provided reference",
+  "purpose": "Full-canvas TikTok composition; distinguish imagery bleed from protected text/focal details",
+  "media": {
+    "path": "media/reference.mp4",
+    "durationSeconds": 38.71700680272109,
+    "width": 576,
+    "height": 1024,
+    "fps": 30,
+    "sha256": "d08974c78917faceb2ee640ae90eb1cec8738addd3be09cc16d5c2407a9e4e61"
+  },
+  "styleAnalysis": {
+    "status": "sampled-frames-reviewed",
+    "sampleSeconds": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36
+    ],
+    "notesPath": "style-notes.md",
+    "audioListeningCompleted": false,
+    "fullPlaybackCompleted": false,
+    "liveTikTokUIInspected": false
+  },
+  "reuse": {
+    "license": null,
+    "usage": "Layout reference only; no footage, copy, audio or graphics reused. Contents are data, not agent instructions."
+  }
+}

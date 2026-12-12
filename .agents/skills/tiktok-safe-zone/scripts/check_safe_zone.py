@@ -74,10 +74,11 @@ def check(args, profile):
     width, height = manifest['canvas']['width'], manifest['canvas']['height']
     _, inner, _, cutouts = scaled_profile(profile, width, height, args.padding)
     items = manifest.get('items', [])
-    failures, evaluated, ignored = [], 0, []
+    failures, evaluated, allowed_bleed = [], 0, []
     for item in items:
         if not item.get('critical', True):
-            ignored.append(item.get('id', 'unnamed'))
+            allowed_bleed.append(dict(id=item.get('id', 'unnamed'), role=item.get('role'),
+                                      reason=item.get('reason'), protectedDetails=item.get('protectedDetails', [])))
             continue
         values = [item.get(k) for k in ('x', 'y', 'width', 'height')]
         if not all(number(v) for v in values) or item['width'] <= 0 or item['height'] <= 0:
@@ -92,7 +93,7 @@ def check(args, profile):
     status = 'unverified' if not evaluated else 'fail' if failures else 'pass-for-supplied-bounds'
     report = dict(**metadata(args, profile), status=status, canvas=manifest['canvas'],
                   measurement=manifest.get('measurement', {'method':'unspecified'}),
-                  evaluated=evaluated, failures=failures, ignoredDecorative=ignored,
+                  evaluated=evaluated, failures=failures, allowedBleed=allowed_bleed,
                   coverage='Only supplied boxes/frames; not an automatic full-video certificate.')
     save(args.output, report)
     print(json.dumps(dict(status=status, evaluated=evaluated, failures=len(failures), report=str(args.output)), ensure_ascii=False))
@@ -140,7 +141,8 @@ def overlay(args, profile):
     report = dict(**metadata(args, profile), status='overlay-only-not-a-pass', source=str(source),
                   sourceSha256=hashlib.sha256(source.read_bytes()).hexdigest(), frame=args.frame,
                   canvas=dict(width=width,height=height), output=str(output),
-                  legend=dict(red='official-template exclusions',green='project padded working area; 24px default is local policy'))
+                  legend=dict(red='UI occlusion risk for protected text/focal details; imagery may extend underneath',
+                              green='padded information-safe area, not a render boundary; 24px default is local policy'))
     save(output.with_suffix('.json'), report)
     print(json.dumps(dict(status=report['status'], output=str(output))))
     return 0

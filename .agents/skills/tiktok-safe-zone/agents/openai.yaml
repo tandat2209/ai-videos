@@ -1,4 +1,4 @@
 interface:
   display_name: "TikTok Safe Zone"
-  short_description: "Kiểm tra vùng an toàn TikTok trước khi xuất video"
-  default_prompt: "Dùng $tiktok-safe-zone để kiểm tra và sửa bố cục video TikTok trước khi xuất."
+  short_description: "Bố cục toàn khung, bảo vệ chữ và trọng tâm khỏi UI TikTok"
+  default_prompt: "Dùng $tiktok-safe-zone để bố cục video toàn khung, bảo vệ chữ và chi tiết trọng tâm khỏi UI; không thu nhỏ toàn cảnh vào mask."

@@ -1,32 +1,40 @@
 ---
 name: tiktok-safe-zone
-description: Design and verify vertical TikTok video layouts against a sourced UI safe-zone profile, with measured critical-element bounds and diagnostic overlays. Use for TikTok storyboards, Remotion layouts, previews and final-video review; distinguish organic posts from ads and anchors.
+description: Compose full-frame TikTok videos while protecting essential text and focal scientific details from UI overlap. Verify measured information bounds and encoded overlays; distinguish organic posts from ads and anchors.
 ---
 
 # TikTok safe zone
 
-Keep the explanation visible behind TikTok's interface. Read [research and profile provenance](references/research.md) before selecting a profile. This skill fits this repository's local Remotion pipeline; it does not publish or approve videos.
+Use the whole 9:16 canvas. A safe-zone mask marks UI occlusion risk for information; it is not a render boundary, crop, empty border or container for the entire scene. Read [profile provenance](references/research.md) before selecting a mask. This skill supports the local Remotion pipeline; it does not publish or approve videos.
 
-## Select the right mask
+## Select a placement reference
 
-- Infer ordinary organic posts for this science channel unless the task specifies ads, Shop or anchors. Record the placement explicitly.
-- TikTok's downloaded **In-Feed Standard LTR** mask is an official **ad template**. For organic posts, use it as the project's conservative reference until an actual target-app preview supports a different measured profile. Never call it an official universal organic safe zone.
-- The bundled [profile](references/profile.json) uses a 1080×1920 canvas: outer safe box x=120…960, y=240…1260; exclude x=780…960, y=840…1260 for the button notch. The helper adds **24 px inward padding**, a project convention. Use proportional coordinates for other 9:16 resolutions, without changing the aspect ratio.
-- Anchors/Shop, TopView and RTL need their matching official template; the bundled standard mask does not cover them. Caption expansion, comments, accessibility settings and device differences require an actual app check. If no matching evidence is available, report unverified rather than inventing a mask.
-- Refresh primary sources/templates when the saved evidence is over 30 days old, TikTok's UI changes, or the placement differs. Thirty days is a local maintenance rule.
+- Infer organic posts for this science channel unless the task specifies ads, Shop or anchors. Record the placement.
+- The bundled [profile](references/profile.json), sourced from TikTok's In-Feed Standard LTR **ad** template, is a conservative organic-post proxy until a target-app preview supports a different profile. Never call it a universal official organic mask.
+- At 1080×1920 its information-safe box is x=120…960, y=240…1260, excluding x=780…960, y=840…1260. The helper's 24 px inward padding is a project convention. These coordinates constrain protected details, not image coverage. Scale proportionally for other 9:16 resolutions.
+- Anchors/Shop, TopView and RTL need matching evidence. Expanded captions, devices and accessibility settings can change the UI. Record missing app verification honestly.
+- Refresh primary sources/templates when the saved evidence is over 30 days old, the UI changes or the placement differs. Thirty days is a local maintenance rule.
 
-## Compose inside the mask
+## Compose across the frame
 
-Background, stars and nonessential atmosphere may bleed to the frame edges. Keep all required titles, labels, captions **when enabled**, model-limit notes, faces, scientific objects and explanatory arrow tips inside the padded safe region throughout their motion.
+Build the scene at its intended scale first, with imagery and motion using the full canvas. Backgrounds, geography, planet surfaces, extended orbits, silhouettes and contextual portions of meaningful objects may continue beneath UI-risk areas. Red in the diagnostic overlay does **not** mean leave those pixels empty or stop rendering there.
 
-Use the upper wide part for a short headline and the narrower lower part for the mechanism and a concise takeaway. Keep important motion away from the right controls. Empty pixels behind TikTok's interface are useful; do not fill them with essential footnotes. Recompose or split crowded shots instead of shrinking the entire video until labels are unreadable. Scale scientific diagrams uniformly; preserve force directions and orbital geometry.
+Protect information according to what the shot asks the viewer to notice:
 
-Respect the user's current choices: this skill is not a reason to add branding, numbering, progress bars, speech captions or new narration. Place covers independently; the feed mask does not certify profile-grid or cover crops.
+- **Essential text:** titles, scientific labels, enabled speech captions and model-limit notes should avoid UI-risk regions. Respect the user's choice to omit speech captions.
+- **Focal scientific details:** protect the local feature that proves the explanation at that time—shadow/contact region, A/B observer markers, a relevant orbit crossing, arrowhead/direction segment or the face/feature being read. The full radius of a planet or full orbit does not automatically require protection.
+- **Extended context:** render it at useful scale, even outside the information-safe mask. Identify its role and the separately protected details; a scientific object need not be renamed decoration to permit bleed. If the whole shape or a relationship between endpoints must be seen to understand the shot, protect those actual features or use another camera/shot.
 
-## Verify actual evidence
+For an eclipse, Earth can fill the canvas and extend behind controls while A/B, the shadow core/contact and their labels remain clear. Do not shrink Earth, its camera or the entire composition merely to fit its bounding box into green. Move labels, reframe the focal event or cut to a close-up when needed; preserve scientific geometry and mark deliberate scale changes.
 
-1. Capture critical bounds at final composition dimensions **after fonts load and transforms apply**. Use the DOM/text/SVG bounds or the computed physical projection, not CSS declarations alone. Include first/last frames, scene transitions, longest labels and extrema of moving objects/arrows. Mark decorative elements explicitly; do not exempt a mechanism merely to pass.
-2. Use the manifest in [measurement guide](references/measurement.md). Run from the repository root:
+Review readability and visual scale at phone size alongside occlusion. A geometry pass with tiny objects or a scene confined to a small green panel is a failed composition. Empty space is an editorial choice, not a mask requirement. Do not change the visual medium, flatten 3D into a schematic, add branding or change narration solely to satisfy the mask.
+
+The [user reference observations](../../../references/videos/v14044g50000dbvaomvog65hvcump38g/style-notes.md) illustrate full-frame context with a clear information hierarchy; they do not establish a new pixel mask. Covers/profile-grid crops require separate review.
+
+## Verify information, then inspect the image
+
+1. Use the [measurement guide](references/measurement.md). After fonts and transforms settle, measure essential text and actual focal regions in video coordinates. Include scene boundaries, longest labels, focal-event timing and motion extrema. Record extended-context bounds separately with a reason for allowed bleed. A whole canvas/SVG/container is not a focal-region measurement; if the projection is unavailable, report the focal coverage as unverified instead of shrinking the renderer to pass.
+2. Run the geometry helper on the protected bounds:
 
    ```sh
    python3 .agents/skills/tiktok-safe-zone/scripts/check_safe_zone.py check \
@@ -34,8 +42,8 @@ Respect the user's current choices: this skill is not a reason to add branding, 
      --output out/<episode>/tiktok-safe-zone.json
    ```
 
-   Exit 1 means supplied critical bounds fail; exit 2 means missing/invalid evidence. A pass checks **only the supplied bounds**, not all frames or an unknown live UI. Keep missing mechanism coverage or unmeasured text marked unverified.
-3. Overlay the mask on representative **encoded MP4** frames and inspect them at phone scale:
+   Exit 1 means supplied protected bounds fail; exit 2 means missing/invalid evidence. `pass-for-supplied-bounds` checks only the supplied bounds. It does not certify omitted focal details or visual quality.
+3. Overlay representative **encoded MP4** frames:
 
    ```sh
    python3 .agents/skills/tiktok-safe-zone/scripts/check_safe_zone.py overlay \
@@ -43,8 +51,8 @@ Respect the user's current choices: this skill is not a reason to add branding, 
      --output out/<episode>/tiktok-overlay-01112.png
    ```
 
-   Red shows the official-template exclusions; green outlines the project's padded working area. An overlay alone is not a pass. Never burn this diagnostic layer into the delivered video.
-4. Fix clipped/covered content within the authorized edit scope, then re-run relevant bounds and actual render checks. Diagnostic draft renders remain allowed when they fail; do not mark a video ready for TikTok while required content fails or coverage is unverified.
-5. Record profile/version, placement assumption, source media SHA-256, frames, measurement method, failures, visual evidence and app-preview status in the episode review. Check the intended TikTok preview before declaring live-app visibility verified; local work does not authorize upload/publication or imply human approval.
+   Red shows UI-risk regions for protected information; imagery may render underneath. Green outlines the padded information-safe area. Inspect both clean and diagnostic frames at phone size for legibility, focal visibility and useful image scale. Never burn the overlay into delivery media.
+4. Correct actual information overlaps or coverage gaps within the user's edit scope, then repeat relevant checks. Preserve narration/audio timing for layout changes. A draft may fail; do not label unresolved focal visibility or unreadable scale ready for TikTok.
+5. Record profile/placement, padding, media SHA-256, frames, measurement method, focal coverage, allowed contextual bleed, readability/scale verdict and app-preview status. Agent checks are separate from human approval. Do not upload or publish without authorization.
 
-For TikTok layouts, use this alongside `science-animation`, `video-rendering` and `video-quality-review`. Preserve source audio/timing unless editorial wording actually changes.
+Use alongside `science-animation`, `video-rendering` and `video-quality-review`.
